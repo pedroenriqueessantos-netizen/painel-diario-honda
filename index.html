@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0f1216);--card:light-dark(#fff,#181c22);--ink:light-dark(#1b2129,#eef1f4);--mut:light-dark(#626c78,#9ca7b3);--line:light-dark(#e6e9ed,#2a3038);--mark:light-dark(#2f6fde,#6ea0f5);--h0:light-dark(#eef0f3,#232932);--h1:light-dark(#bfd4f8,#294677);--h2:light-dark(#7ba6ee,#4677c9);--h3:light-dark(#2f6fde,#93b9fa);--alert:light-dark(#fdf0dc,#3a2c14);--alertink:light-dark(#8a5200,#f3c27a);--low:light-dark(#e09a2b,#e8ab4a);--ok:light-dark(#18794e,#6bd3a0)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#111112);--card:light-dark(#fff,#1c1c1e);--ink:light-dark(#1c1c1e,#f5f5f4);--mut:light-dark(#66666b,#a6a6ac);--line:light-dark(#e6e6e3,#323236);--mark:light-dark(#2f6fde,#6ea0f5);--h0:light-dark(#f1f1ee,#28282b);--h1:light-dark(#bfd4f8,#294677);--h2:light-dark(#7ba6ee,#4677c9);--h3:light-dark(#2f6fde,#93b9fa);--alert:light-dark(#fdf0dc,#3a2c14);--alertink:light-dark(#8a5200,#f3c27a);--low:light-dark(#e09a2b,#e8ab4a);--onm:light-dark(#fff,#0d1a33);--onl:#2b1a00;--lowbg:light-dark(#fdf3e1,#2e2516);--ok:light-dark(#18794e,#6bd3a0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -24,18 +24,18 @@ button:hover{color:var(--ink)}
 button:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 .marca{display:flex;align-items:center;gap:16px}.marca img{height:60px;width:auto;flex:none}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px}
-.seg{display:flex;flex-wrap:wrap;background:light-dark(#e6e9ed,#222831);border-radius:12px;padding:3px}
+.seg{display:flex;flex-wrap:wrap;background:light-dark(#e8e8e4,#28282b);border-radius:12px;padding:3px}
 .seg button{min-height:40px}
-.seg button[aria-pressed=true]{background:light-dark(#fff,#3a424e);color:var(--ink);box-shadow:0 1px 3px #0002}
+.seg button[aria-pressed=true]{background:light-dark(#fff,#454549);color:var(--ink);box-shadow:0 1px 3px #0002}
 #copiar{background:var(--ink);color:var(--card)}
 .card{background:var(--card);border-radius:16px;padding:22px 24px;box-shadow:0 1px 2px #1b212914}
-.note{background:var(--alert);color:var(--alertink);border-radius:12px;padding:10px 16px;font-size:15px;font-weight:500}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.kpis .card{padding:18px 20px;display:block;text-align:left;color:var(--ink);font-weight:400;border-radius:16px;background:var(--card);height:100%}.kpis .card{position:relative}.kpis .card::after{content:"→";position:absolute;top:16px;right:18px;color:var(--mut)}.kpis button:hover::after{color:var(--mark)}.kpis button:hover{box-shadow:0 0 0 2px var(--mark)}
+.note{justify-self:start;background:var(--alert);color:var(--alertink);border-radius:12px;padding:10px 16px;font-size:15px;font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kpis .card{padding:18px 20px;display:grid;align-content:start;line-height:1.4;text-align:left;color:var(--ink);font-weight:400;border-radius:16px;background:var(--h0);box-shadow:none;height:100%}.kpis .card{position:relative}.kpis .sub:first-child{padding-right:18px}.kpis .card::after{content:"→";position:absolute;top:16px;right:18px;color:var(--mut)}.kpis button:hover::after{color:var(--mark)}.kpis button:hover{box-shadow:0 0 0 2px var(--mark)}
 .kpis strong{display:block;font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 .kpis strong.t{font-size:24px;line-height:1.7}
-.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 48px;align-items:center;padding:32px}
-#titulo{font-size:clamp(28px,3.4vw,42px);line-height:1.08;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:center;padding:36px;border-radius:22px}.hero .graf{grid-column:1/-1}
+#titulo{font-size:clamp(30px,4.2vw,52px);line-height:1.04;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
 #lead{font-size:17px;margin-top:14px;max-width:44ch}
 .graf{display:grid;gap:14px}
 #ritmo>div{cursor:pointer;align-content:end;align-self:stretch;border-radius:6px}#ritmo>div:hover{background:var(--h0)}#ritmo>.sel{background:color-mix(in srgb,var(--h1) 45%,transparent)}#ritmo>.sel span{color:var(--ink);font-weight:600}
@@ -44,16 +44,23 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offse
 .diap p{font-weight:600}.diap .chips{gap:4px 14px}.diap .nm{min-height:32px;padding:0;color:var(--ink);font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--mut)}
 @keyframes sobe{from{transform:scaleY(0)}}@keyframes cresce{from{transform:scaleX(0)}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.anima #ritmo i,dialog .cols i{animation:sobe .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:bottom}.anima #rank .b i{animation:cresce .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:left}.kpis button{transition:transform .15s,box-shadow .15s}.kpis button:hover{transform:translateY(-2px)}}.graf h3{margin:0;font-size:16px;font-weight:650}
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-.lst{display:grid}.lst>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.lst{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.lst>div{display:grid;gap:2px;align-content:start;background:var(--lowbg);border-radius:14px;padding:14px 16px}.lst .est{font-size:20px;color:color-mix(in srgb,var(--low) 28%,transparent)}
+.lst .nm{font-weight:650;font-size:17px;margin-top:4px}.lst a{margin-top:8px;padding:4px 0}
+#goog{display:grid;gap:12px}#goog h3{margin:10px 0 0;font-size:15px;font-weight:600;color:var(--mut)}#goog h3:first-child{margin-top:0}
+.ljs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+main .loja.nm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 10px;align-content:space-between;align-items:start;margin:0;padding:16px;border-radius:14px;background:var(--h0);text-decoration:none;font-weight:400;font-size:14px;color:var(--mut)}
+main .loja.nm:hover{box-shadow:0 0 0 2px var(--mark)}
+.loja b{font-size:17px;font-weight:650;color:var(--ink);line-height:1.25}.loja strong{justify-self:end;font-size:24px;line-height:1;font-weight:700;color:var(--ink);letter-spacing:-.02em;white-space:nowrap}.loja strong::after{content:"★";font-size:16px;color:var(--low);margin-left:3px;vertical-align:2px}
+.loja .qs{grid-column:1/-1}.loja span:last-child{text-align:right}
 .est{font-size:17px;letter-spacing:1px;color:var(--line);white-space:nowrap}.est b{color:var(--low);font-weight:400}
 .lst a{font-size:15px;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 main .chips .nm{min-height:44px;margin:0;padding:0 14px;border-radius:99px;background:var(--h0);text-decoration:none;font-size:15px}
 main .chips .nm:hover{background:var(--h1)}
-.qs{display:flex;flex-wrap:wrap;gap:4px}.qs i{width:18px;height:18px;border-radius:5px;background:var(--mark)}.qs i.lo,.key i.lo{background:var(--low)}.key i.hi{background:var(--mark)}
+.qs{display:flex;flex-wrap:wrap;gap:4px}.qs i{width:28px;height:28px;display:grid;place-items:center;border-radius:7px;background:var(--mark);color:var(--onm);font-style:normal;font-weight:700}.qs i.lo{color:var(--onl)}.qs i.lo,.key i.lo{background:var(--low)}.key i.hi{background:var(--mark)}
 .z{color:var(--mut)}
-#main>.card,.duo>.card{display:grid;gap:16px;align-content:start}
+#main>.card{display:grid;gap:16px;align-content:start}
 main{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .stop{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 32px}
 .stop div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
@@ -91,24 +98,23 @@ main .nm:hover{text-decoration-color:var(--ink)}
 .cols div:hover i{opacity:.75}
 #ritmo i{background:var(--h2)}#ritmo i.z{background:var(--line)}#ritmo:not(.un)>div:nth-last-child(-n+7) i:not(.z){background:var(--mark)}
 #ritmo span{justify-self:end}#ritmo div:last-child{color:var(--ink)}
-#ritmo.un i{background:none;height:auto!important;display:grid;gap:3px}#ritmo.un u{display:block;height:20px;border-radius:5px;background:var(--mark)}#ritmo.un u.lo{background:var(--low)}#ritmo.un div{border-bottom:0}#ritmo.un i.z{height:3px!important;background:var(--line)}
-#goog .qh{padding-left:56px;width:34%}
+#ritmo.un i{background:none;height:auto!important;display:grid;gap:3px}#ritmo.un u{display:grid;place-items:center;height:32px;border-radius:8px;background:var(--mark);color:var(--onm);font-size:15px;font-style:normal;font-weight:700;text-decoration:none}#ritmo.un u.lo{background:var(--low);color:var(--onl)}#ritmo.un div{border-bottom:0}#ritmo.un i.z{height:3px!important;background:var(--line)}
 dialog{width:min(680px,calc(100vw - 24px));max-height:calc(100% - 24px);overflow:auto;border:0;border-radius:18px;padding:24px;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:#0a0f1699}
 dialog section{border-top:1px solid var(--line);padding-top:16px;margin-top:18px;display:grid;gap:10px}
 dialog h3{margin:0;font-size:16px;font-weight:650}
 select{font:600 15px Figtree,"Segoe UI",Arial,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);max-width:100%}
 .vs td,.vs th{text-align:right;padding:9px 0 9px 12px}.vs td:first-child,.vs th:first-child{text-align:left;color:var(--mut);padding-left:0}.vs b{color:var(--mark)}
-.nav{display:flex;gap:6px}#fechar,.nav button{background:light-dark(#eef0f3,#2a313b);color:var(--ink)}
+.nav{display:flex;gap:6px}#fechar,.nav button{background:var(--h0);color:var(--ink)}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
 .nums strong{display:block;font-size:24px;line-height:1.3}
 .posts{display:flex;flex-wrap:wrap;gap:8px}
 .posts a,.posts span{border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;text-decoration:none}
 .posts a:hover{border-color:var(--mark)}
 footer{color:var(--mut);font-size:14px;max-width:85ch}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding:24px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding:24px}}
 @media(max-width:640px){
-.duo{grid-template-columns:minmax(0,1fr)}.hero{padding:20px 16px}.head #copiar{width:100%}.marca{gap:12px}.marca img{height:48px}#ufs{width:100%}#ufs button{flex:1;padding:0 6px}
+.hero{padding:22px 16px;gap:20px}#ritmo.un u{height:18px;font-size:0;border-radius:4px}#ritmo.un i{gap:2px}.lst{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lst>div{padding:12px}.head #copiar{width:100%}.marca{gap:12px}.marca img{height:48px}#ufs{width:100%}#ufs button{flex:1;padding:0 6px}
 .nums{grid-template-columns:repeat(2,minmax(0,1fr))}dialog{padding:18px 16px}#ritmo{gap:2px}#ritmo span{font-size:13px}
 .card{padding:18px 16px}.kpis{gap:10px}.kpis .card{padding:14px}.kpis strong{font-size:28px}.kpis strong.t{font-size:19px;line-height:2}
 .row{grid-template-columns:repeat(30,minmax(0,1fr));gap:2px;margin-bottom:10px}.row b{grid-column:1/25}.row em{grid-column:25/31;grid-row:1}.row i{height:16px;border-radius:3px}.days{display:none}
@@ -117,7 +123,6 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
 .stack tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;padding:14px 0;border-top:1px solid var(--line)}
 .stack td{border:0;padding:0;text-align:left}.stack td:nth-child(-n+2){grid-column:1/-1}
 .stack td:nth-child(n+3)::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}
-#goog td:first-child{grid-column:1/3}#goog td:nth-child(2){grid-column:3;text-align:right}#goog td:nth-child(2)::before{content:"Nota ";color:var(--mut);font-size:14px}#goog td.qh{grid-column:1/-1;padding:0;width:auto}.lst>div{grid-template-columns:auto minmax(0,1fr);padding:12px 0}.lst>div>a{grid-column:2}.lst .sub{white-space:nowrap}#goog td:nth-child(3)::before,#goog td.no{display:none}
 }
 </style>
 </head>
@@ -127,9 +132,9 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
   <div class="note" id="amostra" hidden>Números de exemplo, só para ver o painel funcionando. As lojas e os perfis são reais; os posts, seguidores e avaliações não.</div>
   <div class="note" id="aviso" hidden></div>
   <section class="card hero"><div><h2 id="titulo">Carregando os dados da semana</h2><p class="sub" id="lead"></p></div>
+    <div class="kpis" id="kpis" hidden></div>
     <div class="graf" id="graf" hidden><div class="head"><div><h3 id="gtit"></h3><p class="sub" id="rsub"></p></div></div><div class="cols" id="ritmo"></div><div class="diap"><button id="dant" aria-label="Dia anterior">←</button><div id="diat" aria-live="polite"></div><button id="dprox" aria-label="Próximo dia">→</button></div><div class="key" id="gkey"><span><i class="hi"></i>4 ou 5 estrelas</span><span><i class="lo"></i>3 estrelas ou menos</span></div></div></section>
   <main id="main" hidden>
-    <div class="kpis" id="kpis"></div>
     <section class="card ig" id="s-paradas"><div><h2>Lojas para acionar</h2><p class="sub">Há 3 dias ou mais sem post. Clique na loja para ver a ficha.</p></div><div class="stop" id="paradas"></div></section>
       <section class="card ig" id="s-rank"><div class="head"><div><h2>Quem mais postou</h2><p class="sub">Feed e reels, sem stories</p></div>
         <div class="seg" id="per" role="group" aria-label="Período"><button id="per7" data-p="7">7 dias</button><button id="per30" data-p="30">30 dias</button></div></div>
@@ -137,10 +142,9 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
     <section class="card ig"><div><h2>Constância em 30 dias</h2><p class="sub">Cada quadrado é um dia. Quanto mais forte o azul, mais posts. No topo, quem postou em mais dias.</p></div>
       <div id="grade"></div>
       <div class="key"><span>Posts no dia:</span><span><i></i>0</span><span><i class="p1"></i>1</span><span><i class="p2"></i>2</span><span><i class="p3"></i>3 ou mais</span><span id="dica" aria-live="polite"></span></div></section>
-    <div class="duo" id="s-baixas"><section class="card"><div><h2>Avaliações baixas para conferir</h2><p class="sub">3 estrelas ou menos, nos últimos 30 dias.</p></div><div class="lst" id="baixas"></div></section>
-    <section class="card"><div><h2>Lojas sem avaliação nova</h2><p class="sub">Nenhuma em 30 dias. Vale pedir para o cliente na entrega da moto.</p></div><div class="chips" id="semav"></div></section></div>
-    <section class="card" id="s-goog"><div class="head"><div><h2>Google, loja por loja</h2><p class="sub">Cada quadrado é uma avaliação nova em 30 dias. Em laranja, 3 estrelas ou menos.</p></div>
-      <div class="seg" id="ord" role="group" aria-label="Ordenar por"><button id="ord-n30" data-o="n30">Novas</button><button id="ord-nota" data-o="nota">Nota</button><button id="ord-total" data-o="total">Total</button></div></div><table class="stack" id="goog"></table></section>
+    <section class="card" id="s-baixas"><div><h2>Avaliações baixas para conferir</h2><p class="sub">3 estrelas ou menos, nos últimos 30 dias. Abra no Maps para ver se a loja já respondeu.</p></div><div class="lst" id="baixas"></div></section>
+    <section class="card" id="s-goog"><div class="head"><div><h2>Google, loja por loja</h2><p class="sub">Cada quadrado é uma avaliação dos últimos 30 dias. Clique na loja para abrir a ficha.</p></div>
+      <div class="seg" id="ord" role="group" aria-label="Ordenar por"><button id="ord-n30" data-o="n30">Novas</button><button id="ord-nota" data-o="nota">Nota</button><button id="ord-total" data-o="total">Total</button></div></div><div id="goog"></div></section>
   </main>
   <dialog id="ficha" aria-labelledby="fnome"></dialog>
   <footer>Instagram: posts públicos de cada perfil. Google: nota e total de avaliações no Google Maps. Atualizado toda segunda-feira. Os dias seguem o horário de Cuiabá: os posts vão até o dia anterior completo e as avaliações, até a hora da coleta.</footer>
@@ -203,7 +207,7 @@ function ritmo(){
     $('gtit').textContent='Avaliações por dia';$('rsub').textContent='Cada quadrado é uma avaliação nova. Clique em um dia.';
     $('ritmo').innerHTML=ds.map((d,i)=>{const a=v.flatMap(l=>l.av.filter(x=>x.d===d).map(x=>({x,l}))).sort((p,q)=>baixa(p.x)-baixa(q.x));
       const t=esc(`${br(d,{weekday:'short',day:'2-digit',month:'2-digit'})}: ${a.length?a.map(({x,l})=>l.nome+(x.estrelas==null?'':` (${pl(x.estrelas,'estrela','estrelas')})`)).join(', '):'nenhuma'}`);
-      return`<div data-t="${t}" title="${t}"><i class="${a.length?'':'z'}">${a.map(({x})=>`<u class="${baixa(x)?'lo':''}"></u>`).join('')}</i><span>${i%5===4?d.slice(8)+'/'+d.slice(5,7):'&nbsp;'}</span></div>`}).join('');
+      return`<div data-t="${t}" title="${t}"><i class="${a.length?'':'z'}">${a.map(({x})=>`<u class="${baixa(x)?'lo':''}">${x.estrelas??''}</u>`).join('')}</i><span>${i%5===4?d.slice(8)+'/'+d.slice(5,7):'&nbsp;'}</span></div>`}).join('');
     if(sel==null)sel=Math.max(0,ds.findLastIndex(d=>v.some(l=>l.av.some(a=>a.d===d))));diaSel();return}
   const v=comIg(),a=dias.map(d=>v.reduce((s,l)=>s+(l.c[d]||0),0)),mx=Math.max(...a),im=a.lastIndexOf(mx);
   $('ritmo').innerHTML=cols(a.map((n,i)=>({n,b:i===im||i===29?n:'',r:i%5===4?dias[i].slice(8)+'/'+dias[i].slice(5,7):'',t:`${br(dias[i],{weekday:'short',day:'2-digit',month:'2-digit'})}: ${pl(n,'post','posts')}`})),150);
@@ -245,7 +249,7 @@ function topoGoogle(){
   $('titulo').textContent=`${n===0?'Nenhuma avaliação nova':pl(n,'avaliação nova','avaliações novas')} no Google em 30 dias`;
   $('lead').textContent=b?`${b===1?'Uma tem':b+' têm'} 3 estrelas ou menos: ${nomes(com.map(l=>`${l.nome} (${l.baixas})`))}.`:'Nenhuma com 3 estrelas ou menos.';
   const k=(a,x,s,at)=>`<button class="card" ${at}><span class="sub">${a}</span><strong>${x}</strong><span class="sub">${s}</span></button>`;
-  $('kpis').innerHTML=k('Nota média',t?med.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}):'—','ponderada pelo total de avaliações','data-ir="s-goog" data-ord="nota"')+k('Total de avaliações',fmt(t),`em ${pl(v.length,'loja','lojas')}`,'data-ir="s-goog" data-ord="total"')+k('Novas em 7 dias',v.reduce((s,l)=>s+(l.n7||0),0),`de ${n} em 30 dias`,'data-ir="s-goog" data-ord="n30"')+k('Com 4 ou 5 estrelas',boas,`de ${pl(n,'nova','novas')} em 30 dias`,'data-ir="s-goog" data-ord="n30"');
+  $('kpis').innerHTML=k('Nota média',t?med.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}):'—','com peso pelo total de cada loja','data-ir="s-goog" data-ord="nota"')+k('Total de avaliações',fmt(t),`em ${pl(v.length,'loja','lojas')}`,'data-ir="s-goog" data-ord="total"')+k('Novas em 7 dias',v.reduce((s,l)=>s+(l.n7||0),0),`de ${n} em 30 dias`,'data-ir="s-goog" data-ord="n30"')+k('Com 4 ou 5 estrelas',boas,`de ${pl(n,'nova','novas')} em 30 dias`,'data-ir="s-goog" data-ord="n30"');
 }
 function topo(){
   if(semIg())return topoGoogle();
@@ -268,12 +272,14 @@ function listas(){
   $('rank').innerHTML=`<thead><tr><th>Loja</th><th class="bw">${tit}</th><th class="n">7 dias x anterior</th><th class="n">Dias com post (de 30)</th><th class="n">Seguidores</th></tr></thead><tbody>`+r.map(l=>`<tr><td><b>${btn(l)}</b><small>@${esc(l.instagram)}</small></td><td data-l="${tit}"><div class="b"><i style="width:${l.s[per]/mx*80}%"></i>${l.s[per]}</div></td><td class="n" data-l="7 dias x anterior">${dif(l.s[7]-l.ant)}</td><td class="n" data-l="Dias com post">${l.ativos}</td><td class="n" data-l="Seguidores">${fmt(l.seg)}</td></tr>`).join('')+'</tbody>';
   document.querySelectorAll('#per button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.p===per));
   const bx=todasBaixas();
-  $('baixas').innerHTML=bx.length?bx.map(({a,l})=>`<div>${est(a.estrelas)}<div>${btn(l)} <span class="sub">${faz(a.d)}</span></div>${/^https:\/\//.test(l.maps||'')?`<a href="${esc(l.maps)}" target="_blank" rel="noopener">Ver no Maps</a>`:''}</div>`).join(''):'<p>Nenhuma. Bom sinal!</p>';
-  const sa=vis().filter(l=>l.n30===0);
-  $('semav').innerHTML=sa.length?sa.map(btn).join(''):'<p>Todas receberam avaliação nova.</p>';
+  $('baixas').innerHTML=bx.length?bx.map(({a,l})=>`<div>${est(a.estrelas)}${btn(l)}<span class="sub">${faz(a.d)}</span>${/^https:\/\//.test(l.maps||'')?`<a href="${esc(l.maps)}" target="_blank" rel="noopener">Ver no Maps</a>`:''}</div>`).join(''):'<p>Nenhuma. Bom sinal!</p>';
   const val=l=>ord==='n30'?l.n30??-1:l.at?.[ord]??-1;
   document.querySelectorAll('#ord button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===ord));
-  $('goog').innerHTML='<thead><tr><th>Loja</th><th class="n">Nota</th><th class="qh">Novas em 30 dias</th><th class="n">Em 7 dias</th><th class="n">Última avaliação</th><th class="n">Total</th></tr></thead><tbody>'+[...vis()].sort((a,b)=>val(b)-val(a)||(b.at?.total??0)-(a.at?.total??0)).map(l=>`<tr><td><b>${btn(l)}</b><small>${esc(l.uf)}</small></td><td class="n"><b>${nota(l.at?.nota)}</b>${l.dn?` <span class="${l.dn>0?'up':'down'}" title="em 30 dias">${l.dn>0?'▲':'▼'} ${nota(Math.abs(l.dn))}</span>`:''}</td><td class="qh${l.n30?'':' no'}">${l.temav?l.n30?`<div class="qs" role="img" aria-label="${pl(l.n30,'nova','novas')}, ${l.baixas} com 3 estrelas ou menos">${[...l.av].reverse().map(a=>`<i class="${baixa(a)?'lo':''}" title="${br(a.d,{day:'2-digit',month:'2-digit'})}: ${a.estrelas??'—'} de 5"></i>`).join('')}</div>`:'<span class="z">nenhuma</span>':mais(l.n30)}</td><td class="n${l.n7?'':' z'}" data-l="Em 7 dias">${mais(l.n7)}</td><td class="n${l.av.length?'':' z'}" data-l="Última">${l.av.length?faz(l.av[0].d):l.temav?'+30 dias':'—'}</td><td class="n" data-l="Total">${fmt(l.at?.total)}</td></tr>`).join('')+'</tbody>';
+  const ls=[...vis()].sort((a,b)=>val(b)-val(a)||(b.at?.total??0)-(a.at?.total??0));
+  const loja=l=>`<button class="loja nm" data-id="${esc(l.id)}"><span><b>${esc(l.nome)}</b> ${esc(l.uf)}</span><strong>${nota(l.at?.nota)}</strong>${l.av.length?`<span class="qs">${[...l.av].reverse().map(a=>`<i class="${baixa(a)?'lo':''}" title="${br(a.d,{day:'2-digit',month:'2-digit'})}: ${a.estrelas??'—'} de 5">${a.estrelas??''}</i>`).join('')}</span>`:''}<span>${l.av.length?'última '+faz(l.av[0].d):l.temav?'nenhuma em 30 dias':mais(l.n30)+' em 30 dias'}${l.dn?` · <span class="${l.dn>0?'up':'down'}">${l.dn>0?'▲':'▼'} ${nota(Math.abs(l.dn))}</span>`:''}</span><span>${fmt(l.at?.total)} no total</span></button>`;
+  const gr=(t,a)=>a.length?(t?`<h3>${t}</h3>`:'')+`<div class="ljs">${a.map(loja).join('')}</div>`:'';
+  const com=ls.filter(l=>l.n30),sem=ls.filter(l=>!l.n30);
+  $('goog').innerHTML=ord==='n30'?gr('Receberam avaliação nova',com)+gr('Sem avaliação nova: vale pedir para o cliente na entrega da moto',sem):gr('',ls);
 }
 function filtros(){
   const us=[...new Set(lojas.map(l=>l.uf))];
@@ -313,7 +319,7 @@ Promise.all(['meta','instagram','google'].map(ler)).then(([m,i,g])=>{
   if(m.instagram_ok!==false&&e1.length)av.push('Instagram sem coleta: '+nomes(e1)+'.');
   if(m.google_ok!==false&&e2.length)av.push('Google sem coleta: '+nomes(e2)+'.');
   $('aviso').hidden=!av.length;$('aviso').textContent=av.join(' ');
-  $('copiar').hidden=$('ufs').hidden=$('graf').hidden=$('main').hidden=false;filtros();document.body.classList.add('anima');tudo();setTimeout(()=>document.body.classList.remove('anima'),900);
+  $('copiar').hidden=$('ufs').hidden=$('graf').hidden=$('kpis').hidden=$('main').hidden=false;filtros();document.body.classList.add('anima');tudo();setTimeout(()=>document.body.classList.remove('anima'),900);
 });
 }
 </script>
