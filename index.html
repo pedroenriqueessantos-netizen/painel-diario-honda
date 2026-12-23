@@ -100,12 +100,12 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
   <div class="head"><div><h2 id="titulo">Carregando os dados do dia</h2><p class="sub" id="lead"></p></div><div class="seg" id="ufs" role="group" aria-label="Filtrar por estado" hidden></div></div>
   <main id="main" hidden>
     <div class="kpis" id="kpis"></div>
-    <section class="card"><div class="head"><div><h2>Ritmo da rede</h2><p class="sub" id="rsub"></p></div><span id="rdica" aria-live="polite"></span></div><div class="cols" id="ritmo"></div></section>
-    <section class="card"><div><h2>Lojas para acionar</h2><p class="sub">Tempo sem post, até ontem. Clique na loja para ver a ficha.</p></div><div class="stop" id="paradas"></div></section>
-      <section class="card"><div class="head"><div><h2>Quem mais postou</h2><p class="sub">Feed e reels, sem stories</p></div>
+    <section class="card ig"><div class="head"><div><h2>Ritmo da rede</h2><p class="sub" id="rsub"></p></div><span id="rdica" aria-live="polite"></span></div><div class="cols" id="ritmo"></div></section>
+    <section class="card ig"><div><h2>Lojas para acionar</h2><p class="sub">Tempo sem post, até ontem. Clique na loja para ver a ficha.</p></div><div class="stop" id="paradas"></div></section>
+      <section class="card ig"><div class="head"><div><h2>Quem mais postou</h2><p class="sub">Feed e reels, sem stories</p></div>
         <div class="seg" id="per" role="group" aria-label="Período"><button id="per1" data-p="1">Ontem</button><button id="per7" data-p="7">7 dias</button><button id="per30" data-p="30">30 dias</button></div></div>
         <table class="stack" id="rank"></table></section>
-    <section class="card"><div><h2>Constância em 30 dias</h2><p class="sub">Cada quadrado é um dia. Quanto mais forte o azul, mais posts.</p></div>
+    <section class="card ig"><div><h2>Constância em 30 dias</h2><p class="sub">Cada quadrado é um dia. Quanto mais forte o azul, mais posts.</p></div>
       <div id="grade"></div>
       <div class="key"><span>Posts no dia:</span><span><i></i>0</span><span><i class="p1"></i>1</span><span><i class="p2"></i>2</span><span><i class="p3"></i>3 ou mais</span><span id="dica" aria-live="polite"></span></div></section>
     <section class="card"><div><h2>Avaliações no Google</h2><p class="sub">Ordenado por avaliações novas em 30 dias. As de 3 estrelas ou menos também são desse período.</p></div><table class="stack" id="goog"></table></section>
@@ -127,6 +127,7 @@ const add=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n
 const br=(d,o)=>new Date(d+'T12:00:00Z').toLocaleDateString('pt-BR',{timeZone:'UTC',...o});
 const ler=n=>fetch('data/'+n+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 const vis=()=>lojas.filter(l=>!uf||l.uf===uf);
+const semIg=()=>lojas.every(l=>!l.tem);
 const comIg=()=>vis().filter(l=>l.ok);
 const nomes=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a.at(-1);
 
@@ -145,7 +146,7 @@ function preparar(ig,gg){
     const ini=add(ontem,-29),px=(r.posts||[]).map(p=>({...p,d:dia(p.ts)})).filter(p=>p.d<=ontem);
     const ant=Array.from({length:7},(_,i)=>add(ontem,-7-i)).reduce((s,d)=>s+(c[d]||0),0);
     const baixas=g.avaliacoes?g.avaliacoes.filter(a=>a.estrelas!=null&&a.estrelas<=3&&new Date(meta.atualizado_em)-new Date(a.ts)<=30*864e5).length:null;
-    return{...u,c,ant,baixas,seg:r.seguidores,dseg:s30&&r.seguidores!=null?r.seguidores-s30.seguidores:null,px,p30:px.filter(p=>p.d>=ini),ok:!!r.coletado_em&&dia(r.coletado_em)===hoje,erro:r.erro,gerro:g.erro,
+    return{...u,tem:!!r.coletado_em,c,ant,baixas,seg:r.seguidores,dseg:s30&&r.seguidores!=null?r.seguidores-s30.seguidores:null,px,p30:px.filter(p=>p.d>=ini),ok:!!r.coletado_em&&dia(r.coletado_em)===hoje,erro:r.erro,gerro:g.erro,
       s:{1:soma(1),7:soma(7),30:soma(30)},ativos:dias.filter(d=>c[d]).length,
       parada:ult?Math.round((new Date(ontem)-new Date(ult))/864e5):null,
       at,maps:g.link_maps,n7:novas(7),n30:novas(30),dn:at?.nota!=null&&a30?.nota!=null?+(at.nota-a30.nota).toFixed(1):null};
@@ -170,15 +171,24 @@ function ficha(l){
   const sem=['seg','ter','qua','qui','sex','sáb','dom'].map((r,i)=>{const k=l.p30.filter(p=>(new Date(p.d+'T12:00:00Z').getUTCDay()+6)%7===i).length;return{n:k,b:k,r,t:`${r}: ${pl(k,'post','posts')}`}});
   const q=(t,x,s)=>`<div><span class="sub">${t}</span><strong>${x}</strong><span class="sub">${s}</span></div>`;
   const ult=[...l.px].sort((a,b)=>tempo(b.ts)-tempo(a.ts)).slice(0,6);
-  $('ficha').innerHTML=`<div class="head"><div><h2 id="fnome">${esc(l.nome)}</h2><p class="sub">${esc(l.cidade)}${l.instagram?` · <a href="${insta(l)}" target="_blank" rel="noopener">@${esc(l.instagram)}</a>`:''}${l.ok?'':' · sem coleta hoje'}</p></div><button id="fechar">Fechar</button></div>
-  <div class="nums">${q('Posts em 7 dias',l.s[7],`antes: ${l.ant}`)}${q('Posts em 30 dias',l.s[30],`${pl(l.ativos,'dia','dias')} com post`)}${q('Sem post há',l.parada==null?'—':l.parada?pl(l.parada,'dia','dias'):'em dia','até ontem')}${q('Seguidores',fmt(l.seg),l.dseg==null?'histórico em formação':mais(l.dseg)+' em 30 dias')}</div>
+  $('ficha').innerHTML=`<div class="head"><div><h2 id="fnome">${esc(l.nome)}</h2><p class="sub">${esc(l.cidade)}${l.instagram?` · <a href="${insta(l)}" target="_blank" rel="noopener">@${esc(l.instagram)}</a>`:''}${l.ok||semIg()?'':' · sem coleta hoje'}</p></div><button id="fechar">Fechar</button></div>
+  ${semIg()?'':`<div class="nums">${q('Posts em 7 dias',l.s[7],`antes: ${l.ant}`)}${q('Posts em 30 dias',l.s[30],`${pl(l.ativos,'dia','dias')} com post`)}${q('Sem post há',l.parada==null?'—':l.parada?pl(l.parada,'dia','dias'):'em dia','até ontem')}${q('Seguidores',fmt(l.seg),l.dseg==null?'histórico em formação':mais(l.dseg)+' em 30 dias')}</div>
   <section><h3>Em que dias da semana posta</h3><p class="sub">${n?`Últimos 30 dias: ${reels} reels e ${n-reels} no feed.`:'Nenhum post nos últimos 30 dias.'}</p><div class="cols">${cols(sem,70)}</div></section>
-  <section><h3>Últimos posts</h3><div class="posts">${ult.map(p=>{const t=`${br(p.d,{day:'2-digit',month:'2-digit'})} · ${p.tipo==='REELS'?'Reels':'Feed'}`;return/^https:\/\//.test(p.link||'')?`<a href="${esc(p.link)}" target="_blank" rel="noopener">${t}</a>`:`<span>${t}</span>`}).join('')||'<span>Nenhum post no histórico</span>'}</div></section>
+  <section><h3>Últimos posts</h3><div class="posts">${ult.map(p=>{const t=`${br(p.d,{day:'2-digit',month:'2-digit'})} · ${p.tipo==='REELS'?'Reels':'Feed'}`;return/^https:\/\//.test(p.link||'')?`<a href="${esc(p.link)}" target="_blank" rel="noopener">${t}</a>`:`<span>${t}</span>`}).join('')||'<span>Nenhum post no histórico</span>'}</div></section>`}
   <section><h3>Google</h3><p>Nota ${nota(l.at?.nota)} em ${fmt(l.at?.total)} avaliações, ${mais(l.n30)} em 30 dias.${l.baixas?` ${l.baixas===1?'Uma nova tem':l.baixas+' novas têm'} 3 estrelas ou menos.`:''}${/^https:\/\//.test(l.maps||'')?` <a href="${esc(l.maps)}" target="_blank" rel="noopener">Abrir no Maps</a>`:''}</p></section>`;
   $('fechar').onclick=()=>$('ficha').close();
   $('ficha').showModal();
 }
+function topoGoogle(){
+  const v=vis().filter(l=>l.at),t=v.reduce((s,l)=>s+l.at.total,0),n=v.reduce((s,l)=>s+(l.n30||0),0),b=v.reduce((s,l)=>s+(l.baixas||0),0),com=v.filter(l=>l.baixas),sem=v.filter(l=>l.n30===0);
+  const med=v.reduce((s,l)=>s+l.at.nota*l.at.total,0)/t;
+  $('titulo').textContent=`${n===0?'Nenhuma avaliação nova':pl(n,'avaliação nova','avaliações novas')} no Google em 30 dias`;
+  $('lead').textContent=b?`${b===1?'Uma tem':b+' têm'} 3 estrelas ou menos: ${nomes(com.map(l=>`${l.nome} (${l.baixas})`))}.`:'Nenhuma com 3 estrelas ou menos.';
+  const k=(a,x,s)=>`<div class="card"><span class="sub">${a}</span><strong>${x}</strong><span class="sub">${s}</span></div>`;
+  $('kpis').innerHTML=k('Nota média',t?med.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}):'—','ponderada pelo total de avaliações')+k('Total de avaliações',fmt(t),`em ${pl(v.length,'loja','lojas')}`)+k('3 estrelas ou menos',b,'em 30 dias')+k('Sem avaliação nova',sem.length,`de ${v.length}, em 30 dias`);
+}
 function topo(){
+  if(semIg())return topoGoogle();
   const v=comIg(),sem=paradas(),tot=v.reduce((s,l)=>s+l.s[1],0),m=[...v].sort((a,b)=>b.s[1]-a.s[1])[0];
   const quando=br(ontem,{weekday:'long',day:'2-digit',month:'2-digit'});
   $('titulo').textContent=!v.length?'Instagram sem coleta hoje':sem.length?(sem.length===v.length?'Nenhuma loja postou ontem':`${sem.length} de ${v.length} lojas não ${sem.length===1?'postou':'postaram'} ontem`):'Todas as lojas postaram ontem';
@@ -205,7 +215,7 @@ function filtros(){
   const us=[...new Set(lojas.map(l=>l.uf))];
   $('ufs').innerHTML=['',...us].map(u=>`<button id="uf-${esc(u||'todas')}" data-u="${esc(u)}" aria-pressed="${u===uf}">${esc(u||'Todas')}</button>`).join('');
 }
-function tudo(){topo();ritmo();grade();listas()}
+function tudo(){document.querySelectorAll('.ig').forEach(s=>s.hidden=semIg());topo();ritmo();grade();listas()}
 $('copiar').addEventListener('click',async e=>{
     const b=e.currentTarget;
     const p=paradas(),t=(meta.amostra?'[EXEMPLO] ':'')+`Painel Honda${uf?' '+uf:''} | ${br(ontem,{day:'2-digit',month:'2-digit'})}\n${$('titulo').textContent}\n${$('lead').textContent}`+(p.length?'\n\nAcionar hoje:\n'+p.map(l=>`• ${l.nome}: ${l.parada==null?'nenhum post no histórico':pl(l.parada,'dia','dias')+' sem post'}`).join('\n'):'');
@@ -226,7 +236,8 @@ Promise.all(['meta','instagram','google'].map(ler)).then(([m,i,g])=>{
   $('amostra').hidden=!m.amostra;
   const av=[];
   if(!m.amostra&&Date.now()-new Date(m.atualizado_em)>36*36e5)av.push('Os dados estão atrasados: a coleta diária não rodou.');
-  if(m.instagram_ok===false)av.push('A última coleta do Instagram falhou. Confira o token da Meta.');
+  if(semIg())av.push('Instagram ainda não conectado. Por enquanto, o painel mostra só o Google.');
+  else if(m.instagram_ok===false)av.push('A última coleta do Instagram falhou. Confira o token da Meta.');
   if(m.google_ok===false)av.push('A última coleta do Google falhou. Confira a chave do Apify ou do Google.');
   const e1=lojas.filter(l=>l.erro).map(l=>l.nome),e2=lojas.filter(l=>l.gerro).map(l=>l.nome);
   if(m.instagram_ok!==false&&e1.length)av.push('Instagram sem coleta: '+nomes(e1)+'.');
