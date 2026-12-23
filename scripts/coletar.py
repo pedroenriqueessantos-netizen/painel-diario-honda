@@ -8,13 +8,16 @@ Google:    Google Places API (New) -> nota média e total de avaliações de cad
 
 Variáveis de ambiente (Secrets do repositório no GitHub):
   META_TOKEN         token de acesso da Meta (de preferência usuário do sistema, sem expiração)
-  IG_USER_ID         ID da conta de Instagram comercial ligada ao token (a "conta que consulta")
+  IG_USER_ID         ID da conta de Instagram comercial ligada ao token (a "conta que consulta");
+                     opcional: sem ele, é descoberto pelo token
+  APIFY_TOKEN        token do Apify (Google e, sem a chave da Meta, também o Instagram)
   GOOGLE_PLACES_KEY  chave da Google Places API (New)
 
 Sem dependências externas: só biblioteca padrão do Python 3.10+.
 """
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -31,6 +34,10 @@ DIAS_GUARDADOS = 400  # quanto histórico de posts manter
 
 META_TOKEN = os.environ.get("META_TOKEN", "").strip()
 IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
+APIFY_TOKEN = os.environ.get("APIFY_TOKEN", "").strip()
+APIFY_ATOR = "compass~crawler-google-places"
+ATOR_IG_PERFIL = "apify~instagram-profile-scraper"
+ATOR_IG_POSTS = "apify~instagram-post-scraper"
 GOOGLE_KEY = os.environ.get("GOOGLE_PLACES_KEY", "").strip()
 GRAPH = f"https://graph.facebook.com/{CONFIG.get('graph_api_versao', 'v22.0')}"
 
@@ -73,13 +80,104 @@ def http_json(url, metodo="GET", corpo=None, cabecalhos=None, tentativas=3):
 
 # ---------------------------------------------------------------- Instagram
 
+def chave_post(p):
+    """O código do link é o mesmo na Meta e no Apify, então trocar de fonte não duplica posts."""
+    achado = re.search(r"/(?:p|reel|reels|tv)/([^/?#]+)", p.get("link") or "")
+    return achado.group(1) if achado else p["id"]
+
+
+def registrar_perfil(reg, novos, agora, nome, seguidores, total):
+    """Junta os posts novos ao histórico do perfil. Os horários ficam sempre em UTC, no formato da Meta."""
+    juntos = {chave_post(p): p for p in reg.get("posts", [])}
+    juntos.update({chave_post(p): p for p in novos})
+    limite = (agora - timedelta(days=DIAS_GUARDADOS)).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    hoje = agora.astimezone(FUSO).date().isoformat()
+    hist = [s for s in reg.get("seguidores_hist", []) if s["data"] != hoje]
+    return {
+        "nome": nome, "seguidores": seguidores, "total_posts": total,
+        "seguidores_hist": (hist + [{"data": hoje, "seguidores": seguidores}])[-120:],
+        "posts": sorted((p for p in juntos.values() if p["ts"] >= limite), key=lambda p: p["ts"], reverse=True),
+        "coletado_em": agora.isoformat(),
+    }
+
+
+def post_do_apify(p):
+    ts = datetime.fromisoformat(p["timestamp"].replace("Z", "+00:00")).astimezone(timezone.utc)
+    codigo = p.get("shortCode") or p["id"]
+    return {"id": str(p.get("id") or codigo), "ts": ts.strftime("%Y-%m-%dT%H:%M:%S+0000"),
+            "tipo": "REELS" if p.get("productType") == "clips" or p.get("type") == "Video" else "FEED",
+            "link": p.get("url") or f"https://www.instagram.com/p/{codigo}/"}
+
+
+def coletar_instagram_apify(agora, base):
+    """Lê os perfis públicos pelo Apify, sem login. Por dia: 1 resultado por perfil (seguidores e 12 últimos posts).
+    Só na primeira vez de cada perfil busca também os posts dos últimos 31 dias."""
+    unidades = {u["instagram"].lower(): u for u in CONFIG["unidades"] if u.get("instagram")}
+    try:
+        perfis = apify_executar({"usernames": list(unidades)}, ATOR_IG_PERFIL)
+    except Exception as e:
+        msg = str(e).replace(APIFY_TOKEN, "***")[:300]
+        print(f"[erro] Instagram (Apify): {msg}", file=sys.stderr)
+        for u in unidades.values():
+            base.setdefault(u["instagram"], {"posts": []})["erro"] = msg
+        return base, False
+    lidos = {(p.get("username") or "").lower(): p for p in perfis if p.get("followersCount") is not None}
+
+    faltam = [n for n in unidades if n in lidos and not base.get(unidades[n]["instagram"], {}).get("mes_lido")]
+    antigos, mes_ok = {}, False
+    if faltam:
+        try:
+            itens = apify_executar({"username": faltam, "resultsLimit": 45, "skipPinnedPosts": False,
+                                    "onlyPostsNewerThan": "31 days"}, ATOR_IG_POSTS)
+            mes_ok = True
+            for p in itens:
+                achado = re.search(r"instagram\.com/([^/?#]+)", p.get("inputUrl") or "")
+                dono = (achado.group(1) if achado else p.get("ownerUsername") or "").lower()
+                if dono in unidades and p.get("timestamp"):
+                    antigos.setdefault(dono, []).append(post_do_apify(p))
+        except Exception as e:
+            print(f"[aviso] Posts do mês (Apify): {str(e).replace(APIFY_TOKEN, '***')[:300]}", file=sys.stderr)
+
+    ok = False
+    for nome, u in unidades.items():
+        user, reg = u["instagram"], base.get(u["instagram"], {"posts": []})
+        d = lidos.get(nome)
+        if not d:
+            reg["erro"] = "perfil não veio na coleta de hoje"
+            print(f"[erro] @{user}: {reg['erro']}", file=sys.stderr)
+            base[user] = reg
+            continue
+        novos = antigos.get(nome, []) + [post_do_apify(p) for p in d.get("latestPosts") or [] if p.get("timestamp")]
+        base[user] = registrar_perfil(reg, novos, agora, d.get("fullName") or u["nome"],
+                                      d.get("followersCount"), d.get("postsCount"))
+        base[user]["mes_lido"] = bool(reg.get("mes_lido") or mes_ok)
+        ok = True
+        print(f"[ok] @{user}: {len(base[user]['posts'])} posts no histórico")
+    return base, ok
+
+
+def descobrir_conta_ig():
+    """Sem IG_USER_ID, usa a primeira conta de Instagram ligada a uma Página que o token enxerga."""
+    global IG_USER_ID
+    try:
+        r = http_json(f"{GRAPH}/me/accounts?" + urllib.parse.urlencode(
+            {"fields": "name,instagram_business_account", "limit": 100, "access_token": META_TOKEN}))
+        IG_USER_ID = next((p["instagram_business_account"]["id"] for p in r.get("data", [])
+                           if p.get("instagram_business_account")), "")
+    except Exception as e:
+        print(f"[erro] Conta de consulta da Meta: {str(e).replace(META_TOKEN, '***')[:300]}", file=sys.stderr)
+
+
 def coletar_instagram(agora):
     base = ler_json("instagram.json", {})
+    if META_TOKEN and not IG_USER_ID:
+        descobrir_conta_ig()
     if not (META_TOKEN and IG_USER_ID):
+        if APIFY_TOKEN:
+            return coletar_instagram_apify(agora, base)
         print("[aviso] META_TOKEN/IG_USER_ID ausentes: Instagram não coletado", file=sys.stderr)
         return base, False
 
-    limite = (agora - timedelta(days=DIAS_GUARDADOS)).isoformat()
     ok = False
     for u in CONFIG["unidades"]:
         user = u.get("instagram")
@@ -101,34 +199,12 @@ def coletar_instagram(agora):
             base[user] = reg
             continue
 
-        existentes = {p["id"]: p for p in reg.get("posts", [])}
-        for m in bd.get("media", {}).get("data", []):
-            existentes[m["id"]] = {
-                "id": m["id"],
-                "ts": m["timestamp"],
-                "tipo": m.get("media_product_type") or m.get("media_type"),
-                "link": m.get("permalink", ""),
-            }
-        # timestamps da Meta vêm como 2026-11-09T21:14:05+0000
-        def norm(ts):
-            return datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z").isoformat()
-        posts = sorted(existentes.values(), key=lambda p: p["ts"], reverse=True)
-        posts = [p for p in posts if norm(p["ts"]) >= limite]
-
-        seg = reg.get("seguidores_hist", [])
-        hoje = agora.astimezone(FUSO).date().isoformat()
-        seg = [s for s in seg if s["data"] != hoje] + [
-            {"data": hoje, "seguidores": bd.get("followers_count")}]
-
-        base[user] = {
-            "nome": bd.get("name") or u["nome"],
-            "foto": bd.get("profile_picture_url", ""),
-            "seguidores": bd.get("followers_count"),
-            "total_posts": bd.get("media_count"),
-            "seguidores_hist": seg[-120:],
-            "posts": posts,
-            "coletado_em": agora.isoformat(),
-        }
+        novos = [{"id": m["id"], "ts": m["timestamp"],
+                  "tipo": m.get("media_product_type") or m.get("media_type"),
+                  "link": m.get("permalink", "")} for m in bd.get("media", {}).get("data", [])]
+        base[user] = registrar_perfil(reg, novos, agora, bd.get("name") or u["nome"],
+                                      bd.get("followers_count"), bd.get("media_count"))
+        posts = base[user]["posts"]
         ok = True
         print(f"[ok] @{user}: {len(posts)} posts no histórico")
     if not ok:
@@ -218,18 +294,15 @@ def resolver_place_id(u, cache):
     return pid
 
 
-APIFY_TOKEN = os.environ.get("APIFY_TOKEN", "").strip()
-APIFY_ATOR = "compass~crawler-google-places"
 
 
-def apify_executar(entrada):
+def apify_executar(entrada, ator=APIFY_ATOR):
     """Inicia uma execução do Apify, espera terminar (sem iniciar outra em paralelo) e devolve os itens."""
     tok = urllib.parse.urlencode({"token": APIFY_TOKEN})
-    run = http_json(f"https://api.apify.com/v2/acts/{APIFY_ATOR}/runs?{tok}&memory=2048&timeout=900",
+    run = http_json(f"https://api.apify.com/v2/acts/{ator}/runs?{tok}&timeout=900" + ("&memory=2048" if ator == APIFY_ATOR else ""),
                     "POST", entrada, tentativas=1)["data"]
     rid, ds = run["id"], run["defaultDatasetId"]
-    print(f"   Apify: execução iniciada ({len(entrada.get('startUrls', []))} perfis por ID, "
-          f"{len(entrada.get('searchStringsArray', []))} por busca)")
+    print(f"   Apify: execução iniciada ({ator})")
     import time
     status = run.get("status")
     for _ in range(100):  # até ~16 min
