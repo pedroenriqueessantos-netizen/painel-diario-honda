@@ -1,15 +1,15 @@
-name: Atualização diária
+name: Atualização semanal
 
 on:
   schedule:
-    # Várias tentativas pela manhã (horário UTC; Cuiabá = UTC-4). A primeira que rodar faz a coleta
-    # do dia e as outras são puladas. Minutos "quebrados" porque o GitHub atrasa muito os horários cheios.
-    - cron: "53 10 * * *"   # 06:53
-    - cron: "17 11 * * *"   # 07:17
-    - cron: "41 11 * * *"   # 07:41
-    - cron: "13 12 * * *"   # 08:13
-    - cron: "47 12 * * *"   # 08:47
-    - cron: "19 14 * * *"   # 10:19 (reserva)
+    # Toda segunda de manhã (horário UTC; Cuiabá = UTC-4). A primeira tentativa que rodar faz a coleta
+    # da semana e as outras são puladas. Terça é a reserva, se a segunda falhar.
+    # Minutos "quebrados" porque o GitHub atrasa muito os horários cheios.
+    - cron: "53 10 * * 1"   # segunda, 06:53
+    - cron: "41 11 * * 1"   # segunda, 07:41
+    - cron: "47 12 * * 1"   # segunda, 08:47
+    - cron: "19 14 * * 1"   # segunda, 10:19
+    - cron: "17 11 * * 2"   # terça, 07:17 (reserva)
   workflow_dispatch: {}      # botão "Run workflow" para rodar na hora
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Ver se a coleta de hoje já foi feita
+      - name: Ver se a coleta da semana já foi feita
         id: hoje
         env:
           TEM_META: ${{ secrets.META_TOKEN != '' && '1' || '' }}
@@ -40,12 +40,14 @@ jobs:
           TEM_GOOGLE: ${{ secrets.GOOGLE_PLACES_KEY != '' && '1' || '' }}
         run: |
           HOJE=$(TZ=America/Cuiaba date +%Y-%m-%d)
+          SEGUNDA=$(TZ=America/Cuiaba date -d "-$(( $(TZ=America/Cuiaba date +%u) - 1 )) days" +%Y-%m-%d)
+          ULTIMA=$(cat data/coleta_agendada.txt 2>/dev/null || true)
           echo "data=$HOJE" >> "$GITHUB_OUTPUT"
           if [ -z "$TEM_META$TEM_APIFY$TEM_GOOGLE" ]; then
             echo "::notice::Chaves ainda não cadastradas em Settings > Secrets; coleta pulada."
             echo "pular=1" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$(cat data/coleta_agendada.txt 2>/dev/null)" = "$HOJE" ]; then
-            echo "Coleta de $HOJE já feita; pulando."
+          elif [ "${{ github.event_name }}" = "schedule" ] && [[ -n "$ULTIMA" && ! "$ULTIMA" < "$SEGUNDA" ]]; then
+            echo "Coleta da semana já feita em $ULTIMA; pulando."
             echo "pular=1" >> "$GITHUB_OUTPUT"
           fi
 
@@ -74,7 +76,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sem mudanças"
           else
-            git commit -m "Coleta diária $(TZ=America/Cuiaba date +%Y-%m-%d)"
+            git commit -m "Coleta semanal $(TZ=America/Cuiaba date +%Y-%m-%d)"
             git pull --rebase -q || true
             git push
           fi

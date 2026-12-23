@@ -1,8 +1,8 @@
-# Painel Diário Honda
+# Painel Semanal Honda
 
-Mostra, toda manhã, quais lojas Honda Cometa Motocenter postaram no Instagram e como estão as avaliações no Google. Inspirado no Painel Diário Cometa (4 rodas), de João Paulo Lima; o coletor é uma adaptação do dele.
+Mostra, toda segunda de manhã, quais lojas Honda Cometa Motocenter postaram no Instagram e como estão as avaliações no Google. Inspirado no Painel Diário Cometa (4 rodas), de João Paulo Lima; o coletor é uma adaptação do dele.
 
-**Os dados em `data/` são de exemplo** até a primeira coleta real, que apaga tudo que é exemplo antes de gravar.
+Os dados em `data/` são da última coleta. Enquanto não houver chave da Meta, só o Google é coletado.
 
 ## Colocar no ar
 1. Em **Settings → Secrets and variables → Actions**, crie os segredos abaixo. Nunca coloque os valores em arquivo ou mensagem.
@@ -17,7 +17,7 @@ Dá para começar só com uma das fontes: a outra aparece como "sem coleta" até
 
 No lugar do Apify, dá para usar `GOOGLE_PLACES_KEY`. Nesse caso, as avaliações novas só aparecem depois de alguns dias de histórico.
 
-2. Em **Actions → Atualização diária → Run workflow**, faça a primeira coleta. Depois ela roda sozinha de manhã.
+2. Em **Actions → Atualização semanal → Run workflow**, faça a primeira coleta. Depois ela roda sozinha toda segunda de manhã, com reserva na terça.
 3. Confira em `data/places.json` se o Google achou a loja certa de cada cidade. Se errou, preencha `google_place_id` no `config.json`.
 
 ## Publicar o site

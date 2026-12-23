@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Coleta diária do Painel Diário Honda.
+"""Coleta semanal do Painel Semanal Honda.
 
 Adaptado do coletor do Painel Diário Cometa (4 rodas), de João Paulo Lima.
 
