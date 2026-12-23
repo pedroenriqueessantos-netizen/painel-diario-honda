@@ -9,9 +9,11 @@ Mostra, toda manhã, quais lojas Honda Cometa Motocenter postaram no Instagram e
 
 | Nome | O que é |
 |---|---|
-| `META_TOKEN` | token do usuário do sistema no Business Manager |
+| `META_TOKEN` | token do usuário do sistema no Business Manager, com `instagram_basic`, `instagram_manage_insights`, `pages_read_engagement`, `pages_show_list`, `ads_read` e `business_management` |
 | `IG_USER_ID` | ID da conta comercial de Instagram que faz a consulta |
 | `APIFY_TOKEN` | conta do Apify, que lê o Google Maps (cobra por uso) |
+
+Dá para começar só com uma das fontes: a outra aparece como "sem coleta" até a chave ser cadastrada.
 
 No lugar do Apify, dá para usar `GOOGLE_PLACES_KEY`. Nesse caso, as avaliações novas só aparecem depois de alguns dias de histórico.
 

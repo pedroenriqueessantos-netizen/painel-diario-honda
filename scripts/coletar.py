@@ -246,8 +246,16 @@ def apify_executar(entrada):
 def coletar_google_apify(agora, base, cache):
     """Nota, total e datas das avaliações recentes via Apify, numa única execução para todos os perfis."""
     hoje = agora.astimezone(FUSO).date().isoformat()
-    desde = (agora - timedelta(days=31)).date().isoformat()
     unidades = CONFIG["unidades"]
+    # O Apify cobra por avaliação lida: na 1ª vez lê 31 dias; depois, só desde a última coleta (com 2 dias de folga).
+    ultimas = []
+    for u in unidades:
+        reg = base.get(u["id"], {})
+        hist = reg.get("historico", [])
+        ultimas.append(hist[-1]["data"] if hist and "avaliacoes" in reg else "")
+    desde = (agora - timedelta(days=31)).date().isoformat()
+    if ultimas and all(ultimas):
+        desde = max(desde, (datetime.fromisoformat(min(ultimas)) - timedelta(days=2)).date().isoformat())
     pid_de = {u["id"]: (u.get("google_place_id") or cache.get(u["id"], {}).get("place_id") or "") for u in unidades}
     entrada = {"language": "pt-BR", "maxReviews": 150, "reviewsSort": "newest",
                "reviewsStartDate": desde, "maxImages": 0, "scrapeContacts": False,
