@@ -1,0 +1,72 @@
+{
+ "honda-alta-floresta": {
+  "place_id": "ChIJCVH8LbsxqpMR24Vg9SdcHaA",
+  "consulta": "Honda Cometa Motocenter Alta Floresta MT",
+  "nome": "Honda Cometa Motocenter - Alta Floresta"
+ },
+ "honda-caceres": {
+  "place_id": "ChIJn7GtDw__mpMRoUnuzjYtXMg",
+  "consulta": "Honda Cometa Motocenter Cáceres MT",
+  "nome": "Honda Cometa Motocenter - Cáceres MT"
+ },
+ "honda-colider": {
+  "place_id": "ChIJ-Y1DtqOJB5MRsckIVwePdEc",
+  "consulta": "Honda Cometa Motocenter Colíder MT",
+  "nome": "Honda Cometa Motocenter - Colíder"
+ },
+ "honda-pontes-e-lacerda": {
+  "place_id": "ChIJCY-b8ILvlpMRhVrHJ20E4Es",
+  "consulta": "Honda Cometa Motocenter Pontes e Lacerda MT",
+  "nome": "Honda Cometa Motocenter - Lacerda"
+ },
+ "honda-campo-grande": {
+  "place_id": "ChIJaf_A52rphpQRXhsgRgMzeuc",
+  "consulta": "Honda Cometa Motocenter Campo Grande MS",
+  "nome": "Honda Cometa Motocenter - Campo Grande"
+ },
+ "honda-paranaiba": {
+  "place_id": "ChIJ8x4HI5JlmZQRhFDU7DDPQ1A",
+  "consulta": "Honda Cometa Motocenter Paranaíba MS",
+  "nome": "Honda Cometa Motocenter: Concessionária, Consórcio, Motos em Paranaíba MS"
+ },
+ "honda-ananindeua": {
+  "place_id": "ChIJD0u0cYlfpJIRBttnFLPKwRE",
+  "consulta": "Honda Cometa Motocenter Ananindeua PA",
+  "nome": "Honda Cometa Motocenter - Ananindeua PA"
+ },
+ "honda-belem": {
+  "place_id": "ChIJsy0vtVONpJIRwQrrwPrXa1U",
+  "consulta": "Honda Cometa Motocenter Belém PA",
+  "nome": "Honda Cometa Motocenter - Belém PA"
+ },
+ "honda-manaus": {
+  "place_id": "ChIJ3ysVAhEabJIRq5-2YCYqa7Q",
+  "consulta": "Honda Cometa Motocenter Manaus AM",
+  "nome": "Honda Cometa Motocenter - Manaus"
+ },
+ "honda-sao-gabriel": {
+  "place_id": "ChIJo4ZN3B0NAJIRqi6fsbhaVCg",
+  "consulta": "Honda Cometa Motocenter São Gabriel da Cachoeira AM",
+  "nome": "Honda Cometa Motocenter - São Gabriel da Cachoeira"
+ },
+ "honda-tabatinga": {
+  "place_id": "ChIJ8wVwT0Hx8pERhIBTxqRX62Q",
+  "consulta": "Honda Cometa Motocenter Tabatinga AM",
+  "nome": "Honda Cometa Motocenter - Tabatinga"
+ },
+ "honda-tefe": {
+  "place_id": "ChIJqaafCW0fGpIRA71t8cnJXjY",
+  "consulta": "Honda Cometa Motocenter Tefé AM",
+  "nome": "Honda Cometa Motocenter - Tefé"
+ },
+ "honda-ji-parana": {
+  "place_id": "ChIJe6TZ2s-byZMRStjHj1xlbj0",
+  "consulta": "Honda Cometa Motocenter Ji-Paraná RO",
+  "nome": "Honda Cometa Motocenter - Ji Paraná"
+ },
+ "honda-ouro-preto": {
+  "place_id": "ChIJ17jQizLXy5MRq73bLB8lQJ0",
+  "consulta": "Honda Cometa Motocenter Ouro Preto do Oeste RO",
+  "nome": "Honda Cometa Motocenter - Ouro Preto do Oeste RO"
+ }
+}
