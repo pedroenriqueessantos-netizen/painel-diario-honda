@@ -1,0 +1,31 @@
+# Painel Diário Honda
+
+Mostra, toda manhã, quais lojas Honda Cometa Motocenter postaram no Instagram e como estão as avaliações no Google. Inspirado no Painel Diário Cometa (4 rodas), de João Paulo Lima; o coletor é uma adaptação do dele.
+
+**Os dados em `data/` são de exemplo** até a primeira coleta real, que apaga tudo que é exemplo antes de gravar.
+
+## Colocar no ar
+1. Em **Settings → Secrets and variables → Actions**, crie os segredos abaixo. Nunca coloque os valores em arquivo ou mensagem.
+
+| Nome | O que é |
+|---|---|
+| `META_TOKEN` | token do usuário do sistema no Business Manager |
+| `IG_USER_ID` | ID da conta comercial de Instagram que faz a consulta |
+| `APIFY_TOKEN` | conta do Apify, que lê o Google Maps (cobra por uso) |
+
+No lugar do Apify, dá para usar `GOOGLE_PLACES_KEY`. Nesse caso, as avaliações novas só aparecem depois de alguns dias de histórico.
+
+2. Em **Actions → Atualização diária → Run workflow**, faça a primeira coleta. Depois ela roda sozinha de manhã.
+3. Confira em `data/places.json` se o Google achou a loja certa de cada cidade. Se errou, preencha `google_place_id` no `config.json`.
+
+## Publicar o site
+O repositório nasce privado, e a coleta funciona assim mesmo. Para ter um link público:
+1. No plano gratuito, o Pages só publica repositório público. Aí os dados coletados também ficam públicos.
+2. Em **Settings → Pages → Source**, escolha **GitHub Actions**.
+3. Em **Settings → Secrets and variables → Actions → Variables**, crie `PUBLICAR_SITE` com o valor `sim`.
+
+## Mudar as lojas
+Edite `config.json`. Para acompanhar só o Google de uma unidade, deixe `instagram` vazio.
+
+## Ver com dados de exemplo
+`python3 scripts/gerar_amostra.py` e depois `python3 -m http.server`.

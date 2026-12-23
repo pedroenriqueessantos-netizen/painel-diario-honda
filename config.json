@@ -1,0 +1,160 @@
+{
+  "fuso": "America/Cuiaba",
+  "graph_api_versao": "v22.0",
+  "unidades": [
+    {
+      "id": "honda-alta-floresta",
+      "nome": "Alta Floresta",
+      "cidade": "Alta Floresta/MT",
+      "uf": "MT",
+      "marca": "Honda",
+      "instagram": "hondacometaaltafloresta",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Alta Floresta MT",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-caceres",
+      "nome": "Cáceres",
+      "cidade": "Cáceres/MT",
+      "uf": "MT",
+      "marca": "Honda",
+      "instagram": "hondacometacaceresoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Cáceres MT",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-colider",
+      "nome": "Colíder",
+      "cidade": "Colíder/MT",
+      "uf": "MT",
+      "marca": "Honda",
+      "instagram": "hondacometacolideroficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Colíder MT",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-pontes-e-lacerda",
+      "nome": "Pontes e Lacerda",
+      "cidade": "Pontes e Lacerda/MT",
+      "uf": "MT",
+      "marca": "Honda",
+      "instagram": "hondacometalacerdaoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Pontes e Lacerda MT",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-campo-grande",
+      "nome": "Campo Grande",
+      "cidade": "Campo Grande/MS",
+      "uf": "MS",
+      "marca": "Honda",
+      "instagram": "hondacometacampograndeoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Campo Grande MS",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-paranaiba",
+      "nome": "Paranaíba",
+      "cidade": "Paranaíba/MS",
+      "uf": "MS",
+      "marca": "Honda",
+      "instagram": "hondacometaparanaibaoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Paranaíba MS",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-ananindeua",
+      "nome": "Ananindeua",
+      "cidade": "Ananindeua/PA",
+      "uf": "PA",
+      "marca": "Honda",
+      "instagram": "hondacometaananindeuaoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Ananindeua PA",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-belem",
+      "nome": "Belém",
+      "cidade": "Belém/PA",
+      "uf": "PA",
+      "marca": "Honda",
+      "instagram": "hondacometabelemoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Belém PA",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-manaus",
+      "nome": "Manaus",
+      "cidade": "Manaus/AM",
+      "uf": "AM",
+      "marca": "Honda",
+      "instagram": "hondacometamanausoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Manaus AM",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-sao-gabriel",
+      "nome": "São Gabriel da Cachoeira",
+      "cidade": "São Gabriel da Cachoeira/AM",
+      "uf": "AM",
+      "marca": "Honda",
+      "instagram": "hondacometasaogabriel",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter São Gabriel da Cachoeira AM",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-tabatinga",
+      "nome": "Tabatinga",
+      "cidade": "Tabatinga/AM",
+      "uf": "AM",
+      "marca": "Honda",
+      "instagram": "hondacometatabatingaoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Tabatinga AM",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-tefe",
+      "nome": "Tefé",
+      "cidade": "Tefé/AM",
+      "uf": "AM",
+      "marca": "Honda",
+      "instagram": "hondacometatefeoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Tefé AM",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-ji-parana",
+      "nome": "Ji-Paraná",
+      "cidade": "Ji-Paraná/RO",
+      "uf": "RO",
+      "marca": "Honda",
+      "instagram": "hondacometajipaoficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Ji-Paraná RO",
+      "google_place_id": ""
+    },
+    {
+      "id": "honda-ouro-preto",
+      "nome": "Ouro Preto do Oeste",
+      "cidade": "Ouro Preto do Oeste/RO",
+      "uf": "RO",
+      "marca": "Honda",
+      "instagram": "hondacometaouropretooficial",
+      "google_link": "",
+      "google_busca": "Honda Cometa Motocenter Ouro Preto do Oeste RO",
+      "google_place_id": ""
+    }
+  ]
+}

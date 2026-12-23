@@ -1,0 +1,121 @@
+{
+ "atualizado_em": "2026-12-23T11:02:00+00:00",
+ "fuso": "America/Cuiaba",
+ "amostra": true,
+ "instagram_ok": true,
+ "google_ok": true,
+ "unidades": [
+  {
+   "id": "honda-alta-floresta",
+   "nome": "Alta Floresta",
+   "cidade": "Alta Floresta/MT",
+   "uf": "MT",
+   "marca": "Honda",
+   "instagram": "hondacometaaltafloresta"
+  },
+  {
+   "id": "honda-caceres",
+   "nome": "Cáceres",
+   "cidade": "Cáceres/MT",
+   "uf": "MT",
+   "marca": "Honda",
+   "instagram": "hondacometacaceresoficial"
+  },
+  {
+   "id": "honda-colider",
+   "nome": "Colíder",
+   "cidade": "Colíder/MT",
+   "uf": "MT",
+   "marca": "Honda",
+   "instagram": "hondacometacolideroficial"
+  },
+  {
+   "id": "honda-pontes-e-lacerda",
+   "nome": "Pontes e Lacerda",
+   "cidade": "Pontes e Lacerda/MT",
+   "uf": "MT",
+   "marca": "Honda",
+   "instagram": "hondacometalacerdaoficial"
+  },
+  {
+   "id": "honda-campo-grande",
+   "nome": "Campo Grande",
+   "cidade": "Campo Grande/MS",
+   "uf": "MS",
+   "marca": "Honda",
+   "instagram": "hondacometacampograndeoficial"
+  },
+  {
+   "id": "honda-paranaiba",
+   "nome": "Paranaíba",
+   "cidade": "Paranaíba/MS",
+   "uf": "MS",
+   "marca": "Honda",
+   "instagram": "hondacometaparanaibaoficial"
+  },
+  {
+   "id": "honda-ananindeua",
+   "nome": "Ananindeua",
+   "cidade": "Ananindeua/PA",
+   "uf": "PA",
+   "marca": "Honda",
+   "instagram": "hondacometaananindeuaoficial"
+  },
+  {
+   "id": "honda-belem",
+   "nome": "Belém",
+   "cidade": "Belém/PA",
+   "uf": "PA",
+   "marca": "Honda",
+   "instagram": "hondacometabelemoficial"
+  },
+  {
+   "id": "honda-manaus",
+   "nome": "Manaus",
+   "cidade": "Manaus/AM",
+   "uf": "AM",
+   "marca": "Honda",
+   "instagram": "hondacometamanausoficial"
+  },
+  {
+   "id": "honda-sao-gabriel",
+   "nome": "São Gabriel da Cachoeira",
+   "cidade": "São Gabriel da Cachoeira/AM",
+   "uf": "AM",
+   "marca": "Honda",
+   "instagram": "hondacometasaogabriel"
+  },
+  {
+   "id": "honda-tabatinga",
+   "nome": "Tabatinga",
+   "cidade": "Tabatinga/AM",
+   "uf": "AM",
+   "marca": "Honda",
+   "instagram": "hondacometatabatingaoficial"
+  },
+  {
+   "id": "honda-tefe",
+   "nome": "Tefé",
+   "cidade": "Tefé/AM",
+   "uf": "AM",
+   "marca": "Honda",
+   "instagram": "hondacometatefeoficial"
+  },
+  {
+   "id": "honda-ji-parana",
+   "nome": "Ji-Paraná",
+   "cidade": "Ji-Paraná/RO",
+   "uf": "RO",
+   "marca": "Honda",
+   "instagram": "hondacometajipaoficial"
+  },
+  {
+   "id": "honda-ouro-preto",
+   "nome": "Ouro Preto do Oeste",
+   "cidade": "Ouro Preto do Oeste/RO",
+   "uf": "RO",
+   "marca": "Honda",
+   "instagram": "hondacometaouropretooficial"
+  }
+ ]
+}

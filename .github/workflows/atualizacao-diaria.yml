@@ -1,0 +1,104 @@
+name: Atualização diária
+
+on:
+  schedule:
+    # Várias tentativas pela manhã (horário UTC; Cuiabá = UTC-4). A primeira que rodar faz a coleta
+    # do dia e as outras são puladas. Minutos "quebrados" porque o GitHub atrasa muito os horários cheios.
+    - cron: "53 10 * * *"   # 06:53
+    - cron: "17 11 * * *"   # 07:17
+    - cron: "41 11 * * *"   # 07:41
+    - cron: "13 12 * * *"   # 08:13
+    - cron: "47 12 * * *"   # 08:47
+    - cron: "19 14 * * *"   # 10:19 (reserva)
+  workflow_dispatch: {}      # botão "Run workflow" para rodar na hora
+  push:
+    branches: [main]
+    paths: ["config.json", "index.html", "scripts/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    outputs:
+      coletou: ${{ steps.coleta.outcome == 'success' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ver se a coleta de hoje já foi feita
+        id: hoje
+        env:
+          TEM_META: ${{ secrets.META_TOKEN != '' && '1' || '' }}
+          TEM_APIFY: ${{ secrets.APIFY_TOKEN != '' && '1' || '' }}
+          TEM_GOOGLE: ${{ secrets.GOOGLE_PLACES_KEY != '' && '1' || '' }}
+        run: |
+          HOJE=$(TZ=America/Cuiaba date +%Y-%m-%d)
+          echo "data=$HOJE" >> "$GITHUB_OUTPUT"
+          if [ -z "$TEM_META$TEM_APIFY$TEM_GOOGLE" ]; then
+            echo "::notice::Chaves ainda não cadastradas em Settings > Secrets; coleta pulada."
+            echo "pular=1" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$(cat data/coleta_agendada.txt 2>/dev/null)" = "$HOJE" ]; then
+            echo "Coleta de $HOJE já feita; pulando."
+            echo "pular=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.hoje.outputs.pular != '1'
+        with:
+          python-version: "3.12"
+
+      - name: Coletar Instagram e Google
+        id: coleta
+        if: steps.hoje.outputs.pular != '1'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scripts/coletar.py
+
+      - name: Guardar o histórico no repositório
+        if: steps.hoje.outputs.pular != '1'
+        run: |
+          git config user.name "painel-honda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ github.event_name }}" != "push" ]; then echo "${{ steps.hoje.outputs.data }}" > data/coleta_agendada.txt; fi
+          git add data
+          if git diff --cached --quiet; then
+            echo "Sem mudanças"
+          else
+            git commit -m "Coleta diária $(TZ=America/Cuiaba date +%Y-%m-%d)"
+            git pull --rebase -q || true
+            git push
+          fi
+
+  # Só publica o site quando a variável PUBLICAR_SITE do repositório for "sim".
+  publicar:
+    needs: coletar
+    if: needs.coletar.outputs.coletou == 'true' && vars.PUBLICAR_SITE == 'sim'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Preparar site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r data _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
