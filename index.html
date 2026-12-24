@@ -57,12 +57,18 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offse
 .lst>div{display:grid;gap:2px;align-content:start;background:var(--lowbg);border-radius:14px;padding:14px 16px}.lst .est{font-size:20px;color:color-mix(in srgb,var(--low) 28%,transparent)}
 .lst .nm{font-weight:650;font-size:17px;margin-top:4px}.lst a{margin-top:8px;padding:4px 0}
 #goog{display:grid;gap:12px}#goog h3{margin:10px 0 0;font-size:15px;font-weight:600;color:var(--mut)}#goog h3:first-child{margin-top:0}
-.tops{display:grid;gap:0;margin:0;padding:0;list-style:none}
-.tops li{display:grid;grid-template-columns:34px minmax(0,1fr) auto auto;gap:4px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.tops li:first-child{border-top:0}
-.tops .pos{font-size:22px;font-weight:700;color:var(--mut)}.tops li:first-child .pos{color:var(--mark)}
-.tops p{color:var(--mut);font-size:15px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tops .tq{font-size:14px;color:var(--mut)}.tops .num{text-align:right;font-size:14px;color:var(--mut);white-space:nowrap}.tops .num b{display:block;font-size:20px;color:var(--ink)}
-.tops a{font-size:15px;font-weight:600;padding:10px 0;white-space:nowrap}
+.tops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.tops li{display:grid;grid-template-rows:auto 1fr;gap:12px;align-content:start}
+.capa{position:relative;display:block;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--h0);text-decoration:none}
+.capa img{width:100%;height:100%;object-fit:cover;display:block}
+.capa .pos{position:absolute;top:10px;left:10px;min-width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#111112d9;color:#fff;font-size:18px;font-weight:700}
+.capa .tp{position:absolute;right:10px;bottom:10px;border-radius:8px;padding:3px 9px;background:#111112d9;color:#fff;font-size:13px;font-weight:600}
+.tops li:first-child .pos{background:var(--mark);color:var(--onm)}
+.tops .txt{display:grid;grid-template-rows:auto auto 1fr;gap:4px;align-content:start}
+.tops .num{font-size:15px;color:var(--mut)}.tops .num b{font-size:26px;line-height:1.15;color:var(--ink);letter-spacing:-.02em}.tops .num span{display:block;font-size:14px}
+.tops .tq{font-size:14px;color:var(--mut);margin-top:4px}.tops .tq .nm{font-size:16px}
+.tops p{align-self:start;color:var(--mut);font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media(hover:hover){.capa img{transition:transform .25s}.capa:hover img{transform:scale(1.04)}}
 .segs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
 .segs>div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 92px;gap:12px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
 .segs em{font-style:normal;text-align:right;font-size:14px;font-weight:600;white-space:nowrap}
@@ -133,12 +139,13 @@ select{font:600 15px Figtree,"Segoe UI",Arial,sans-serif;min-height:44px;padding
 .posts a:hover{border-color:var(--mark)}
 footer{color:var(--mut);font-size:14px;max-width:85ch}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding:24px}}
-@media(max-width:1000px){.segs{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:150px repeat(4,minmax(0,1fr)) 34px 40px;gap:0 10px}.sg{gap:2px}.row i{font-size:0;border-radius:5px}.days span{font-size:12px}.days p{font-size:12px}}
+@media(max-width:1000px){.tops{grid-template-columns:repeat(5,minmax(168px,1fr));overflow-x:auto;padding-bottom:8px}.segs{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:150px repeat(4,minmax(0,1fr)) 34px 40px;gap:0 10px}.sg{gap:2px}.row i{font-size:0;border-radius:5px}.days span{font-size:12px}.days p{font-size:12px}}
 @media(max-width:640px){
 .hero{padding:22px 16px;gap:20px}#ritmo.un u{height:18px;font-size:0;border-radius:4px}#ritmo.un i{gap:2px}.lst{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lst>div{padding:12px}.head #copiar{width:100%}.marca{gap:12px}.marca img{height:48px}#ufs{width:100%}#ufs button{flex:1;padding:0 6px}
 .nums{grid-template-columns:repeat(2,minmax(0,1fr))}dialog{padding:18px 16px}#ritmo{gap:2px}#ritmo span{font-size:13px}
 .card{padding:18px 16px}.kpis{gap:10px}.kpis .card{padding:14px}.kpis strong{font-size:28px}.kpis strong.t{font-size:19px;line-height:2}
-.tops li{grid-template-columns:26px minmax(0,1fr) auto;gap:4px 10px}.tops .num{grid-column:2;text-align:left}.tops .num b{display:inline;font-size:16px}.tops a{grid-column:3;grid-row:2}.tops .txt{grid-column:2/4}.segs{grid-template-columns:minmax(0,1fr)}.segs>div{grid-template-columns:minmax(0,130px) minmax(0,1fr) 84px;gap:8px}
+.tops{grid-template-columns:minmax(0,1fr);gap:18px}.tops li{grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto;gap:14px;align-items:center}.capa .pos{top:6px;left:6px;min-width:28px;height:28px;font-size:15px;border-radius:8px}.capa .tp{right:6px;bottom:6px;font-size:12px;padding:2px 7px}.tops p{-webkit-line-clamp:2}
+.segs{grid-template-columns:minmax(0,1fr)}.segs>div{grid-template-columns:minmax(0,130px) minmax(0,1fr) 84px;gap:8px}
 .row{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 6px;padding:8px 0}.days b{display:none!important}.row b{grid-column:1/4;grid-row:1}.row em{display:none}.row em.tt{display:block;grid-column:3/5;grid-row:1;font-size:14px;align-self:start}.row em small{display:inline}.sg{gap:2px}.row i{height:16px;border-radius:3px;font-size:0}.days p{font-size:12px;white-space:nowrap;letter-spacing:-.01em}.days span,.days em.tt{display:none}
 .abas{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.abas button{padding:10px 12px}.dds{--alt:120px;height:200px;gap:4px}.dd{padding:4px 1px}.dd b{font-size:16px}.dd span small{font-size:12px}
 #dica{margin-left:0}.seg button{padding:0 11px}
@@ -160,7 +167,7 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
     <div class="graf" id="graf" hidden><div class="head"><div><h3 id="gtit"></h3><p class="sub" id="rsub"></p><div class="key" id="gkey"></div></div></div><div class="cols" id="ritmo"></div><div class="diap"><button id="dant" aria-label="Dia anterior">←</button><div id="diat" aria-live="polite"></div><button id="dprox" aria-label="Próximo dia">→</button></div></div></section>
   <main id="main" hidden>
     <section class="card ig" id="s-paradas"><div><h2>Lojas para acionar</h2><p class="sub">Há 3 dias ou mais sem post. Clique na loja para ver a ficha.</p></div><div class="stop" id="paradas"></div></section>
-    <section class="card ig" id="s-tops"><div class="head"><div><h2>Melhores posts da semana</h2><p class="sub">Os que tiveram mais curtidas e comentários nos últimos 7 dias, contados na hora da coleta.</p></div></div><ol class="tops" id="tops"></ol></section>
+    <section class="card ig" id="s-tops"><div class="head"><div><h2>Melhores posts da semana</h2><p class="sub">Os que tiveram mais curtidas e comentários nos últimos 7 dias. Clique na capa para abrir no Instagram.</p></div></div><ol class="tops" id="tops"></ol></section>
       <section class="card ig" id="s-rank"><div class="head"><div><h2>Quem mais postou</h2><p class="sub" id="ranksub"></p></div>
         <div class="seg" id="per" role="group" aria-label="Período"><button id="per7" data-p="7">7 dias</button><button id="per28" data-p="28">4 semanas</button></div></div>
         <table class="stack" id="rank"></table></section>
@@ -328,7 +335,9 @@ function melhores(){
   for(const l of comIg())for(const p of l.px)if(p.it!=null&&p.d>add(ontem,-7)){const k=p.link||p.id,x=m.get(k);if(x)x.ls.push(l);else m.set(k,{p,ls:[l]})}
   const t=[...m.values()].sort((a,b)=>b.p.it-a.p.it||tempo(b.p.ts)-tempo(a.p.ts)).slice(0,5);
   $('s-tops').hidden=semIg()||!lojas.some(l=>l.mit!=null);
-  $('tops').innerHTML=t.map(({p,ls},i)=>`<li><span class="pos">${i+1}</span><div class="txt"><span class="tq">${ls.map(btn).join(' e ')} · ${p.tipo==='REELS'?'Reels':'Feed'} · ${br(p.d,{weekday:'short',day:'2-digit',month:'2-digit'}).replace('.','')}</span><p>${esc(p.legenda||'Sem legenda')}</p></div><div class="num"><b>${p.curtidas==null?'Ocultas':fmt(p.curtidas)}</b> ${p.curtidas===1?'curtida':'curtidas'}${p.comentarios==null?'':` · ${pl(p.comentarios,'comentário','comentários')}`}</div>${/^https:\/\//.test(p.link||'')?`<a href="${esc(p.link)}" target="_blank" rel="noopener">Ver post</a>`:''}</li>`).join('')||'<li>Nenhum post nos últimos 7 dias.</li>';
+  $('tops').innerHTML=t.map(({p,ls},i)=>{
+    const tipo=p.tipo==='REELS'?'Reels':'Feed',leg=(p.legenda||'').replace(/#[^\s#]+/g,'').replace(/\s+(…?)$/,'$1').trim(),dentro=`${/^capas\/[\w-]+\.jpg$/.test(p.capa||'')?`<img src="data/${p.capa}" alt="" loading="lazy">`:''}<span class="pos">${i+1}</span><span class="tp">${tipo}</span>`;
+    return`<li>${/^https:\/\//.test(p.link||'')?`<a class="capa" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="Abrir no Instagram o ${i+1}º post, de ${esc(ls.map(l=>l.nome).join(' e '))}">${dentro}</a>`:`<div class="capa">${dentro}</div>`}<div class="txt"><div class="num"><b>${p.curtidas==null?'Ocultas':fmt(p.curtidas)}</b> ${p.curtidas===1?'curtida':'curtidas'}<span>${p.comentarios==null?'':pl(p.comentarios,'comentário','comentários')}</span></div><div class="tq">${ls.map(btn).join(' e ')} · ${br(p.d,{weekday:'short',day:'2-digit',month:'2-digit'}).replace('.','')}</div><p>${esc(leg||'Sem legenda')}</p></div></li>`}).join('')||'<li>Nenhum post nos últimos 7 dias.</li>';
 }
 function seguidores(){
   const v=vis().filter(l=>l.seg!=null),c=v.filter(l=>l.sant),t=v.reduce((s,l)=>s+l.seg,0),g=c.reduce((s,l)=>s+l.sant.n,0),mx=Math.max(1,...v.map(l=>l.seg)),de=c.map(l=>l.sant.d).sort()[0];
