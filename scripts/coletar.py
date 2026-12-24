@@ -226,6 +226,76 @@ def coletar_instagram(agora):
     return base, ok
 
 
+def melhores_da_semana(base, agora):
+    """Os 5 posts com mais curtidas e comentários em 7 dias, no geral e por estado (os mesmos que a página mostra)."""
+    hoje = agora.astimezone(FUSO).date()
+    posts = {}
+    for u in CONFIG["unidades"]:
+        for p in base.get(u.get("instagram"), {}).get("posts", []):
+            d = datetime.strptime(p["ts"], "%Y-%m-%dT%H:%M:%S%z").astimezone(FUSO).date()
+            if 1 <= (hoje - d).days <= 7 and ("curtidas" in p or "comentarios" in p):
+                item = posts.setdefault(chave_post(p), {"user": u["instagram"], "ufs": set(), "posts": [],
+                                        "nota": (p.get("curtidas", 0) + p.get("comentarios", 0), p["ts"])})
+                item["ufs"].add(u["uf"])
+                item["posts"].append(p)
+    ordem = sorted(posts, key=lambda k: posts[k]["nota"], reverse=True)
+    escolhidos = set(ordem[:5])
+    for uf in {u["uf"] for u in CONFIG["unidades"]}:
+        escolhidos.update([k for k in ordem if uf in posts[k]["ufs"]][:5])
+    return {k: posts[k] for k in ordem if k in escolhidos}
+
+
+def salvar_capa(url, destino):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "painel-honda/1.0"}), timeout=40) as resp:
+        bruto = resp.read(15_000_000)
+    from PIL import Image  # instalado pela ação do GitHub
+    import io
+    img = Image.open(io.BytesIO(bruto)).convert("RGB")
+    img.thumbnail((480, 860))
+    img.save(destino, "JPEG", quality=78, progressive=True)
+
+
+def coletar_capas(base, agora):
+    """Guarda a imagem de capa dos melhores posts. Se falhar, a página mostra o cartão sem imagem."""
+    pasta = DADOS / "capas"
+    pasta.mkdir(parents=True, exist_ok=True)
+    tops = melhores_da_semana(base, agora)
+    por_perfil = {}
+    for k, t in tops.items():
+        if not (pasta / f"{k}.jpg").exists():
+            por_perfil.setdefault(t["user"], []).append(k)
+    for user, chaves in por_perfil.items():
+        midias = []
+        for campos in ("thumbnail_url,media_url", "media_url"):
+            try:
+                consulta = f"business_discovery.username({user}){{media.limit(30){{id,media_type,permalink,{campos}}}}}"
+                midias = http_json(f"{GRAPH}/{IG_USER_ID}?" + urllib.parse.urlencode(
+                    {"fields": consulta, "access_token": META_TOKEN}))["business_discovery"]["media"]["data"]
+                break
+            except Exception as e:
+                print(f"[aviso] capas de @{user} ({campos}): {str(e).replace(META_TOKEN, '***')[:200]}", file=sys.stderr)
+        for m in midias:
+            k = chave_post({"id": m["id"], "link": m.get("permalink")})
+            if k not in chaves:
+                continue
+            url = m.get("thumbnail_url") or (m.get("media_url") if m.get("media_type") != "VIDEO" else None)
+            if not url:
+                print(f"[aviso] capa de {k}: a Meta não enviou imagem ({m.get('media_type')})")
+                continue
+            try:
+                salvar_capa(url, pasta / f"{k}.jpg")
+                print(f"[ok] capa de {k}")
+            except Exception as e:
+                print(f"[aviso] capa de {k}: {type(e).__name__}", file=sys.stderr)
+    for k, t in tops.items():
+        if (pasta / f"{k}.jpg").exists():
+            for p in t["posts"]:
+                p["capa"] = f"capas/{k}.jpg"
+    for arq in pasta.glob("*.jpg"):  # só as capas em uso ficam no repositório
+        if arq.stem not in tops:
+            arq.unlink()
+
+
 def diagnosticar_meta():
     """Mostra no log o que o token enxerga (sem expor o token)."""
     print("---- diagnóstico Meta ----")
@@ -453,6 +523,11 @@ def main():
         for nome in ("instagram.json", "google.json", "meta.json"):
             (DADOS / nome).unlink(missing_ok=True)
     ig, ok_ig = coletar_instagram(agora)
+    if ok_ig and META_TOKEN and IG_USER_ID:
+        try:
+            coletar_capas(ig, agora)
+        except Exception as e:  # capa é enfeite: nunca derruba a coleta
+            print(f"[aviso] capas: {type(e).__name__}", file=sys.stderr)
     gg, cache, ok_gg = coletar_google(agora)
     gravar_json("instagram.json", ig)
     gravar_json("google.json", gg)

@@ -73,7 +73,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python scripts/coletar.py
+        run: |
+          pip install -q pillow || true
+          python scripts/coletar.py
 
       - name: Guardar o histórico no repositório
         if: steps.hoje.outputs.pular != '1'
