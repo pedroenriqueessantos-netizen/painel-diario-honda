@@ -2243,10 +2243,6 @@
   ],
   "coletado_em": "2026-12-24T18:09:06.543814+00:00"
  },
- "hondacometaananindeuaoficial": {
-  "posts": [],
-  "erro": "HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar o usuário com o nome de usuário hondacometaananindeuaoficial.\",\"error_user_title\":\"Não foi possível encontrar o usuário\",\"fbtra"
- },
  "hondacometabelemoficial": {
   "nome": "Honda Cometa Motocenter Belém",
   "seguidores": 27682,
@@ -3368,10 +3364,6 @@
    }
   ],
   "coletado_em": "2026-12-24T18:09:06.543814+00:00"
- },
- "hondacometatabatingaoficial": {
-  "posts": [],
-  "erro": "HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar o usuário com o nome de usuário hondacometatabatingaoficial.\",\"error_user_title\":\"Não foi possível encontrar o usuário\",\"fbtrac"
  },
  "hondacometatefeoficial": {
   "nome": "Honda Cometa Tefé",
