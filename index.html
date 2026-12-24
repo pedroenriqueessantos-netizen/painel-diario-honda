@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Painel Semanal Honda</title>
-<meta name="claude:search" content="Painel semanal das lojas Honda Cometa Motocenter: posts de Instagram por loja, grade de constância de 30 dias, ranking por período e avaliações do Google, com as notas baixas para conferir. Filtra por estado, abre um dia do gráfico, compara lojas na ficha e copia o resumo da semana. Visual claro em cartões, com azul nos gráficos. Também: dashboard de redes sociais, monitor de concessionárias.">
+<meta name="claude:search" content="Painel semanal das lojas Honda Cometa Motocenter: posts de Instagram por loja, posts por semana com feed e reels, grade de constância de 4 semanas, ranking por período e avaliações do Google, com as notas baixas para conferir. Filtra por estado, abre um dia do gráfico, compara lojas na ficha e copia o resumo da semana. Visual claro em cartões, com azul nos gráficos. Também: dashboard de redes sociais, monitor de concessionárias.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#111112);--card:light-dark(#fff,#1c1c1e);--ink:light-dark(#1c1c1e,#f5f5f4);--mut:light-dark(#66666b,#a6a6ac);--line:light-dark(#e6e6e3,#323236);--mark:light-dark(#2f6fde,#6ea0f5);--h0:light-dark(#f1f1ee,#28282b);--h1:light-dark(#bfd4f8,#294677);--h2:light-dark(#7ba6ee,#4677c9);--h3:light-dark(#2f6fde,#93b9fa);--alert:light-dark(#fdf0dc,#3a2c14);--alertink:light-dark(#8a5200,#f3c27a);--low:light-dark(#e09a2b,#e8ab4a);--onm:light-dark(#fff,#0d1a33);--onl:#2b1a00;--lowbg:light-dark(#fdf3e1,#2e2516);--ok:light-dark(#18794e,#6bd3a0)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#111112);--card:light-dark(#fff,#1c1c1e);--ink:light-dark(#1c1c1e,#f5f5f4);--mut:light-dark(#66666b,#a6a6ac);--line:light-dark(#e6e6e3,#323236);--mark:light-dark(#2f6fde,#6ea0f5);--h0:light-dark(#f1f1ee,#28282b);--h1:light-dark(#bfd4f8,#294677);--h2:light-dark(#7ba6ee,#3f6dbb);--h3:light-dark(#2f6fde,#93b9fa);--alert:light-dark(#fdf0dc,#3a2c14);--alertink:light-dark(#8a5200,#f3c27a);--low:light-dark(#e09a2b,#e8ab4a);--onm:light-dark(#fff,#0d1a33);--onl:#2b1a00;--lowbg:light-dark(#fdf3e1,#2e2516);--feed:light-dark(#2f6fde,#4f86e8);--reel:light-dark(#12a594,#25a893);--t1:light-dark(#17325f,#dfe9fc);--t2:light-dark(#0d1a33,#fff);--t3:light-dark(#fff,#0d1a33);--ok:light-dark(#18794e,#6bd3a0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -38,12 +38,21 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offse
 #titulo{font-size:clamp(30px,4.2vw,52px);line-height:1.04;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
 #lead{font-size:17px;margin-top:14px;max-width:44ch}
 .graf{display:grid;gap:14px}
-#ritmo>div{cursor:pointer;align-content:end;align-self:stretch;border-radius:6px}#ritmo>div:hover{background:var(--h0)}#ritmo>.sel{background:color-mix(in srgb,var(--h1) 45%,transparent)}#ritmo>.sel span{color:var(--ink);font-weight:600}
+#ritmo .dd{cursor:pointer;align-content:end;align-self:stretch;border-radius:8px}#ritmo .dd:hover{background:var(--h0)}#ritmo .sel{background:color-mix(in srgb,var(--h1) 45%,transparent)}#ritmo .sel span{color:var(--ink);font-weight:600}
+#ritmo.sems{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.sem{min-width:0;background:var(--h0);border-radius:16px;padding:16px 12px 10px;display:grid;gap:14px;align-content:space-between}
+.sem.atual{box-shadow:inset 0 0 0 2px var(--mark)}
+.cols .cab{justify-items:start;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;align-items:end;padding:0 4px;font-size:14px;text-align:left;color:var(--mut)}.cab strong{font-size:28px;line-height:1.1;font-weight:700;color:var(--ink);letter-spacing:-.02em}.cab strong small{font-size:14px;font-weight:500;letter-spacing:0;color:var(--mut)}.cab p{grid-column:1/-1}.sem.atual .cab p{color:var(--ink);font-weight:600}
+.dds{--alt:128px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;height:190px}
+.dd{display:grid;gap:3px;font-size:13px;text-align:center;color:var(--mut);padding:4px 2px 2px}.dd b{font-weight:600;color:var(--ink)}.sems .dd.fs span{opacity:.6}
+#ritmo.sems .dd:hover{background:var(--card)}
+.pil{display:grid;gap:2px}#ritmo .pil i{display:block;border-radius:4px;background:var(--feed)}#ritmo .pil i.re{background:var(--reel)}#ritmo .pil i.z{height:3px;background:var(--line)}
+.key i.fe{background:var(--feed)}.key i.re{background:var(--reel)}
 .diap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--h0);border-radius:12px;padding:10px;min-height:92px}
 .diap>button{background:var(--card);color:var(--ink);width:44px;padding:0}.diap>button:disabled{opacity:.35;cursor:default}
 .diap p{font-weight:600}.diap .chips{gap:4px 14px}.diap .nm{min-height:32px;padding:0;color:var(--ink);font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--mut)}
 @keyframes sobe{from{transform:scaleY(0)}}@keyframes cresce{from{transform:scaleX(0)}}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.anima #ritmo i,dialog .cols i{animation:sobe .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:bottom}.anima #rank .b i{animation:cresce .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:left}.kpis button{transition:transform .15s,box-shadow .15s}.kpis button:hover{transform:translateY(-2px)}}.graf h3{margin:0;font-size:16px;font-weight:650}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.anima .pil,.anima #ritmo.un i,dialog .cols i{animation:sobe .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:bottom}.anima #rank .b i{animation:cresce .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:left}.kpis button{transition:transform .15s,box-shadow .15s}.kpis button:hover{transform:translateY(-2px)}}.graf h3{margin:0;font-size:16px;font-weight:650}
 .lst{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
 .lst>div{display:grid;gap:2px;align-content:start;background:var(--lowbg);border-radius:14px;padding:14px 16px}.lst .est{font-size:20px;color:color-mix(in srgb,var(--low) 28%,transparent)}
 .lst .nm{font-weight:650;font-size:17px;margin-top:4px}.lst a{margin-top:8px;padding:4px 0}
@@ -66,14 +75,16 @@ main{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .stop div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
 
 .stop span{flex:none;background:var(--alert);color:var(--alertink);border-radius:99px;padding:3px 11px;font-size:14px;font-weight:600}
-.row{display:grid;grid-template-columns:220px repeat(30,minmax(0,1fr)) 44px;gap:4px;align-items:center;margin-bottom:4px}
-.row b{font-weight:600;font-size:15px;white-space:nowrap}
+.row{display:grid;grid-template-columns:212px repeat(4,minmax(0,1fr)) 62px 52px;gap:0 14px;align-items:center;padding:4px 0;border-radius:8px}
+.row:not(.days):hover{background:var(--h0)}
+.row b{font-weight:600;font-size:15px;line-height:1.25}
+.sg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
 .row small,td small{font-weight:400;font-size:14px;color:var(--mut)}
-.row i{height:24px;border-radius:6px;background:var(--h0)}
+.row i{height:28px;border-radius:7px;background:var(--h0);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}.row:hover i:not([class*=p1],[class*=p2],[class*=p3]){background:var(--line)}.p1{color:var(--t1)}.p2{color:var(--t2)}.p3{color:var(--t3)}
 .p1{background:var(--h1)!important}.p2{background:var(--h2)!important}.p3{background:var(--h3)!important}
 .row i:hover{outline:2px solid var(--ink)}
 .row em,.days span{font-style:normal;font-size:13px;color:var(--mut);text-align:center;white-space:nowrap}
-.row em{text-align:right;font-weight:600;font-size:15px;color:var(--ink)}
+.row em{text-align:right;font-weight:600;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}.row em small{display:none}.days em{font-weight:500;font-size:13px;color:var(--mut)}.days p{grid-column:1/-1;font-size:13px;font-weight:600;color:var(--ink);padding-bottom:2px}.days{align-items:end}
 .key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut)}
 .key span{display:flex;align-items:center;gap:6px}
 .key i{width:16px;height:16px;border-radius:5px;background:var(--h0)}
@@ -96,8 +107,7 @@ main .nm:hover{text-decoration-color:var(--ink)}
 .cols i{display:block;background:var(--mark);border-radius:4px 4px 0 0;min-height:2px}
 .cols i.z{background:var(--line)}
 .cols div:hover i{opacity:.75}
-#ritmo i{background:var(--h2)}#ritmo i.z{background:var(--line)}#ritmo:not(.un)>div:nth-last-child(-n+7) i:not(.z){background:var(--mark)}
-#ritmo span{justify-self:end}#ritmo div:last-child{color:var(--ink)}
+#ritmo.un span{justify-self:end}#ritmo.un div:last-child{color:var(--ink)}
 #ritmo.un i{background:none;height:auto!important;display:grid;gap:3px}#ritmo.un u{display:grid;place-items:center;height:32px;border-radius:8px;background:var(--mark);color:var(--onm);font-size:15px;font-style:normal;font-weight:700;text-decoration:none}#ritmo.un u.lo{background:var(--low);color:var(--onl)}#ritmo.un div{border-bottom:0}#ritmo.un i.z{height:3px!important;background:var(--line)}
 dialog{width:min(680px,calc(100vw - 24px));max-height:calc(100% - 24px);overflow:auto;border:0;border-radius:18px;padding:24px;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:#0a0f1699}
@@ -113,17 +123,20 @@ select{font:600 15px Figtree,"Segoe UI",Arial,sans-serif;min-height:44px;padding
 .posts a:hover{border-color:var(--mark)}
 footer{color:var(--mut);font-size:14px;max-width:85ch}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding:24px}}
+@media(max-width:1000px){.u{display:none}.row{grid-template-columns:150px repeat(4,minmax(0,1fr)) 34px 40px;gap:0 10px}.sg{gap:2px}.row i{font-size:0;border-radius:5px}.days span{font-size:12px}.days p{font-size:12px}}
 @media(max-width:640px){
 .hero{padding:22px 16px;gap:20px}#ritmo.un u{height:18px;font-size:0;border-radius:4px}#ritmo.un i{gap:2px}.lst{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lst>div{padding:12px}.head #copiar{width:100%}.marca{gap:12px}.marca img{height:48px}#ufs{width:100%}#ufs button{flex:1;padding:0 6px}
 .nums{grid-template-columns:repeat(2,minmax(0,1fr))}dialog{padding:18px 16px}#ritmo{gap:2px}#ritmo span{font-size:13px}
 .card{padding:18px 16px}.kpis{gap:10px}.kpis .card{padding:14px}.kpis strong{font-size:28px}.kpis strong.t{font-size:19px;line-height:2}
-.row{grid-template-columns:repeat(30,minmax(0,1fr));gap:2px;margin-bottom:10px}.row b{grid-column:1/25}.row em{grid-column:25/31;grid-row:1}.row i{height:16px;border-radius:3px}.days{display:none}
+.row{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 6px;padding:8px 0}.days b{display:none!important}.row b{grid-column:1/4;grid-row:1}.row em{display:none}.row em.tt{display:block;grid-column:3/5;grid-row:1;font-size:14px;align-self:start}.row em small{display:inline}.sg{gap:2px}.row i{height:16px;border-radius:3px;font-size:0}.days p{font-size:12px;white-space:nowrap;letter-spacing:-.01em}.days span,.days em.tt{display:none}
+#ritmo.sems{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.sem{padding:12px 8px 8px}.dds{--alt:92px;height:150px;gap:2px}.dd{padding:2px 0}
 #dica{margin-left:0}.seg button{padding:0 11px}
 .stack,.stack tbody{display:block}.stack thead{display:none}
 .stack tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;padding:14px 0;border-top:1px solid var(--line)}
 .stack td{border:0;padding:0;text-align:left}.stack td:nth-child(-n+2){grid-column:1/-1}
 .stack td:nth-child(n+3)::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}
 }
+@media(max-width:380px){.row b small{display:none}.days p{font-size:11px}}
 </style>
 </head>
 <body>
@@ -133,13 +146,13 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
   <div class="note" id="aviso" hidden></div>
   <section class="card hero"><div><h2 id="titulo">Carregando os dados da semana</h2><p class="sub" id="lead"></p></div>
     <div class="kpis" id="kpis" hidden></div>
-    <div class="graf" id="graf" hidden><div class="head"><div><h3 id="gtit"></h3><p class="sub" id="rsub"></p></div></div><div class="cols" id="ritmo"></div><div class="diap"><button id="dant" aria-label="Dia anterior">←</button><div id="diat" aria-live="polite"></div><button id="dprox" aria-label="Próximo dia">→</button></div><div class="key" id="gkey"><span><i class="hi"></i>4 ou 5 estrelas</span><span><i class="lo"></i>3 estrelas ou menos</span></div></div></section>
+    <div class="graf" id="graf" hidden><div class="head"><div><h3 id="gtit"></h3><p class="sub" id="rsub"></p><div class="key" id="gkey"></div></div></div><div class="cols" id="ritmo"></div><div class="diap"><button id="dant" aria-label="Dia anterior">←</button><div id="diat" aria-live="polite"></div><button id="dprox" aria-label="Próximo dia">→</button></div></div></section>
   <main id="main" hidden>
     <section class="card ig" id="s-paradas"><div><h2>Lojas para acionar</h2><p class="sub">Há 3 dias ou mais sem post. Clique na loja para ver a ficha.</p></div><div class="stop" id="paradas"></div></section>
       <section class="card ig" id="s-rank"><div class="head"><div><h2>Quem mais postou</h2><p class="sub">Feed e reels, sem stories</p></div>
-        <div class="seg" id="per" role="group" aria-label="Período"><button id="per7" data-p="7">7 dias</button><button id="per30" data-p="30">30 dias</button></div></div>
+        <div class="seg" id="per" role="group" aria-label="Período"><button id="per7" data-p="7">7 dias</button><button id="per28" data-p="28">4 semanas</button></div></div>
         <table class="stack" id="rank"></table></section>
-    <section class="card ig"><div><h2>Constância em 30 dias</h2><p class="sub">Cada quadrado é um dia. Quanto mais forte o azul, mais posts. No topo, quem postou em mais dias.</p></div>
+    <section class="card ig" id="s-grade"><div class="head"><div><h2>Constância em 4 semanas</h2><p class="sub">Cada quadrado é um dia. Quanto mais forte o azul, mais posts.</p></div><div class="seg" id="ordg" role="group" aria-label="Ordenar por"><button id="ordg-dias" data-o="dias">Mais dias</button><button id="ordg-posts" data-o="posts">Mais posts</button><button id="ordg-parada" data-o="parada">Mais parada</button></div></div>
       <div id="grade"></div>
       <div class="key"><span>Posts no dia:</span><span><i></i>0</span><span><i class="p1"></i>1</span><span><i class="p2"></i>2</span><span><i class="p3"></i>3 ou mais</span><span id="dica" aria-live="polite"></span></div></section>
     <section class="card" id="s-baixas"><div><h2>Avaliações baixas para conferir</h2><p class="sub">3 estrelas ou menos, nos últimos 30 dias. Abra no Maps para ver se a loja já respondeu.</p></div><div class="lst" id="baixas"></div></section>
@@ -156,7 +169,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const fmt=n=>n==null?'—':Number(n).toLocaleString('pt-BR');
 const mais=n=>n==null?'—':n>0?'+'+fmt(n):fmt(n);
 const pl=(n,s,p)=>n+' '+(n===1?s:p);
-let fuso='America/Cuiaba',lojas=[],dias=[],ontem,hoje,meta,uf='',per=7,ord='n30',sel=null;
+let fuso='America/Cuiaba',lojas=[],dias=[],ontem,hoje,meta,uf='',per=7,ord='n30',ordg='dias',sel=null;
 const tempo=t=>+new Date(String(t).replace(/([+-]\d\d)(\d\d)$/,'$1:$2'));
 const dia=t=>new Intl.DateTimeFormat('en-CA',{timeZone:fuso,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(String(t).replace(/([+-]\d\d)(\d\d)$/,'$1:$2')));
 const add=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
@@ -183,11 +196,11 @@ function preparar(ig,gg){
     const novas=n=>{if(g.avaliacoes)return av.filter(a=>a.d>add(hoje,-n)).length;const a=em(add(hoje,-n));return a&&at?at.total-a.total:null};
     const a30=em(add(hoje,-30));
     const sh=r.seguidores_hist||[],s30=sh.filter(x=>x.data<=add(hoje,-30)&&x.seguidores!=null).at(-1);
-    const ini=add(ontem,-29),px=(r.posts||[]).map(p=>({...p,d:dia(p.ts)})).filter(p=>p.d<=ontem);
+    const ini=add(ontem,-27),px=(r.posts||[]).map(p=>({...p,d:dia(p.ts)})).filter(p=>p.d<=ontem);
     const ant=Array.from({length:7},(_,i)=>add(ontem,-7-i)).reduce((s,d)=>s+(c[d]||0),0);
     const baixas=g.avaliacoes?av.filter(baixa).length:null;
-    return{...u,av,temav:!!g.avaliacoes,tem:!!r.coletado_em,c,ant,baixas,seg:r.seguidores,dseg:s30&&r.seguidores!=null?r.seguidores-s30.seguidores:null,px,p30:px.filter(p=>p.d>=ini),ok:!!r.coletado_em&&dia(r.coletado_em)===hoje,erro:r.erro,gerro:g.erro,
-      s:{1:soma(1),7:soma(7),30:soma(30)},ativos:dias.filter(d=>c[d]).length,
+    return{...u,av,temav:!!g.avaliacoes,tem:!!r.coletado_em,c,ant,baixas,seg:r.seguidores,dseg:s30&&r.seguidores!=null?r.seguidores-s30.seguidores:null,px,p28:px.filter(p=>p.d>=ini),ok:!!r.coletado_em&&dia(r.coletado_em)===hoje,erro:r.erro,gerro:g.erro,
+      s:{7:soma(7),28:soma(28)},ativos:dias.slice(-28).filter(d=>c[d]).length,
       parada:ult?Math.round((new Date(ontem)-new Date(ult))/864e5):null,
       at,maps:g.link_maps,n7:novas(7),n30:novas(30),dn:at?.nota!=null&&a30?.nota!=null?+(at.nota-a30.nota).toFixed(1):null};
   });
@@ -201,39 +214,42 @@ const insta=l=>`https://www.instagram.com/${encodeURIComponent(l.instagram)}/`;
 const cols=(a,h)=>{const mx=Math.max(1,...a.map(x=>x.n));return a.map(x=>`<div data-t="${x.t}" title="${x.t}"><b>${x.b??''}</b><i class="${x.n?'':'z'}" style="height:${x.n/mx*h}px"></i><span>${x.r||'&nbsp;'}</span></div>`).join('')};
 
 function ritmo(){
-  const g=semIg();$('gkey').hidden=!g;$('ritmo').classList.toggle('un',g);
+  const g=semIg();$('ritmo').className='cols '+(g?'un':'sems');
+  $('gkey').innerHTML=g?'<span><i class="hi"></i>4 ou 5 estrelas</span><span><i class="lo"></i>3 estrelas ou menos</span>':'<span><i class="fe"></i>Feed</span><span><i class="re"></i>Reels</span>';
   if(g){
     const ds=dias.map(d=>add(d,1)),v=vis();
     $('gtit').textContent='Avaliações por dia';$('rsub').textContent='Cada quadrado é uma avaliação nova. Clique em um dia.';
     $('ritmo').innerHTML=ds.map((d,i)=>{const a=v.flatMap(l=>l.av.filter(x=>x.d===d).map(x=>({x,l}))).sort((p,q)=>baixa(p.x)-baixa(q.x));
       const t=esc(`${br(d,{weekday:'short',day:'2-digit',month:'2-digit'})}: ${a.length?a.map(({x,l})=>l.nome+(x.estrelas==null?'':` (${pl(x.estrelas,'estrela','estrelas')})`)).join(', '):'nenhuma'}`);
-      return`<div data-t="${t}" title="${t}"><i class="${a.length?'':'z'}">${a.map(({x})=>`<u class="${baixa(x)?'lo':''}">${x.estrelas??''}</u>`).join('')}</i><span>${i%5===4?d.slice(8)+'/'+d.slice(5,7):'&nbsp;'}</span></div>`}).join('');
+      return`<div class="dd" data-i="${i}" title="${t}"><i class="${a.length?'':'z'}">${a.map(({x})=>`<u class="${baixa(x)?'lo':''}">${x.estrelas??''}</u>`).join('')}</i><span>${i%5===4?d.slice(8)+'/'+d.slice(5,7):'&nbsp;'}</span></div>`}).join('');
     if(sel==null)sel=Math.max(0,ds.findLastIndex(d=>v.some(l=>l.av.some(a=>a.d===d))));diaSel();return}
-  const v=comIg(),a=dias.map(d=>v.reduce((s,l)=>s+(l.c[d]||0),0)),mx=Math.max(...a),im=a.lastIndexOf(mx);
-  $('ritmo').innerHTML=cols(a.map((n,i)=>({n,b:i===im||i===29?n:'',r:i%5===4?dias[i].slice(8)+'/'+dias[i].slice(5,7):'',t:`${br(dias[i],{weekday:'short',day:'2-digit',month:'2-digit'})}: ${pl(n,'post','posts')}`})),150);
-  $('gtit').textContent='Posts por dia';
-  $('rsub').textContent=`Média de ${(a.reduce((s,n)=>s+n,0)/30).toLocaleString('pt-BR',{maximumFractionDigits:1})} por dia. Em destaque, os últimos 7 dias. Clique em um dia.`;
-  sel??=29;diaSel();
+  const v=comIg(),dq=dias.slice(-28),px=v.flatMap(l=>l.p28),dd=dq.map(d=>{const a=px.filter(p=>p.d===d),re=a.filter(p=>p.tipo==='REELS').length;return{d,n:a.length,re,fe:a.length-re}}),mx=Math.max(1,...dd.map(x=>x.n)),dm=d=>br(d,{day:'2-digit',month:'2-digit'});
+  const tot=[0,1,2,3].map(w=>dd.slice(w*7,w*7+7).reduce((s,x)=>s+x.n,0));
+  $('ritmo').innerHTML=tot.map((t,w)=>`<div class="sem${w===3?' atual':''}"><div class="cab"><strong>${t} <small>${t===1?'post':'posts'}</small></strong>${w?`<span>${dif(t-tot[w-1])}</span>`:''}<p>${w===3?'<span class="u">Últimos 7 dias, </span>':''}${dm(dq[w*7])} a ${dm(dq[w*7+6])}</p></div><div class="dds">${dd.slice(w*7,w*7+7).map((x,k)=>{const s=new Date(x.d+'T12:00:00Z').getUTCDay(),h=n=>`height:calc(var(--alt)*${(n/mx).toFixed(3)})`;return`<div class="dd${s%6?'':' fs'}" data-i="${w*7+k}" title="${br(x.d,{weekday:'long',day:'2-digit',month:'2-digit'})}: ${pl(x.n,'post','posts')}"><b>${x.n||''}</b><div class="pil">${x.n?(x.re?`<i class="re" style="${h(x.re)}"></i>`:'')+(x.fe?`<i style="${h(x.fe)}"></i>`:''):'<i class="z"></i>'}</div><span>${'DSTQQSS'[s]}</span></div>`}).join('')}</div></div>`).join('');
+  $('gtit').textContent='Posts por dia, semana a semana';
+  const re=dd.reduce((s,x)=>s+x.re,0),n=dd.reduce((s,x)=>s+x.n,0);
+  $('rsub').textContent=`${n} posts em 4 semanas: ${n-re} no feed e ${re} reels. Clique em um dia.`;
+  sel??=27;diaSel();
 }
 function diaSel(){
-  const g=semIg(),v=g?vis():comIg(),d=g?add(dias[sel],1):dias[sel],q=l=>g?l.av.filter(a=>a.d===d).length:l.c[d]||0;
+  const g=semIg(),v=g?vis():comIg(),d=g?add(dias[sel],1):dias[sel+2],q=l=>g?l.av.filter(a=>a.d===d).length:l.c[d]||0;
   const a=v.filter(q).sort((x,y)=>q(y)-q(x)),t=a.reduce((s,l)=>s+q(l),0),dt=br(d,{weekday:'long',day:'2-digit',month:'2-digit'});
-  [...$('ritmo').children].forEach((x,i)=>x.classList.toggle('sel',i===sel));
-  $('dant').disabled=sel===0;$('dprox').disabled=sel===29;
-  $('diat').innerHTML=`<p>${dt[0].toUpperCase()+dt.slice(1)}: ${t?g?pl(t,'avaliação','avaliações'):pl(t,'post','posts'):g?'nenhuma avaliação':'nenhum post'}</p><div class="chips">${a.map(l=>`<span>${btn(l)} ${g?l.av.filter(x=>x.d===d&&x.estrelas!=null).map(x=>est(x.estrelas)).join(' '):q(l)}</span>`).join('')}</div>`;
+  document.querySelectorAll('#ritmo .dd').forEach(x=>x.classList.toggle('sel',+x.dataset.i===sel));
+  $('dant').disabled=sel===0;$('dprox').disabled=sel===(g?29:27);
+  $('diat').innerHTML=`<p>${dt[0].toUpperCase()+dt.slice(1)}: ${t?g?pl(t,'avaliação','avaliações'):pl(t,'post','posts')+(re=>` (${t-re} no feed, ${re} reels)`)(v.flatMap(l=>l.px).filter(p=>p.d===d&&p.tipo==='REELS').length):g?'nenhuma avaliação':'nenhum post'}</p><div class="chips">${a.map(l=>`<span>${btn(l)} ${g?l.av.filter(x=>x.d===d&&x.estrelas!=null).map(x=>est(x.estrelas)).join(' '):q(l)}</span>`).join('')}</div>`;
 }
 function comparar(a,b){
-  const g=semIg(),ls=[...(g?[]:[['Posts em 7 dias',l=>l.s[7]],['Posts em 30 dias',l=>l.s[30]],['Dias com post',l=>l.ativos],['Seguidores',l=>l.seg]]),['Nota no Google',l=>l.at?.nota,nota],['Novas em 30 dias',l=>l.n30],['Total de avaliações',l=>l.at?.total]];
+  const g=semIg(),ls=[...(g?[]:[['Posts em 7 dias',l=>l.s[7]],['Posts em 4 semanas',l=>l.s[28]],['Dias com post',l=>l.ativos],['Seguidores',l=>l.seg]]),['Nota no Google',l=>l.at?.nota,nota],['Novas em 30 dias',l=>l.n30],['Total de avaliações',l=>l.at?.total]];
   $('vs').innerHTML=!b?'':`<table class="vs"><thead><tr><th></th><th>${esc(a.nome)}</th><th>${esc(b.nome)}</th></tr></thead><tbody>${ls.map(([t,f,m=fmt])=>{const x=f(a),y=f(b),n=(p,q)=>p!=null&&q!=null&&p>q?`<b>${m(p)}</b>`:m(p);return`<tr><td>${t}</td><td>${n(x,y)}</td><td>${n(y,x)}</td></tr>`}).join('')}</tbody></table>`;
 }
 function ficha(l){
-  const n=l.p30.length,reels=l.p30.filter(p=>p.tipo==='REELS').length;
-  const sem=['seg','ter','qua','qui','sex','sáb','dom'].map((r,i)=>{const k=l.p30.filter(p=>(new Date(p.d+'T12:00:00Z').getUTCDay()+6)%7===i).length;return{n:k,b:k,r,t:`${r}: ${pl(k,'post','posts')}`}});
+  const n=l.p28.length,reels=l.p28.filter(p=>p.tipo==='REELS').length;
+  const sem=['seg','ter','qua','qui','sex','sáb','dom'].map((r,i)=>{const k=l.p28.filter(p=>(new Date(p.d+'T12:00:00Z').getUTCDay()+6)%7===i).length;return{n:k,b:k,r,t:`${r}: ${pl(k,'post','posts')}`}});
   const q=(t,x,s)=>`<div><span class="sub">${t}</span><strong>${x}</strong><span class="sub">${s}</span></div>`;
   const ult=[...l.px].sort((a,b)=>tempo(b.ts)-tempo(a.ts)).slice(0,6);
   $('ficha').innerHTML=`<div class="head"><div><h2 id="fnome">${esc(l.nome)}</h2><p class="sub">${esc(l.cidade)}${l.instagram?` · <a href="${insta(l)}" target="_blank" rel="noopener">@${esc(l.instagram)}</a>`:''}${l.ok||semIg()?'':' · sem coleta hoje'}</p></div><div class="nav"><button id="fant" aria-label="Loja anterior">←</button><button id="fprox" aria-label="Próxima loja">→</button><button id="fechar">Fechar</button></div></div>
-  ${semIg()?'':`<div class="nums">${q('Posts em 7 dias',l.s[7],`antes: ${l.ant}`)}${q('Posts em 30 dias',l.s[30],`${pl(l.ativos,'dia','dias')} com post`)}${q('Sem post há',l.parada==null?'—':l.parada?pl(l.parada,'dia','dias'):'em dia','até ontem')}${q('Seguidores',fmt(l.seg),l.dseg==null?'histórico em formação':mais(l.dseg)+' em 30 dias')}</div>
-  <section><h3>Em que dias da semana posta</h3><p class="sub">${n?`Últimos 30 dias: ${reels} reels e ${n-reels} no feed.`:'Nenhum post nos últimos 30 dias.'}</p><div class="cols">${cols(sem,70)}</div></section>
+  ${semIg()?'':`<div class="nums">${q('Posts em 7 dias',l.s[7],`antes: ${l.ant}`)}${q('Posts em 4 semanas',l.s[28],`${pl(l.ativos,'dia','dias')} com post`)}${q('Sem post há',l.parada==null?'—':l.parada?pl(l.parada,'dia','dias'):'em dia','até ontem')}${q('Seguidores',fmt(l.seg),l.dseg==null?'histórico em formação':mais(l.dseg)+' em 30 dias')}</div>
+  <section><h3>Em que dias da semana posta</h3><p class="sub">${n?`Últimas 4 semanas: ${reels} reels e ${n-reels} no feed.`:'Nenhum post nas últimas 4 semanas.'}</p><div class="cols">${cols(sem,70)}</div></section>
   <section><h3>Últimos posts</h3><div class="posts">${ult.map(p=>{const t=`${br(p.d,{day:'2-digit',month:'2-digit'})} · ${p.tipo==='REELS'?'Reels':'Feed'}`;return/^https:\/\//.test(p.link||'')?`<a href="${esc(p.link)}" target="_blank" rel="noopener">${t}</a>`:`<span>${t}</span>`}).join('')||'<span>Nenhum post no histórico</span>'}</div></section>`}
   <section><h3>Google</h3><p>Nota ${nota(l.at?.nota)} em ${fmt(l.at?.total)} avaliações, ${mais(l.n30)} em 30 dias.${/^https:\/\//.test(l.maps||'')?` <a href="${esc(l.maps)}" target="_blank" rel="noopener">Abrir no Maps</a>`:''}</p>${l.av.length?`<div class="posts">${l.av.map(a=>`<span>${br(a.d,{day:'2-digit',month:'2-digit'})} ${a.estrelas==null?'':est(a.estrelas)}</span>`).join('')}</div>`:''}</section>
   <section><div class="head"><h3>Comparar com outra loja</h3><select id="comp" aria-label="Loja para comparar"><option value="">Escolha a loja</option>${lojas.filter(x=>x!==l).map(x=>`<option value="${esc(x.id)}">${esc(x.nome)}</option>`).join('')}</select></div><div id="vs"></div></section>`;
@@ -261,15 +277,18 @@ function topo(){
   $('kpis').innerHTML=k('data-ir="s-rank" data-per="7"','Posts em 7 dias',v.length?s7:'—',v.length?`${s7===sa?'igual aos':dif(s7-sa)+' contra os'} 7 dias antes`:'sem coleta')+k('data-ir="s-paradas"','Paradas há 3 dias ou mais',v.length?paradas().length:'—',`de ${pl(v.length,'loja','lojas')}`)+k('data-ir="s-rank" data-per="7"','Mais postou na semana',lid.length?esc(lid[0].nome):'—',lid.length?pl(mx,'post','posts')+(lid.length>1?`, empate com mais ${lid.length-1}`:''):'nenhum post','t')+k('data-ir="s-goog" data-ord="n30"','Avaliações novas no Google',g.length?mais(g.reduce((s,l)=>s+l.n7,0)):'—','em 7 dias');
 }
 function grade(){
-  $('grade').innerHTML='<div class="row days"><span></span>'+dias.map((d,i)=>`<span>${i%3===2?d.slice(8):''}</span>`).join('')+'<span>total</span></div>'+
-    vis().filter(l=>l.instagram).sort((a,b)=>b.ativos-a.ativos||b.s[30]-a.s[30]).map(l=>`<div class="row"><b>${btn(l)} <small>${esc(l.uf)}${l.ok?'':' · sem coleta hoje'}</small></b>${dias.map(d=>{const n=l.c[d]||0;const t=`${esc(l.nome)}, ${br(d,{weekday:'short',day:'2-digit',month:'2-digit'})}: ${pl(n,'post','posts')}`;return`<i class="p${Math.min(n,3)}" title="${t}" data-t="${t}"></i>`}).join('')}<em>${l.s[30]}</em></div>`).join('');
+  const dq=dias.slice(-28),dm=d=>br(d,{day:'2-digit',month:'2-digit'}),sem=f=>[0,1,2,3].map(w=>`<div class="sg">${f(dq.slice(w*7,w*7+7))}</div>`).join('');
+  const o={dias:(a,b)=>b.ativos-a.ativos||b.s[28]-a.s[28],posts:(a,b)=>b.s[28]-a.s[28],parada:(a,b)=>(b.parada??999)-(a.parada??999)}[ordg];
+  document.querySelectorAll('#ordg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===ordg));
+  $('grade').innerHTML=`<div class="row days"><b></b>${sem(s=>`<p>${dm(s[0])} a ${dm(s[6])}</p>`+s.map(d=>`<span>${'DSTQQSS'[new Date(d+'T12:00:00Z').getUTCDay()]}</span>`).join(''))}<em>dias</em><em>posts</em></div>`+
+    vis().filter(l=>l.instagram).sort(o).map(l=>`<div class="row"><b>${btn(l)} <small>${esc(l.uf)}${l.ok?'':' · sem coleta hoje'}</small></b>${sem(s=>s.map(d=>{const n=l.c[d]||0,t=`${esc(l.nome)}, ${br(d,{weekday:'short',day:'2-digit',month:'2-digit'})}: ${pl(n,'post','posts')}`;return`<i class="${n?'p'+Math.min(n,3):''}" title="${t}" data-t="${t}">${n||''}</i>`}).join(''))}<em>${l.ativos}</em><em class="tt"><small>${pl(l.ativos,'dia','dias')} · </small>${l.s[28]}<small> posts</small></em></div>`).join('');
 }
 function listas(){
   const p=paradas();
   $('paradas').innerHTML=p.length?p.map(l=>`<div>${btn(l)}<span>${l.parada==null?'nenhum post':pl(l.parada,'dia','dias')}</span></div>`).join(''):'<p>Nenhuma. Todas postaram nos últimos 3 dias.</p>';
-  const r=[...comIg()].sort((a,b)=>b.s[per]-a.s[per]||b.s[30]-a.s[30]),mx=Math.max(1,...r.map(l=>l.s[per]));
-  const tit=per+' dias';
-  $('rank').innerHTML=`<thead><tr><th>Loja</th><th class="bw">${tit}</th><th class="n">7 dias x anterior</th><th class="n">Dias com post (de 30)</th><th class="n">Seguidores</th></tr></thead><tbody>`+r.map(l=>`<tr><td><b>${btn(l)}</b><small>@${esc(l.instagram)}</small></td><td data-l="${tit}"><div class="b"><i style="width:${l.s[per]/mx*80}%"></i>${l.s[per]}</div></td><td class="n" data-l="7 dias x anterior">${dif(l.s[7]-l.ant)}</td><td class="n" data-l="Dias com post">${l.ativos}</td><td class="n" data-l="Seguidores">${fmt(l.seg)}</td></tr>`).join('')+'</tbody>';
+  const r=[...comIg()].sort((a,b)=>b.s[per]-a.s[per]||b.s[28]-a.s[28]),mx=Math.max(1,...r.map(l=>l.s[per]));
+  const tit=per===7?'7 dias':'4 semanas';
+  $('rank').innerHTML=`<thead><tr><th>Loja</th><th class="bw">${tit}</th><th class="n">7 dias x anterior</th><th class="n">Dias com post (de 28)</th><th class="n">Seguidores</th></tr></thead><tbody>`+r.map(l=>`<tr><td><b>${btn(l)}</b><small>@${esc(l.instagram)}</small></td><td data-l="${tit}"><div class="b"><i style="width:${l.s[per]/mx*80}%"></i>${l.s[per]}</div></td><td class="n" data-l="7 dias x anterior">${dif(l.s[7]-l.ant)}</td><td class="n" data-l="Dias com post">${l.ativos}</td><td class="n" data-l="Seguidores">${fmt(l.seg)}</td></tr>`).join('')+'</tbody>';
   document.querySelectorAll('#per button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.p===per));
   const bx=todasBaixas();
   $('baixas').innerHTML=bx.length?bx.map(({a,l})=>`<div>${est(a.estrelas)}${btn(l)}<span class="sub">${faz(a.d)}</span>${/^https:\/\//.test(l.maps||'')?`<a href="${esc(l.maps)}" target="_blank" rel="noopener">Ver no Maps</a>`:''}</div>`).join(''):'<p>Nenhuma. Bom sinal!</p>';
@@ -296,12 +315,13 @@ $('ufs').addEventListener('click',e=>{
   uf=b.dataset.u;document.querySelectorAll('#ufs [data-u]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.u===uf));tudo()});
 $('main').addEventListener('click',e=>{const b=e.target.closest('.nm');if(b)ficha(lojas.find(l=>l.id===b.dataset.id))});
 $('ficha').addEventListener('click',e=>{if(e.target===$('ficha'))$('ficha').close()});
-$('ritmo').addEventListener('click',e=>{const d=e.target.closest('#ritmo>div');if(d){sel=[...$('ritmo').children].indexOf(d);diaSel()}});
+$('ritmo').addEventListener('click',e=>{const d=e.target.closest('.dd');if(d){sel=+d.dataset.i;diaSel()}});
 $('dant').addEventListener('click',()=>{sel--;diaSel()});$('dprox').addEventListener('click',()=>{sel++;diaSel()});
 $('diat').addEventListener('click',e=>{const b=e.target.closest('.nm');if(b)ficha(lojas.find(l=>l.id===b.dataset.id))});
 $('kpis').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.per)per=+b.dataset.per;if(b.dataset.ord)ord=b.dataset.ord;listas();$(b.dataset.ir).scrollIntoView({block:'start'})});
 document.addEventListener('keydown',e=>{if($('ficha').open&&e.target.tagName!=='SELECT'&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))$(e.key==='ArrowRight'?'fprox':'fant').click()});
+$('ordg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ordg=b.dataset.o;grade()}});
 $('ord').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ord=b.dataset.o;listas()}});
 $('per').addEventListener('click',e=>{const b=e.target.closest('button');if(b){per=+b.dataset.p;listas()}});
 for(const ev of['mouseover','click'])$('grade').addEventListener(ev,e=>{$('dica').textContent=e.target.dataset.t||''});
