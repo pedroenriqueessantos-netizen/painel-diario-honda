@@ -212,7 +212,7 @@ function ritmo(){
   const v=comIg(),a=dias.map(d=>v.reduce((s,l)=>s+(l.c[d]||0),0)),mx=Math.max(...a),im=a.lastIndexOf(mx);
   $('ritmo').innerHTML=cols(a.map((n,i)=>({n,b:i===im||i===29?n:'',r:i%5===4?dias[i].slice(8)+'/'+dias[i].slice(5,7):'',t:`${br(dias[i],{weekday:'short',day:'2-digit',month:'2-digit'})}: ${pl(n,'post','posts')}`})),150);
   $('gtit').textContent='Posts por dia';
-  $('rsub').textContent=`Média de ${(a.reduce((s,n)=>s+n,0)/30).toLocaleString('pt-BR',{maximumFractionDigits:1})} por dia. Em azul forte, os últimos 7 dias. Clique em um dia.`;
+  $('rsub').textContent=`Média de ${(a.reduce((s,n)=>s+n,0)/30).toLocaleString('pt-BR',{maximumFractionDigits:1})} por dia. Em destaque, os últimos 7 dias. Clique em um dia.`;
   sel??=29;diaSel();
 }
 function diaSel(){
