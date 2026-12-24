@@ -101,6 +101,20 @@ def registrar_perfil(reg, novos, agora, nome, seguidores, total):
     }
 
 
+def post_da_meta(m):
+    """Curtidas e comentários são os do momento da coleta. Sem 'curtidas', o perfil esconde esse número."""
+    post = {"id": m["id"], "ts": m["timestamp"], "tipo": m.get("media_product_type") or m.get("media_type"),
+            "link": m.get("permalink", "")}
+    if m.get("like_count") is not None:
+        post["curtidas"] = m["like_count"]
+    if m.get("comments_count") is not None:
+        post["comentarios"] = m["comments_count"]
+    legenda = " ".join((m.get("caption") or "").split())
+    if legenda:
+        post["legenda"] = legenda if len(legenda) <= 110 else legenda[:109].rstrip() + "…"
+    return post
+
+
 def post_do_apify(p):
     ts = datetime.fromisoformat(p["timestamp"].replace("Z", "+00:00")).astimezone(timezone.utc)
     codigo = p.get("shortCode") or p["id"]
@@ -189,7 +203,7 @@ def coletar_instagram(agora):
         campos = (
             f"business_discovery.username({user})"
             "{username,name,profile_picture_url,followers_count,media_count,"
-            "media.limit(60){id,timestamp,media_type,media_product_type,permalink}}"
+            "media.limit(60){id,timestamp,media_type,media_product_type,permalink,like_count,comments_count,caption}}"
         )
         url = f"{GRAPH}/{IG_USER_ID}?" + urllib.parse.urlencode(
             {"fields": campos, "access_token": META_TOKEN})
@@ -201,9 +215,7 @@ def coletar_instagram(agora):
             base[user] = reg
             continue
 
-        novos = [{"id": m["id"], "ts": m["timestamp"],
-                  "tipo": m.get("media_product_type") or m.get("media_type"),
-                  "link": m.get("permalink", "")} for m in bd.get("media", {}).get("data", [])]
+        novos = [post_da_meta(m) for m in bd.get("media", {}).get("data", [])]
         base[user] = registrar_perfil(reg, novos, agora, bd.get("name") or u["nome"],
                                       bd.get("followers_count"), bd.get("media_count"))
         posts = base[user]["posts"]
@@ -390,9 +402,19 @@ def coletar_google_apify(agora, base, cache):
     return base, cache, ok
 
 
+def google_em_dia(base, agora):
+    """Todas as lojas já foram lidas hoje, sem erro?"""
+    hoje = agora.astimezone(FUSO).date().isoformat()
+    regs = [base.get(u["id"], {}) for u in CONFIG["unidades"]]
+    return all(r.get("historico") and r["historico"][-1]["data"] == hoje and not r.get("erro") for r in regs)
+
+
 def coletar_google(agora):
     base = ler_json("google.json", {})
     cache = ler_json("places.json", {})
+    if os.environ.get("GITHUB_EVENT_NAME") == "push" and google_em_dia(base, agora):
+        print("[ok] Google já lido hoje: usando os mesmos dados, sem gastar Apify")
+        return base, cache, True
     if not GOOGLE_KEY and APIFY_TOKEN:
         return coletar_google_apify(agora, base, cache)
     if not GOOGLE_KEY:
@@ -442,6 +464,7 @@ def main():
         "amostra": False,
         "instagram_ok": ok_ig,
         "google_ok": ok_gg,
+        "meta_posts_semana": CONFIG.get("meta_posts_semana"),
         "unidades": [{k: u.get(k, "") for k in ("id", "nome", "cidade", "uf", "marca", "instagram")}
                      for u in CONFIG["unidades"]],
     })

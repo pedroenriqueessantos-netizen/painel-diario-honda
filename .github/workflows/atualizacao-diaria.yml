@@ -29,8 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       coletou: ${{ steps.coleta.outcome == 'success' }}
+      so_visual: ${{ steps.hoje.outputs.so_visual }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Ver se a coleta da semana já foi feita
         id: hoje
@@ -38,6 +41,7 @@ jobs:
           TEM_META: ${{ secrets.META_TOKEN != '' && '1' || '' }}
           TEM_APIFY: ${{ secrets.APIFY_TOKEN != '' && '1' || '' }}
           TEM_GOOGLE: ${{ secrets.GOOGLE_PLACES_KEY != '' && '1' || '' }}
+          ANTES: ${{ github.event.before }}
         run: |
           HOJE=$(TZ=America/Cuiaba date +%Y-%m-%d)
           SEGUNDA=$(TZ=America/Cuiaba date -d "-$(( $(TZ=America/Cuiaba date +%u) - 1 )) days" +%Y-%m-%d)
@@ -49,6 +53,11 @@ jobs:
           elif [ "${{ github.event_name }}" = "schedule" ] && [[ -n "$ULTIMA" && ! "$ULTIMA" < "$SEGUNDA" ]]; then
             echo "Coleta da semana já feita em $ULTIMA; pulando."
             echo "pular=1" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ] && MUDOU=$(git diff --name-only "$ANTES" HEAD 2>/dev/null) \
+               && [ -n "$MUDOU" ] && ! echo "$MUDOU" | grep -qE '^(config\.json|scripts/)'; then
+            echo "Só o visual mudou: atualiza o site sem coletar de novo."
+            echo "pular=1" >> "$GITHUB_OUTPUT"
+            echo "so_visual=1" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/setup-python@v5
@@ -84,7 +93,7 @@ jobs:
   # Só publica o site quando a variável PUBLICAR_SITE do repositório for "sim".
   publicar:
     needs: coletar
-    if: needs.coletar.outputs.coletou == 'true' && vars.PUBLICAR_SITE == 'sim'
+    if: (needs.coletar.outputs.coletou == 'true' || needs.coletar.outputs.so_visual == '1') && vars.PUBLICAR_SITE == 'sim'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
