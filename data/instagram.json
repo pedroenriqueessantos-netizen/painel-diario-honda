@@ -1,1 +1,4498 @@
-{}
+{
+ "hondacometaaltafloresta": {
+  "nome": "Honda Cometa Alta Floresta",
+  "seguidores": 9336,
+  "total_posts": 2164,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 9336
+   }
+  ],
+  "posts": [
+   {
+    "id": "17944259571166004",
+    "ts": "2026-12-23T01:21:39+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhRbgBdgQwV/"
+   },
+   {
+    "id": "18156497824554538",
+    "ts": "2026-12-15T18:58:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-t-6-hAuz/"
+   },
+   {
+    "id": "18126760426944507",
+    "ts": "2026-12-11T16:13:33+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg0G-LagUn7/"
+   },
+   {
+    "id": "18141297058648591",
+    "ts": "2026-12-11T01:55:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgyl-QkAx5x/"
+   },
+   {
+    "id": "18382509289209753",
+    "ts": "2026-12-09T22:15:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgvoHRsAkcR/"
+   },
+   {
+    "id": "17978862024156881",
+    "ts": "2026-12-08T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr38tlHExM/"
+   },
+   {
+    "id": "18027395882716906",
+    "ts": "2026-12-07T22:46:20+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgqh7jhpyRQ/"
+   },
+   {
+    "id": "18481867741191880",
+    "ts": "2026-12-04T16:31:57+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgiI-PRBjPT/"
+   },
+   {
+    "id": "18091243526289035",
+    "ts": "2026-11-23T13:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgFW_8uFx2I/"
+   },
+   {
+    "id": "18112131695224383",
+    "ts": "2026-11-20T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df9hr59l3J8/"
+   },
+   {
+    "id": "18121723135958747",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfjxrozl2zz/"
+   },
+   {
+    "id": "18113710556268858",
+    "ts": "2026-11-09T20:46:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfiN5olOFsB/"
+   },
+   {
+    "id": "18023985353940365",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZeh4clwja/"
+   },
+   {
+    "id": "18131315158824886",
+    "ts": "2026-10-31T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKB5vrl2Pr/"
+   },
+   {
+    "id": "18397521331165602",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhspKlzR5/"
+   },
+   {
+    "id": "17910972450486051",
+    "ts": "2026-10-28T22:05:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfDdcZOBKhH/"
+   },
+   {
+    "id": "18107020505573331",
+    "ts": "2026-10-28T21:55:47+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfDcRkANYcG/"
+   },
+   {
+    "id": "17898318501610680",
+    "ts": "2026-10-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4ARROF4vB/"
+   },
+   {
+    "id": "18107766050195641",
+    "ts": "2026-10-22T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dey2nu4oC4i/"
+   },
+   {
+    "id": "18108074561211469",
+    "ts": "2026-10-21T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DewRzmil-vY/"
+   },
+   {
+    "id": "18018058667950321",
+    "ts": "2026-10-20T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettUXwDdev/"
+   },
+   {
+    "id": "18039112637849668",
+    "ts": "2026-10-18T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeojY6ql3Ys/"
+   },
+   {
+    "id": "17976298653149174",
+    "ts": "2026-10-17T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Del-3hnF9GK/"
+   },
+   {
+    "id": "18147040213586479",
+    "ts": "2026-10-16T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DejZ8eNlwbK/"
+   },
+   {
+    "id": "17991136658861478",
+    "ts": "2026-10-14T12:00:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeeQXL6FxMt/"
+   },
+   {
+    "id": "18076484879678274",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDRYpFdZv/"
+   },
+   {
+    "id": "18630793264040972",
+    "ts": "2026-10-08T23:12:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeQEtGFgB2v/"
+   },
+   {
+    "id": "17879498667548739",
+    "ts": "2026-10-06T23:29:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeK9ObBghFJ/"
+   },
+   {
+    "id": "18109486979380602",
+    "ts": "2026-10-01T21:47:39+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd95FtAMvN9/"
+   },
+   {
+    "id": "18008077841990953",
+    "ts": "2026-09-29T20:25:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd4nGIySW0c/"
+   },
+   {
+    "id": "17910189915544576",
+    "ts": "2026-09-28T12:01:01+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dd1D38MFxJV/"
+   },
+   {
+    "id": "18562327909079528",
+    "ts": "2026-09-27T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddyez9Tl2Jj/"
+   },
+   {
+    "id": "18086912477265752",
+    "ts": "2026-09-26T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddv6DmZl8hW/"
+   },
+   {
+    "id": "18093346070142881",
+    "ts": "2026-09-25T21:00:41+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DduWj-djNGl/"
+   },
+   {
+    "id": "18143858395604403",
+    "ts": "2026-09-25T20:29:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DduTnoqJg7q/"
+   },
+   {
+    "id": "18035687369657508",
+    "ts": "2026-09-25T16:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdtwpYVDJaK/"
+   },
+   {
+    "id": "17946307671067610",
+    "ts": "2026-09-25T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdtVLdTlzX-/"
+   },
+   {
+    "id": "18110176721141477",
+    "ts": "2026-09-24T20:44:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdrxMf9BQNv/"
+   },
+   {
+    "id": "18079211186340973",
+    "ts": "2026-09-24T20:39:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdrwknyJg6K/"
+   },
+   {
+    "id": "18112999142105599",
+    "ts": "2026-09-24T19:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddrg_wajGqd/"
+   },
+   {
+    "id": "18162270130492169",
+    "ts": "2026-09-24T19:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdrgYlVjCh6/"
+   },
+   {
+    "id": "18038588606833102",
+    "ts": "2026-09-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwUp1DDKd/"
+   },
+   {
+    "id": "18114823325007168",
+    "ts": "2026-09-17T21:06:03+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdZyH1MsT8W/"
+   },
+   {
+    "id": "18126338866793865",
+    "ts": "2026-09-15T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdTlRMOoCs7/"
+   },
+   {
+    "id": "18130957372591295",
+    "ts": "2026-09-09T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdEIdh1oBDV/"
+   },
+   {
+    "id": "18032612549841960",
+    "ts": "2026-09-04T18:58:52+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dc4EoZdzcqF/"
+   },
+   {
+    "id": "18089474549161774",
+    "ts": "2026-08-21T19:10:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcUCB_lkweY/"
+   },
+   {
+    "id": "18082417529301742",
+    "ts": "2026-08-09T12:00:53+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Db0ULZoAZ-z/"
+   },
+   {
+    "id": "18384474364161580",
+    "ts": "2026-08-05T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbqA5KVGbEv/"
+   },
+   {
+    "id": "18088694240429836",
+    "ts": "2026-07-27T13:25:17+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbTEQcKEwAw/"
+   },
+   {
+    "id": "17889836787399224",
+    "ts": "2026-07-07T12:00:52+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DafVtHJEnSF/"
+   },
+   {
+    "id": "17881236333458833",
+    "ts": "2026-06-25T12:00:51+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DaAcTBaFj93/"
+   },
+   {
+    "id": "18059289701722218",
+    "ts": "2026-06-17T12:00:51+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZr2KpRj2NR/"
+   },
+   {
+    "id": "18095019707600249",
+    "ts": "2026-06-12T12:00:52+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZe-EjVE0yA/"
+   },
+   {
+    "id": "18095063224979882",
+    "ts": "2026-06-09T12:01:08+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZXPdelk19F/"
+   },
+   {
+    "id": "18049983809549548",
+    "ts": "2026-06-08T14:00:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DZU9SW-gHqG/"
+   },
+   {
+    "id": "18103111145013328",
+    "ts": "2026-06-06T13:11:22+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZPuJN6AA1y/"
+   },
+   {
+    "id": "18113951344668239",
+    "ts": "2026-05-30T12:00:50+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DY9foVDH6U4/"
+   },
+   {
+    "id": "18077473229672436",
+    "ts": "2026-05-27T22:45:17+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DY2_2s0Fg2l/"
+   },
+   {
+    "id": "18014009690703106",
+    "ts": "2026-05-26T12:00:49+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DYzMNzLGnN6/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometacaceresoficial": {
+  "nome": "Honda Cometa Cáceres",
+  "seguidores": 6400,
+  "total_posts": 2196,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 6400
+   }
+  ],
+  "posts": [
+   {
+    "id": "18616189525071558",
+    "ts": "2026-12-23T21:33:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhTmg_hJa_E/"
+   },
+   {
+    "id": "17956010433084507",
+    "ts": "2026-12-22T19:38:54+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhQ0lj5JMFa/"
+   },
+   {
+    "id": "18145907080617797",
+    "ts": "2026-12-18T21:28:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhGtr7BJZTs/"
+   },
+   {
+    "id": "18353836156252384",
+    "ts": "2026-12-16T20:33:00+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhBd6aOBQ6z/"
+   },
+   {
+    "id": "17974927106961808",
+    "ts": "2026-12-15T21:12:14+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-9wPLhjvX/"
+   },
+   {
+    "id": "17961925023316588",
+    "ts": "2026-12-14T21:52:47+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg8dlsoh2qp/"
+   },
+   {
+    "id": "17884222746554652",
+    "ts": "2026-12-12T14:23:46+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg2glHZBhA-/"
+   },
+   {
+    "id": "18117398156142619",
+    "ts": "2026-12-11T18:47:38+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg0Z_JihR3Y/"
+   },
+   {
+    "id": "18132786584294118",
+    "ts": "2026-12-10T18:43:12+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgx0feWBbG_/"
+   },
+   {
+    "id": "18193772242416202",
+    "ts": "2026-12-10T17:00:59+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgxpA8ChSlB/"
+   },
+   {
+    "id": "18344851534276236",
+    "ts": "2026-12-09T19:32:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgvVdMgBzfq/"
+   },
+   {
+    "id": "17956085082357312",
+    "ts": "2026-12-08T20:58:38+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgs6m60J6GR/"
+   },
+   {
+    "id": "18010911711037636",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr3-gPHCHD/"
+   },
+   {
+    "id": "18193083076366248",
+    "ts": "2026-12-07T19:57:56+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgqO15KJ4fG/"
+   },
+   {
+    "id": "18390328765227829",
+    "ts": "2026-12-04T19:01:04+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgiZ6-RJ1Fp/"
+   },
+   {
+    "id": "18135119716867597",
+    "ts": "2026-12-03T20:05:25+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgf8gmhJHYS/"
+   },
+   {
+    "id": "17918876061557474",
+    "ts": "2026-12-03T18:25:36+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgfxGasJe_S/"
+   },
+   {
+    "id": "18068312846632558",
+    "ts": "2026-12-02T19:28:52+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgdTl6IpFsw/"
+   },
+   {
+    "id": "18133868917886706",
+    "ts": "2026-12-01T20:13:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgaz2f7J0pe/"
+   },
+   {
+    "id": "18144239005622746",
+    "ts": "2026-11-30T21:30:24+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgYXzpvBN0I/"
+   },
+   {
+    "id": "18175861468465223",
+    "ts": "2026-11-30T19:13:37+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgYIITupk2V/"
+   },
+   {
+    "id": "18049871651829133",
+    "ts": "2026-11-27T20:21:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgQhi0uBcY2/"
+   },
+   {
+    "id": "18135234124888204",
+    "ts": "2026-11-27T17:48:32+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgQP-sphLog/"
+   },
+   {
+    "id": "18642111394016588",
+    "ts": "2026-11-27T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPja9xDdsZ/"
+   },
+   {
+    "id": "18133249336915413",
+    "ts": "2026-11-26T18:12:56+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgNuJAAh5xF/"
+   },
+   {
+    "id": "18377352898211967",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNG-_4l4V1/"
+   },
+   {
+    "id": "18024998000943643",
+    "ts": "2026-11-25T21:30:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgLf9HDBysM/"
+   },
+   {
+    "id": "18123647071978779",
+    "ts": "2026-11-25T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZoBvl3H_/"
+   },
+   {
+    "id": "18122252341991649",
+    "ts": "2026-11-25T01:18:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgJVKsHhoFw/"
+   },
+   {
+    "id": "18125008826079434",
+    "ts": "2026-11-24T20:06:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgIxgWXJny_/"
+   },
+   {
+    "id": "18343048228279028",
+    "ts": "2026-11-24T16:52:19+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgIbNx9B9Z2/"
+   },
+   {
+    "id": "17979347009940469",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH02BWFziZ/"
+   },
+   {
+    "id": "17923123248244853",
+    "ts": "2026-11-23T17:20:54+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgF5tb0hna4/"
+   },
+   {
+    "id": "18042128693839516",
+    "ts": "2026-11-20T15:23:01+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df999QQBA4j/"
+   },
+   {
+    "id": "18120999461039392",
+    "ts": "2026-11-20T15:21:22+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df99xH4h_na/"
+   },
+   {
+    "id": "18119264000020878",
+    "ts": "2026-11-20T14:46:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df95mDkBp_Y/"
+   },
+   {
+    "id": "17956209744340586",
+    "ts": "2026-11-19T19:31:38+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df71a1lp9dx/"
+   },
+   {
+    "id": "17982919518157641",
+    "ts": "2026-11-18T20:13:14+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df5VJutpyG_/"
+   },
+   {
+    "id": "18121192228781777",
+    "ts": "2026-11-17T18:28:36+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df2kwYoJBSC/"
+   },
+   {
+    "id": "18118844399591418",
+    "ts": "2026-11-15T11:30:33+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfwmVcfF1Lc/"
+   },
+   {
+    "id": "18116741240335762",
+    "ts": "2026-11-13T11:30:32+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfrcxvwl7zx/"
+   },
+   {
+    "id": "17964138017999571",
+    "ts": "2026-11-11T11:30:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfmTGdOjb7M/"
+   },
+   {
+    "id": "18047126573832681",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxtMXF26U/"
+   },
+   {
+    "id": "18100630496413316",
+    "ts": "2026-11-09T19:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfh9BRGF-ac/"
+   },
+   {
+    "id": "17953875351329919",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZejhKlx_W/"
+   },
+   {
+    "id": "18120689393088387",
+    "ts": "2026-10-31T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKB5xSF13I/"
+   },
+   {
+    "id": "18122903902941837",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhsqgjOfv/"
+   },
+   {
+    "id": "17943448506368512",
+    "ts": "2026-10-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4AR5zF2oa/"
+   },
+   {
+    "id": "18099441071552722",
+    "ts": "2026-10-20T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettNxClvGS/"
+   },
+   {
+    "id": "17936238180402650",
+    "ts": "2026-10-15T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Deg1HjwF8L8/"
+   },
+   {
+    "id": "18031598354906322",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDTaPF7co/"
+   },
+   {
+    "id": "18075230000462035",
+    "ts": "2026-09-26T15:23:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdwWS3lJHIu/"
+   },
+   {
+    "id": "18246359278310184",
+    "ts": "2026-09-26T15:23:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdwWMSNJxi3/"
+   },
+   {
+    "id": "18109003400229373",
+    "ts": "2026-09-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwVSnjAeV/"
+   },
+   {
+    "id": "18098293595065671",
+    "ts": "2026-09-15T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdTlR1_IHiW/"
+   },
+   {
+    "id": "18189522697397502",
+    "ts": "2026-09-09T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdEIeOLoGjt/"
+   },
+   {
+    "id": "18120937066910819",
+    "ts": "2026-08-27T12:00:48+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DciqZHolvaW/"
+   },
+   {
+    "id": "18470488243113257",
+    "ts": "2026-08-21T19:10:29+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcUCCH2DTeH/"
+   },
+   {
+    "id": "17941758648288924",
+    "ts": "2026-08-09T12:00:54+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Db0UMHrnDeo/"
+   },
+   {
+    "id": "17963027946157486",
+    "ts": "2026-08-05T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbqBIu3mb3B/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometacolideroficial": {
+  "nome": "Honda Cometa Colíder",
+  "seguidores": 4945,
+  "total_posts": 2033,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 4945
+   }
+  ],
+  "posts": [
+   {
+    "id": "18482179033137167",
+    "ts": "2026-12-21T20:49:17+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhOX2h6MZHq/"
+   },
+   {
+    "id": "18186982558447857",
+    "ts": "2026-12-17T12:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhDDHbCocPi/"
+   },
+   {
+    "id": "18066509981797528",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr3_wbHDnv/"
+   },
+   {
+    "id": "18065619695800325",
+    "ts": "2026-11-30T18:11:05+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgYBD49NfWd/"
+   },
+   {
+    "id": "18196783441398372",
+    "ts": "2026-11-27T21:22:10+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgQooOuINJF/"
+   },
+   {
+    "id": "18193489000412958",
+    "ts": "2026-11-27T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjb_-jVH-/"
+   },
+   {
+    "id": "18084648284348505",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNG_3Vl9Kd/"
+   },
+   {
+    "id": "18143294338618982",
+    "ts": "2026-11-25T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZpIIl7tY/"
+   },
+   {
+    "id": "17981134233175557",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH070XF0Nn/"
+   },
+   {
+    "id": "17881310928565548",
+    "ts": "2026-11-24T11:57:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgH5bmfxhwg/"
+   },
+   {
+    "id": "18057428351813192",
+    "ts": "2026-11-18T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df4YLDol3dE/"
+   },
+   {
+    "id": "18157062316527904",
+    "ts": "2026-11-17T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df1zUMnFyFu/"
+   },
+   {
+    "id": "18393287335239523",
+    "ts": "2026-11-16T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfzOiOClyNe/"
+   },
+   {
+    "id": "18159692887568326",
+    "ts": "2026-11-14T16:02:48+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfuld_GMlEF/"
+   },
+   {
+    "id": "17921231052531837",
+    "ts": "2026-11-14T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfuFFkpFxzP/"
+   },
+   {
+    "id": "18140763427652855",
+    "ts": "2026-11-11T12:00:58+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfmWiFBDUBY/"
+   },
+   {
+    "id": "17919056625530741",
+    "ts": "2026-11-10T19:55:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfktBPIug1L/"
+   },
+   {
+    "id": "18146772265593541",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxuNTF1iG/"
+   },
+   {
+    "id": "18376851814246849",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZekiYl_LS/"
+   },
+   {
+    "id": "18109906028250118",
+    "ts": "2026-11-05T17:30:47+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfXkiqEP8VF/"
+   },
+   {
+    "id": "18098276000655021",
+    "ts": "2026-11-05T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfW5vRsl3go/"
+   },
+   {
+    "id": "18152990317555581",
+    "ts": "2026-11-04T13:19:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfUjILLoIqw/"
+   },
+   {
+    "id": "18431617672147630",
+    "ts": "2026-10-31T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKCADxl9ts/"
+   },
+   {
+    "id": "18075395342484926",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhz7ml5SN/"
+   },
+   {
+    "id": "17940883374394099",
+    "ts": "2026-10-26T14:02:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De9czcvJvYr/"
+   },
+   {
+    "id": "18124886485913990",
+    "ts": "2026-10-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4ASh2l5jo/"
+   },
+   {
+    "id": "18129715588696729",
+    "ts": "2026-10-22T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dey2uVWoAFr/"
+   },
+   {
+    "id": "17909967600474456",
+    "ts": "2026-10-20T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettN5MDcBN/"
+   },
+   {
+    "id": "18100384829377052",
+    "ts": "2026-10-19T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DerIY3qjEzB/"
+   },
+   {
+    "id": "17990613417115688",
+    "ts": "2026-10-17T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Del-2Kbl-zF/"
+   },
+   {
+    "id": "17929079235179747",
+    "ts": "2026-10-15T18:07:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dehj9ssB7ws/"
+   },
+   {
+    "id": "18128730784848446",
+    "ts": "2026-10-15T18:00:40+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DehjS9iBgse/"
+   },
+   {
+    "id": "18178045756432264",
+    "ts": "2026-10-15T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Deg1MUZl6f7/"
+   },
+   {
+    "id": "18073152533773080",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDUoujnnk/"
+   },
+   {
+    "id": "17996163027020763",
+    "ts": "2026-10-07T20:10:12+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeNL2bAoE_E/"
+   },
+   {
+    "id": "17909868351501446",
+    "ts": "2026-09-28T12:01:00+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dd1D2a4F4T1/"
+   },
+   {
+    "id": "17985374130117761",
+    "ts": "2026-09-27T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdyeyPZFxvR/"
+   },
+   {
+    "id": "18095741528562050",
+    "ts": "2026-09-26T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddv6CH2l0H9/"
+   },
+   {
+    "id": "18085977674286061",
+    "ts": "2026-09-25T21:00:41+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DduWjncAMxV/"
+   },
+   {
+    "id": "18123448658312578",
+    "ts": "2026-09-25T16:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdtwoF5jFgc/"
+   },
+   {
+    "id": "18022818179870501",
+    "ts": "2026-09-24T21:51:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Ddr4-DKAH2H/"
+   },
+   {
+    "id": "17972267685141223",
+    "ts": "2026-09-24T19:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddrg-ULjNIt/"
+   },
+   {
+    "id": "18125284900907729",
+    "ts": "2026-09-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwVzWjIZW/"
+   },
+   {
+    "id": "18562833724074817",
+    "ts": "2026-09-16T12:47:20+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdWUV8DRc9z/"
+   },
+   {
+    "id": "18122387170905440",
+    "ts": "2026-09-15T20:44:22+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdUmRcdoJGJ/"
+   },
+   {
+    "id": "18137792608614173",
+    "ts": "2026-09-15T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdTlSksoHmZ/"
+   },
+   {
+    "id": "17929033317406595",
+    "ts": "2026-09-10T20:49:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdHuujhpIZW/"
+   },
+   {
+    "id": "17955614211209738",
+    "ts": "2026-09-09T21:11:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdFMXB2hmAQ/"
+   },
+   {
+    "id": "18131014465680293",
+    "ts": "2026-09-09T16:53:01+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdEu3mmxE1e/"
+   },
+   {
+    "id": "18481453894111165",
+    "ts": "2026-09-09T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdEIez4oJ4f/"
+   },
+   {
+    "id": "18131794939710157",
+    "ts": "2026-09-08T18:06:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdCSmUiuro3/"
+   },
+   {
+    "id": "18032552924845143",
+    "ts": "2026-09-04T16:59:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dc33HuzurXJ/"
+   },
+   {
+    "id": "18109555214597262",
+    "ts": "2026-09-03T19:56:13+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dc1nOQCoOnh/"
+   },
+   {
+    "id": "18104419688170945",
+    "ts": "2026-09-03T17:22:18+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dc1ViCqhvQT/"
+   },
+   {
+    "id": "18098278169313448",
+    "ts": "2026-09-03T12:50:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dc02g43IEF9/"
+   },
+   {
+    "id": "18127770475682029",
+    "ts": "2026-08-30T12:00:44+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcqYd2ClGjQ/"
+   },
+   {
+    "id": "18125579374772145",
+    "ts": "2026-08-29T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcnzwVRlo72/"
+   },
+   {
+    "id": "18130472767660737",
+    "ts": "2026-08-28T14:11:27+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dcli8wbRqyE/"
+   },
+   {
+    "id": "17909529492285146",
+    "ts": "2026-08-28T12:01:05+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DclPFvqoOAD/"
+   },
+   {
+    "id": "17953843404231008",
+    "ts": "2026-08-27T12:00:48+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DciqXtyls2P/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometalacerdaoficial": {
+  "nome": "Honda Cometa Pontes e Lacerda",
+  "seguidores": 21370,
+  "total_posts": 2701,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 21370
+   }
+  ],
+  "posts": [
+   {
+    "id": "18103693838133479",
+    "ts": "2026-12-16T19:28:00+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhBWoqABXn3/"
+   },
+   {
+    "id": "18131976013860072",
+    "ts": "2026-12-16T12:43:51+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhAoRAGBCcx/"
+   },
+   {
+    "id": "18135184666704986",
+    "ts": "2026-12-10T12:45:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgxLsqhhXBK/"
+   },
+   {
+    "id": "17912564391329777",
+    "ts": "2026-12-09T14:57:24+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgu2C36SgHh/"
+   },
+   {
+    "id": "18119428319016384",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4CtuHP2t/"
+   },
+   {
+    "id": "17992679571063844",
+    "ts": "2026-12-04T14:16:56+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgh5WK0S7Bo/"
+   },
+   {
+    "id": "17980779153175909",
+    "ts": "2026-12-04T14:00:42+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgh3nBLBQqF/"
+   },
+   {
+    "id": "18165637687501226",
+    "ts": "2026-12-03T15:21:02+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgfb_4pyaDn/"
+   },
+   {
+    "id": "18656022211046113",
+    "ts": "2026-12-03T13:37:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgfQEyphKE5/"
+   },
+   {
+    "id": "18142995953061842",
+    "ts": "2026-12-01T13:34:26+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgaGPpMBMPo/"
+   },
+   {
+    "id": "17920485270517887",
+    "ts": "2026-11-30T15:23:54+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXt8YVh3Cd/"
+   },
+   {
+    "id": "18353361223250020",
+    "ts": "2026-11-30T15:13:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXsuSmhl6-/"
+   },
+   {
+    "id": "18123238249975493",
+    "ts": "2026-11-28T00:09:02+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgQ7Gcxh59r/"
+   },
+   {
+    "id": "18112319318261469",
+    "ts": "2026-11-27T16:37:16+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgQH9ShBNla/"
+   },
+   {
+    "id": "18087238886723295",
+    "ts": "2026-11-27T13:53:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgP1L5cBrX2/"
+   },
+   {
+    "id": "18401852077162335",
+    "ts": "2026-11-27T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPje5fjc2e/"
+   },
+   {
+    "id": "18349416895285408",
+    "ts": "2026-11-26T14:03:12+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgNRjJpB9KE/"
+   },
+   {
+    "id": "18348358102257039",
+    "ts": "2026-11-26T12:45:29+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHCsMl92A/"
+   },
+   {
+    "id": "18150729820567956",
+    "ts": "2026-11-25T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZqZ2l4oS/"
+   },
+   {
+    "id": "17982385697916674",
+    "ts": "2026-11-24T14:32:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgILN8xBZUZ/"
+   },
+   {
+    "id": "18252688642311882",
+    "ts": "2026-11-24T12:42:33+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgH-splB9dJ/"
+   },
+   {
+    "id": "18092796083263618",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH05GLl0gK/"
+   },
+   {
+    "id": "18121159126990643",
+    "ts": "2026-11-23T21:07:26+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgGTpqXS-L9/"
+   },
+   {
+    "id": "18113149928236415",
+    "ts": "2026-11-21T16:17:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgAo2-VhxGi/"
+   },
+   {
+    "id": "18131760520878753",
+    "ts": "2026-11-21T16:02:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgAnJhuBbvZ/"
+   },
+   {
+    "id": "17957344356302154",
+    "ts": "2026-11-19T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df69S5SlxB5/"
+   },
+   {
+    "id": "18503668087103438",
+    "ts": "2026-11-17T13:35:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df2DLODSxTF/"
+   },
+   {
+    "id": "18102047897387574",
+    "ts": "2026-11-16T14:13:40+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfzi0bpSVAw/"
+   },
+   {
+    "id": "17976486567176510",
+    "ts": "2026-11-13T15:04:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfr5xGsyATB/"
+   },
+   {
+    "id": "18122095550062744",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxxAtF_E8/"
+   },
+   {
+    "id": "17934543084420510",
+    "ts": "2026-11-09T14:46:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfhk74cy6i8/"
+   },
+   {
+    "id": "18082871663726260",
+    "ts": "2026-11-09T12:11:52+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfhTEhpyxwq/"
+   },
+   {
+    "id": "17935001628410587",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZem6mFzay/"
+   },
+   {
+    "id": "18132671932694494",
+    "ts": "2026-11-04T20:05:31+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfVRW-JPepD/"
+   },
+   {
+    "id": "17934322944421148",
+    "ts": "2026-11-02T18:55:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfP_8QFSUrq/"
+   },
+   {
+    "id": "17964276594251012",
+    "ts": "2026-10-31T13:37:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKR468ShYc/"
+   },
+   {
+    "id": "17978225328140518",
+    "ts": "2026-10-31T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKCAJMF7nv/"
+   },
+   {
+    "id": "18057799007801441",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhz5wl30A/"
+   },
+   {
+    "id": "18399458209203050",
+    "ts": "2026-10-30T17:27:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfIHbY2SsgJ/"
+   },
+   {
+    "id": "17926940814200379",
+    "ts": "2026-10-29T22:01:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfGBxxOSeqA/"
+   },
+   {
+    "id": "18081177641713726",
+    "ts": "2026-10-27T16:56:40+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfAVjG2SsNn/"
+   },
+   {
+    "id": "18141367702624287",
+    "ts": "2026-10-27T13:05:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De_7J90FbGE/"
+   },
+   {
+    "id": "18077257499771122",
+    "ts": "2026-10-27T12:29:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/De_2-obyQ50/"
+   },
+   {
+    "id": "18128923241498055",
+    "ts": "2026-10-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4ATmulwKw/"
+   },
+   {
+    "id": "18041683769830531",
+    "ts": "2026-10-21T23:32:48+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DexmFVtSsmb/"
+   },
+   {
+    "id": "17911228383489307",
+    "ts": "2026-10-21T12:21:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DewZOggyIKP/"
+   },
+   {
+    "id": "17931503172165462",
+    "ts": "2026-10-20T14:17:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeuBrwPSbNz/"
+   },
+   {
+    "id": "18641881396010624",
+    "ts": "2026-10-20T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettUzSlsPs/"
+   },
+   {
+    "id": "18135502847507002",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDXraF9N8/"
+   },
+   {
+    "id": "18107104868346350",
+    "ts": "2026-10-10T15:23:02+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeUZRgTyilS/"
+   },
+   {
+    "id": "18116217047079359",
+    "ts": "2026-10-10T13:26:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeUL8tgy5zS/"
+   },
+   {
+    "id": "18165755929474086",
+    "ts": "2026-10-06T19:24:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeKhxhDj7_f/"
+   },
+   {
+    "id": "18217620868347168",
+    "ts": "2026-10-05T14:37:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeHcHY5S0Jz/"
+   },
+   {
+    "id": "18077158241416434",
+    "ts": "2026-10-03T15:03:32+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeCVk1lFYKc/"
+   },
+   {
+    "id": "18429204886181944",
+    "ts": "2026-10-03T15:02:16+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeCVateyiFT/"
+   },
+   {
+    "id": "18116626948785698",
+    "ts": "2026-10-03T12:40:54+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeCFLI3SAjM/"
+   },
+   {
+    "id": "18140416756719515",
+    "ts": "2026-10-03T12:30:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeCD917SYRy/"
+   },
+   {
+    "id": "17995845347834924",
+    "ts": "2026-10-02T14:55:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd_vqwmyIzS/"
+   },
+   {
+    "id": "18637950583009059",
+    "ts": "2026-09-29T14:57:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd4BjzFyOC7/"
+   },
+   {
+    "id": "17903112390355841",
+    "ts": "2026-09-28T15:33:28+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd1g3fISES5/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometacampograndeoficial": {
+  "nome": "Honda Cometa Campo Grande",
+  "seguidores": 11041,
+  "total_posts": 5333,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 11041
+   }
+  ],
+  "posts": [
+   {
+    "id": "18137481562689452",
+    "ts": "2026-12-24T11:10:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhQpFhBhLTp/"
+   },
+   {
+    "id": "18037385009681090",
+    "ts": "2026-12-24T11:05:02+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhQH1U9hJ39/"
+   },
+   {
+    "id": "18348425512275267",
+    "ts": "2026-12-23T11:10:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhQozY6hMP7/"
+   },
+   {
+    "id": "18113593627956751",
+    "ts": "2026-12-23T11:00:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhOF0AchecN/"
+   },
+   {
+    "id": "18111889559148193",
+    "ts": "2026-12-22T17:30:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhQN-YlBiYG/"
+   },
+   {
+    "id": "18144491518648540",
+    "ts": "2026-12-22T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhP7INQAL0R/"
+   },
+   {
+    "id": "18461894554127134",
+    "ts": "2026-12-22T12:00:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhQARc9hifb/"
+   },
+   {
+    "id": "18393912973300300",
+    "ts": "2026-12-21T17:46:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhOCu7NBVB5/"
+   },
+   {
+    "id": "17920251405504996",
+    "ts": "2026-12-21T11:00:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhNUgn7hTNG/"
+   },
+   {
+    "id": "18031318157946805",
+    "ts": "2026-12-20T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhKyhd3jZNr/"
+   },
+   {
+    "id": "17978098080176298",
+    "ts": "2026-12-19T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhINsLkpcjH/"
+   },
+   {
+    "id": "18101051255305906",
+    "ts": "2026-12-18T23:00:03+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhG4kKqBYYg/"
+   },
+   {
+    "id": "17932578213433144",
+    "ts": "2026-12-18T17:44:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhGT6s1hdBE/"
+   },
+   {
+    "id": "17921935275262917",
+    "ts": "2026-12-18T15:00:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhEJ1ocBGg7/"
+   },
+   {
+    "id": "18042988943907609",
+    "ts": "2026-12-18T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhFoJZHGiTD/"
+   },
+   {
+    "id": "17982255635929467",
+    "ts": "2026-12-17T21:26:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhEIz3CBMFr/"
+   },
+   {
+    "id": "18048877058845365",
+    "ts": "2026-12-17T21:05:49+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhEGa70BLOb/"
+   },
+   {
+    "id": "18241233262323416",
+    "ts": "2026-12-17T20:46:46+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhEEOL8hGbI/"
+   },
+   {
+    "id": "18354641839285057",
+    "ts": "2026-12-16T22:38:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhBsWQugqh_/"
+   },
+   {
+    "id": "18024380792738756",
+    "ts": "2026-12-16T18:10:31+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhBNj63B1o2/"
+   },
+   {
+    "id": "18145317400626005",
+    "ts": "2026-12-16T16:18:09+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhBA6qYAgbF/"
+   },
+   {
+    "id": "17903444160613976",
+    "ts": "2026-12-15T21:47:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg_A-oqBzTD/"
+   },
+   {
+    "id": "18103964276558610",
+    "ts": "2026-12-15T17:04:26+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg-haQKBCh4/"
+   },
+   {
+    "id": "18478010782138126",
+    "ts": "2026-12-15T16:49:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-fdfEgvyU/"
+   },
+   {
+    "id": "18143525765503906",
+    "ts": "2026-12-14T21:35:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg8bYH8hqeB/"
+   },
+   {
+    "id": "18147579094723454",
+    "ts": "2026-12-14T15:07:15+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg7vCVjB4Ax/"
+   },
+   {
+    "id": "18059762687584954",
+    "ts": "2026-12-11T21:09:03+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg0p1hUh77L/"
+   },
+   {
+    "id": "18124717148008136",
+    "ts": "2026-12-11T18:02:44+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg0Uv66hlF-/"
+   },
+   {
+    "id": "18135100000887896",
+    "ts": "2026-12-11T14:39:03+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgz9LJmgFE9/"
+   },
+   {
+    "id": "18116505373879847",
+    "ts": "2026-12-10T21:09:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgyFbC5hYMj/"
+   },
+   {
+    "id": "18140955784629402",
+    "ts": "2026-12-09T10:50:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgsxhJphFER/"
+   },
+   {
+    "id": "18144513931619307",
+    "ts": "2026-12-08T22:30:04+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgtFK3UB1wn/"
+   },
+   {
+    "id": "18111808798951307",
+    "ts": "2026-12-08T19:26:44+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgswHMqB8NK/"
+   },
+   {
+    "id": "17917924332285965",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr3_CKnM2Z/"
+   },
+   {
+    "id": "18081291473726395",
+    "ts": "2026-12-07T12:00:04+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgpYSrxhWzn/"
+   },
+   {
+    "id": "17899506045615711",
+    "ts": "2026-12-05T15:49:27+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgko1oWhZ_E/"
+   },
+   {
+    "id": "17918243427557823",
+    "ts": "2026-12-05T15:18:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgklLXxgaqx/"
+   },
+   {
+    "id": "18140200339645876",
+    "ts": "2026-11-27T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjbbTjaHJ/"
+   },
+   {
+    "id": "17910358236668616",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNG_dYl1E5/"
+   },
+   {
+    "id": "18105426035386686",
+    "ts": "2026-11-25T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZogNl7C8/"
+   },
+   {
+    "id": "17913780651662157",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH02pIF_zY/"
+   },
+   {
+    "id": "17966603799250891",
+    "ts": "2026-11-23T15:14:29+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgFrOOtBf6b/"
+   },
+   {
+    "id": "17935361925421675",
+    "ts": "2026-11-21T10:23:24+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgAAV3FBoXZ/"
+   },
+   {
+    "id": "18123715453988756",
+    "ts": "2026-11-19T16:55:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df7js_cBxhb/"
+   },
+   {
+    "id": "18137654668728028",
+    "ts": "2026-11-18T21:01:59+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df5bBM2vDTf/"
+   },
+   {
+    "id": "18126089486318402",
+    "ts": "2026-11-18T16:49:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df4-O3QRkCe/"
+   },
+   {
+    "id": "18142803073744356",
+    "ts": "2026-11-18T12:24:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df4f0F9hj_M/"
+   },
+   {
+    "id": "17993753714863104",
+    "ts": "2026-11-18T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df4YCfjF2QX/"
+   },
+   {
+    "id": "17967754422218548",
+    "ts": "2026-11-17T17:25:21+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df2dkPwBAk7/"
+   },
+   {
+    "id": "18359835070266885",
+    "ts": "2026-11-16T22:46:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df0dJf_ALKH/"
+   },
+   {
+    "id": "18111015914251488",
+    "ts": "2026-11-16T17:33:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfz5oZrhgQg/"
+   },
+   {
+    "id": "18113813333594595",
+    "ts": "2026-11-15T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfwppPZF0bc/"
+   },
+   {
+    "id": "17997762117108245",
+    "ts": "2026-11-14T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfuE_Mnjfl-/"
+   },
+   {
+    "id": "17972638865964239",
+    "ts": "2026-11-13T21:17:25+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfsk3_Dh0gu/"
+   },
+   {
+    "id": "18120585416003518",
+    "ts": "2026-11-13T19:16:53+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfsW6WqhjwE/"
+   },
+   {
+    "id": "18095792033181701",
+    "ts": "2026-11-12T15:14:32+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfpWodcoPfT/"
+   },
+   {
+    "id": "17915793900470871",
+    "ts": "2026-11-12T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfo7VMHF7b7/"
+   },
+   {
+    "id": "18184562560425251",
+    "ts": "2026-11-11T12:00:58+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfmWob-jWch/"
+   },
+   {
+    "id": "17910242322329201",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxtvDF0eD/"
+   },
+   {
+    "id": "17978220851934837",
+    "ts": "2026-11-06T18:38:19+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfaQ9tnBKuG/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometaparanaibaoficial": {
+  "nome": "Honda Cometa Paranaíba",
+  "seguidores": 3783,
+  "total_posts": 3072,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 3783
+   }
+  ],
+  "posts": [
+   {
+    "id": "18124032442787031",
+    "ts": "2026-12-24T14:34:33+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhVa_RNqY_9/"
+   },
+   {
+    "id": "17940370506416041",
+    "ts": "2026-12-23T19:24:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhTXo9oqWv5/"
+   },
+   {
+    "id": "18116508575098191",
+    "ts": "2026-12-23T13:25:20+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhSuuAzK5Nc/"
+   },
+   {
+    "id": "18003416706022664",
+    "ts": "2026-12-22T19:47:32+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhQ1dkqKQwO/"
+   },
+   {
+    "id": "18124878137082302",
+    "ts": "2026-12-21T12:03:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhNbPlUKkvj/"
+   },
+   {
+    "id": "17885531562548496",
+    "ts": "2026-12-18T12:55:53+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhFy8EfqkSQ/"
+   },
+   {
+    "id": "18363190165170578",
+    "ts": "2026-12-17T12:42:06+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhDM__PqYwM/"
+   },
+   {
+    "id": "18659810245031579",
+    "ts": "2026-12-17T12:38:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhDMicGq7Fz/"
+   },
+   {
+    "id": "17976547095191688",
+    "ts": "2026-12-16T13:12:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhArshVKQ_r/"
+   },
+   {
+    "id": "17921606460261129",
+    "ts": "2026-12-16T12:58:42+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhApXwFKULK/"
+   },
+   {
+    "id": "17990821049891924",
+    "ts": "2026-12-15T18:45:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-s7ChKBWl/"
+   },
+   {
+    "id": "18081612980741086",
+    "ts": "2026-12-14T13:10:36+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg7hmeHquEG/"
+   },
+   {
+    "id": "17961127707295388",
+    "ts": "2026-12-11T13:54:55+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgz3sTzqIBc/"
+   },
+   {
+    "id": "18021196004748579",
+    "ts": "2026-12-10T14:04:00+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgxUsUJq5wF/"
+   },
+   {
+    "id": "17917439829563702",
+    "ts": "2026-12-09T17:56:53+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgvJewIK9Zt/"
+   },
+   {
+    "id": "18099586313659420",
+    "ts": "2026-12-08T19:16:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgstOYBJD-Q/"
+   },
+   {
+    "id": "18083455205415622",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4CPonFPX/"
+   },
+   {
+    "id": "18433336882158226",
+    "ts": "2026-12-07T13:14:14+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgpgcH3KXZc/"
+   },
+   {
+    "id": "18199802569394570",
+    "ts": "2026-12-04T19:49:28+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgie0d8p9g1/"
+   },
+   {
+    "id": "18121789544100470",
+    "ts": "2026-12-03T17:17:12+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgfpW5LJea2/"
+   },
+   {
+    "id": "17982894894134526",
+    "ts": "2026-12-03T13:47:14+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgfRPSLB8df/"
+   },
+   {
+    "id": "18657536668038081",
+    "ts": "2026-12-02T17:58:50+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgdJSUJpbxd/"
+   },
+   {
+    "id": "17990558159889418",
+    "ts": "2026-11-30T13:29:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXgUy7KLmv/"
+   },
+   {
+    "id": "18134071882839294",
+    "ts": "2026-11-27T14:01:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgP2MzgKBNS/"
+   },
+   {
+    "id": "18123197444066397",
+    "ts": "2026-11-27T13:02:18+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPvahrqGoY/"
+   },
+   {
+    "id": "18116790047233635",
+    "ts": "2026-11-27T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjeFAje4o/"
+   },
+   {
+    "id": "18115152575183271",
+    "ts": "2026-11-26T18:02:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNs7MBKprq/"
+   },
+   {
+    "id": "17994764343117395",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHCNnF6tj/"
+   },
+   {
+    "id": "17998346784109358",
+    "ts": "2026-11-25T18:57:46+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgLOOzHqJDA/"
+   },
+   {
+    "id": "18111989396241111",
+    "ts": "2026-11-25T13:25:08+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKob92KO_0/"
+   },
+   {
+    "id": "17969069984984406",
+    "ts": "2026-11-25T13:20:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKn2vpKojv/"
+   },
+   {
+    "id": "18121060031012996",
+    "ts": "2026-11-25T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZqEOl8Ac/"
+   },
+   {
+    "id": "17937324738143382",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH04pQl2qj/"
+   },
+   {
+    "id": "18649201288025069",
+    "ts": "2026-11-23T18:38:33+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgGCOw9Ky4B/"
+   },
+   {
+    "id": "18111058790315035",
+    "ts": "2026-11-21T13:23:37+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgAUmgiqE60/"
+   },
+   {
+    "id": "18024146636942744",
+    "ts": "2026-11-19T14:21:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df7RHXEKAEX/"
+   },
+   {
+    "id": "17866548831694816",
+    "ts": "2026-11-18T18:45:27+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df5LBlIKFOd/"
+   },
+   {
+    "id": "17995898043107485",
+    "ts": "2026-11-17T12:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df1zX92F4GV/"
+   },
+   {
+    "id": "17941418988394964",
+    "ts": "2026-11-16T18:21:32+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfz_M_Lq9Xc/"
+   },
+   {
+    "id": "17991486327073901",
+    "ts": "2026-11-14T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfuE3B9FygK/"
+   },
+   {
+    "id": "18015269192768903",
+    "ts": "2026-11-12T19:50:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfp2BNTv83K/"
+   },
+   {
+    "id": "18173389759485443",
+    "ts": "2026-11-12T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfo7R-Fl0Ic/"
+   },
+   {
+    "id": "18104040326042376",
+    "ts": "2026-11-11T19:15:14+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfnM4ZyKzrv/"
+   },
+   {
+    "id": "18117689594044824",
+    "ts": "2026-11-11T12:00:58+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfmWjcTDRDm/"
+   },
+   {
+    "id": "17993559263864061",
+    "ts": "2026-11-10T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfjx82kF4xF/"
+   },
+   {
+    "id": "18119930876467816",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxwhqF53T/"
+   },
+   {
+    "id": "17957308029336239",
+    "ts": "2026-11-09T19:32:38+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfiFkaXKFSo/"
+   },
+   {
+    "id": "17990978607120428",
+    "ts": "2026-11-06T18:57:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfaTHQlKPZ3/"
+   },
+   {
+    "id": "17879455881634068",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZemj9F8GL/"
+   },
+   {
+    "id": "18359230117170200",
+    "ts": "2026-11-05T12:23:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfXBcZ4qaJn/"
+   },
+   {
+    "id": "18147597949600402",
+    "ts": "2026-11-03T19:40:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfSplzKvJ8i/"
+   },
+   {
+    "id": "18100578746414520",
+    "ts": "2026-10-31T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKCAFYl3LS/"
+   },
+   {
+    "id": "18635591710022395",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhz52jC9i/"
+   },
+   {
+    "id": "18154680295537188",
+    "ts": "2026-10-30T19:07:57+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfISj3yPG4u/"
+   },
+   {
+    "id": "17932590774163149",
+    "ts": "2026-10-29T19:10:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfFuOYlv8tt/"
+   },
+   {
+    "id": "18208584589370623",
+    "ts": "2026-10-29T17:19:11+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfFhxJDm83E/"
+   },
+   {
+    "id": "17887065456688757",
+    "ts": "2026-10-28T19:43:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfDNQ47PYMZ/"
+   },
+   {
+    "id": "18024624602929601",
+    "ts": "2026-10-27T18:10:57+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfAdzRDqT-N/"
+   },
+   {
+    "id": "18647286889001156",
+    "ts": "2026-10-26T13:15:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/De9XaOBK5Oj/"
+   },
+   {
+    "id": "18125602669913125",
+    "ts": "2026-10-25T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De6k9EFlzm9/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometaananindeuaoficial": {
+  "posts": [],
+  "erro": "HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar o usuário com o nome de usuário hondacometaananindeuaoficial.\",\"error_user_title\":\"Não foi possível encontrar o usuário\",\"fbtra"
+ },
+ "hondacometabelemoficial": {
+  "nome": "Honda Cometa Motocenter Belém",
+  "seguidores": 27682,
+  "total_posts": 6221,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 27682
+   }
+  ],
+  "posts": [
+   {
+    "id": "18088639121377678",
+    "ts": "2026-12-23T21:27:26+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhTlu9rK7Vm/"
+   },
+   {
+    "id": "17952799926069747",
+    "ts": "2026-12-23T10:50:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhScwoBK7t3/"
+   },
+   {
+    "id": "18101803013142117",
+    "ts": "2026-12-21T17:44:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhOCjyIKaem/"
+   },
+   {
+    "id": "18029324717946170",
+    "ts": "2026-12-21T13:18:12+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhNkUiOHbDC/"
+   },
+   {
+    "id": "18164918692508132",
+    "ts": "2026-12-21T12:49:31+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhNhCdwnRqx/"
+   },
+   {
+    "id": "18014425277779015",
+    "ts": "2026-12-18T22:11:53+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhGy4gyK32z/"
+   },
+   {
+    "id": "18121054874013864",
+    "ts": "2026-12-17T13:36:09+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhDS9B8qAxx/"
+   },
+   {
+    "id": "18353802388282662",
+    "ts": "2026-12-17T13:31:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhDQNLxqx5E/"
+   },
+   {
+    "id": "17902685346613220",
+    "ts": "2026-12-17T10:56:48+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhDAirSqpJ7/"
+   },
+   {
+    "id": "18212956378375544",
+    "ts": "2026-12-15T11:33:38+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg97ShkRXzg/"
+   },
+   {
+    "id": "18474075268187944",
+    "ts": "2026-12-14T11:32:44+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg7Wr27ERnX/"
+   },
+   {
+    "id": "18025065014953441",
+    "ts": "2026-12-14T11:16:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg7U3DYkZMc/"
+   },
+   {
+    "id": "18094021898250331",
+    "ts": "2026-12-14T11:11:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg7UR-wEcdr/"
+   },
+   {
+    "id": "18383307979244601",
+    "ts": "2026-12-12T14:16:19+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg2f0T6Eebp/"
+   },
+   {
+    "id": "18203873962384650",
+    "ts": "2026-12-12T13:22:53+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dg2Zs7NkTrp/"
+   },
+   {
+    "id": "17947735302389013",
+    "ts": "2026-12-12T13:02:19+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg2XUMAkZJX/"
+   },
+   {
+    "id": "18140359079509361",
+    "ts": "2026-12-10T20:27:32+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgyAM02Rn_y/"
+   },
+   {
+    "id": "18136795459762054",
+    "ts": "2026-12-09T12:31:20+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgulRCZRupi/"
+   },
+   {
+    "id": "17947355667381021",
+    "ts": "2026-12-09T12:25:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgukx2OEbc5/"
+   },
+   {
+    "id": "17969857776224365",
+    "ts": "2026-12-09T11:24:25+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgudwqZkfSa/"
+   },
+   {
+    "id": "18399028858161604",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr3967nJW2/"
+   },
+   {
+    "id": "18107704934371128",
+    "ts": "2026-12-07T11:47:19+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgpWylJEUjF/"
+   },
+   {
+    "id": "18114315179608774",
+    "ts": "2026-12-07T11:36:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgpVkfSkX5m/"
+   },
+   {
+    "id": "17917015995564276",
+    "ts": "2026-12-07T11:06:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgpRWXwxSB5/"
+   },
+   {
+    "id": "18123278602983967",
+    "ts": "2026-12-05T14:28:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgkfiMxR5kn/"
+   },
+   {
+    "id": "18129657091895525",
+    "ts": "2026-12-05T13:56:23+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgkb1OXqopU/"
+   },
+   {
+    "id": "18114923873336229",
+    "ts": "2026-12-04T11:13:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DghkjVkkXDy/"
+   },
+   {
+    "id": "18123142360947882",
+    "ts": "2026-12-02T11:04:17+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgcZ5ElEVOa/"
+   },
+   {
+    "id": "18119466209022298",
+    "ts": "2026-12-01T12:18:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgZ9E1CRUQS/"
+   },
+   {
+    "id": "17959780923285116",
+    "ts": "2026-12-01T12:02:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgZ69MexrPh/"
+   },
+   {
+    "id": "18141273919644865",
+    "ts": "2026-11-30T11:45:32+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXUduKxR5i/"
+   },
+   {
+    "id": "18381951718246720",
+    "ts": "2026-11-28T13:33:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgSXdKJRPIJ/"
+   },
+   {
+    "id": "18509141626103051",
+    "ts": "2026-11-27T13:24:50+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgPxkTrxQ7V/"
+   },
+   {
+    "id": "18078249563481245",
+    "ts": "2026-11-27T12:00:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjaSwjdQM/"
+   },
+   {
+    "id": "18116247737272205",
+    "ts": "2026-11-26T15:42:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNc-4zESmD/"
+   },
+   {
+    "id": "18114169928192600",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNG-Vpl3qt/"
+   },
+   {
+    "id": "18135154163496889",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH07cXl-lo/"
+   },
+   {
+    "id": "17874897477642252",
+    "ts": "2026-11-23T19:32:57+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgGIaUmKjo8/"
+   },
+   {
+    "id": "18131045702490356",
+    "ts": "2026-11-23T17:31:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgF7EMsnT5p/"
+   },
+   {
+    "id": "18079186703755731",
+    "ts": "2026-11-21T14:19:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgAbGkbRJ0z/"
+   },
+   {
+    "id": "17978108327942952",
+    "ts": "2026-11-19T20:52:31+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df7935NKJLm/"
+   },
+   {
+    "id": "18003315386816708",
+    "ts": "2026-11-18T17:59:31+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df5GSAynfaT/"
+   },
+   {
+    "id": "18097034252174790",
+    "ts": "2026-11-14T13:46:31+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfuU1z2RxDg/"
+   },
+   {
+    "id": "18477682333189896",
+    "ts": "2026-11-14T12:15:47+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfuLTvFR229/"
+   },
+   {
+    "id": "18119207635818945",
+    "ts": "2026-11-14T11:37:42+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfuGsd8qIrj/"
+   },
+   {
+    "id": "17978980350156940",
+    "ts": "2026-11-12T22:43:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfqKAWRKsy4/"
+   },
+   {
+    "id": "18114900536156297",
+    "ts": "2026-11-11T11:31:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfmYKqgRDSW/"
+   },
+   {
+    "id": "17942819811400015",
+    "ts": "2026-11-11T00:32:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DflM6xvKyLg/"
+   },
+   {
+    "id": "18124015211070860",
+    "ts": "2026-11-10T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxslSl9uw/"
+   },
+   {
+    "id": "18079450349734448",
+    "ts": "2026-11-09T11:41:53+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfhP6TvkT-t/"
+   },
+   {
+    "id": "18046409051684683",
+    "ts": "2026-11-09T11:33:50+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfhO_XkEeEE/"
+   },
+   {
+    "id": "18110949278212494",
+    "ts": "2026-11-09T11:22:15+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfhNqjQEam9/"
+   },
+   {
+    "id": "17887894425689539",
+    "ts": "2026-11-09T11:09:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfhMF8JxNgn/"
+   },
+   {
+    "id": "17967470468984279",
+    "ts": "2026-11-07T21:22:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfdIeAtKfyr/"
+   },
+   {
+    "id": "18127564450907791",
+    "ts": "2026-11-06T16:06:04+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfZ_UOzxPaF/"
+   },
+   {
+    "id": "18120602942000804",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZei0uF3pt/"
+   },
+   {
+    "id": "18104316125637768",
+    "ts": "2026-11-05T18:31:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfXrC4fK5R6/"
+   },
+   {
+    "id": "17877208863586945",
+    "ts": "2026-11-05T12:23:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfXBSilRvdb/"
+   },
+   {
+    "id": "18127733077938901",
+    "ts": "2026-11-04T14:37:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfUrxcMRKZO/"
+   },
+   {
+    "id": "18291082000289082",
+    "ts": "2026-11-03T12:27:57+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfR4aajEZJl/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometamanausoficial": {
+  "nome": "Honda Cometa Motocenter Manaus",
+  "seguidores": 19498,
+  "total_posts": 2835,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 19498
+   }
+  ],
+  "posts": [
+   {
+    "id": "17916724023666378",
+    "ts": "2026-12-21T01:14:31+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhMRJ84p92I/"
+   },
+   {
+    "id": "18113358065314666",
+    "ts": "2026-12-20T20:17:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhLvC7jpj2f/"
+   },
+   {
+    "id": "18038944265885313",
+    "ts": "2026-12-18T10:00:16+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhFecXPJe6V/"
+   },
+   {
+    "id": "18115996325270791",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4A_TnFeG/"
+   },
+   {
+    "id": "18118114694146832",
+    "ts": "2026-11-27T12:00:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjdG_DSyP/"
+   },
+   {
+    "id": "18227959447339231",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHA9kF3Sv/"
+   },
+   {
+    "id": "18124424710945098",
+    "ts": "2026-11-26T01:10:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgL5CN5pvBM/"
+   },
+   {
+    "id": "18136381486779434",
+    "ts": "2026-11-26T00:31:54+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgL0pSXJkfB/"
+   },
+   {
+    "id": "18102309704642206",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH03vLl_RV/"
+   },
+   {
+    "id": "18110838401612925",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxvS1F1rJ/"
+   },
+   {
+    "id": "18207662965374380",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZelokDCZ9/"
+   },
+   {
+    "id": "18089397644299696",
+    "ts": "2026-10-31T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKCAFFF0kz/"
+   },
+   {
+    "id": "18098266418559792",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhz67l3KE/"
+   },
+   {
+    "id": "18076755407732736",
+    "ts": "2026-10-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4AKe9l2Aj/"
+   },
+   {
+    "id": "18385451563227469",
+    "ts": "2026-10-24T11:30:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De38uvWl1Tr/"
+   },
+   {
+    "id": "17876897442572942",
+    "ts": "2026-10-16T12:45:03+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DejjeLIJ05K/"
+   },
+   {
+    "id": "18428744389150917",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDV-PjqO5/"
+   },
+   {
+    "id": "18023758949921788",
+    "ts": "2026-10-08T18:20:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DePkFnGlLxJ/"
+   },
+   {
+    "id": "18117885425054043",
+    "ts": "2026-10-07T19:00:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeND2EglJs3/"
+   },
+   {
+    "id": "18634803964052873",
+    "ts": "2026-10-06T19:00:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeKfBaIhv9K/"
+   },
+   {
+    "id": "18033007850898443",
+    "ts": "2026-10-05T17:11:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeHs_AypgMf/"
+   },
+   {
+    "id": "18163288504478151",
+    "ts": "2026-10-02T19:00:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeAL2HwFGVv/"
+   },
+   {
+    "id": "18026477111858270",
+    "ts": "2026-10-02T18:30:02+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeAIhRTFAOW/"
+   },
+   {
+    "id": "18157141336503671",
+    "ts": "2026-10-02T18:02:20+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeAFPhxFNJf/"
+   },
+   {
+    "id": "17950496574306078",
+    "ts": "2026-10-02T12:52:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd_hc9QpAH6/"
+   },
+   {
+    "id": "18096439895539687",
+    "ts": "2026-09-29T12:53:16+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dd3zfSPlEpP/"
+   },
+   {
+    "id": "18135589486650845",
+    "ts": "2026-09-28T13:36:42+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd1S6fAJTxd/"
+   },
+   {
+    "id": "18145204261602346",
+    "ts": "2026-09-26T15:25:23+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdwWgCWiZJL/"
+   },
+   {
+    "id": "18129749797683299",
+    "ts": "2026-09-26T13:24:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdwIpF9CWza/"
+   },
+   {
+    "id": "18113015741280677",
+    "ts": "2026-09-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwcR9DAd6/"
+   },
+   {
+    "id": "18107932481172320",
+    "ts": "2026-09-21T13:04:00+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdjN4rtxL0k/"
+   },
+   {
+    "id": "18121061378304271",
+    "ts": "2026-09-16T17:41:53+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdW1rnIJILt/"
+   },
+   {
+    "id": "17908204395473264",
+    "ts": "2026-09-16T13:31:12+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdWY_-4JezS/"
+   },
+   {
+    "id": "17885581377616853",
+    "ts": "2026-09-14T12:54:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdRLchBpUKX/"
+   },
+   {
+    "id": "18122417393491255",
+    "ts": "2026-09-14T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdRAdS2oFpT/"
+   },
+   {
+    "id": "18635558437008456",
+    "ts": "2026-09-08T13:37:24+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdBz2HBFPHx/"
+   },
+   {
+    "id": "18144364495561902",
+    "ts": "2026-09-02T18:47:27+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dcy6jt2FBD1/"
+   },
+   {
+    "id": "18110507768097077",
+    "ts": "2026-09-02T17:20:06+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcywkBrlLgf/"
+   },
+   {
+    "id": "18110128697282556",
+    "ts": "2026-09-02T16:18:23+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dcypf9bFL_i/"
+   },
+   {
+    "id": "17982655383076699",
+    "ts": "2026-09-02T12:28:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcyOxSzJEqH/"
+   },
+   {
+    "id": "18025976858852828",
+    "ts": "2026-08-31T16:33:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcthYJPJl8C/"
+   },
+   {
+    "id": "17906392194304993",
+    "ts": "2026-08-27T12:00:48+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DciqHj9ljut/"
+   },
+   {
+    "id": "18105576140350737",
+    "ts": "2026-08-26T16:32:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dcgo2inJb_i/"
+   },
+   {
+    "id": "18032659826654279",
+    "ts": "2026-08-25T13:30:46+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcdvLK6JlUs/"
+   },
+   {
+    "id": "18127096714759655",
+    "ts": "2026-08-24T12:53:57+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcbGnippaTk/"
+   },
+   {
+    "id": "18086015024652683",
+    "ts": "2026-08-21T19:10:31+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcUCDFcCHG0/"
+   },
+   {
+    "id": "18101134223199256",
+    "ts": "2026-08-21T14:11:26+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcThEOUpKkU/"
+   },
+   {
+    "id": "17877952569623800",
+    "ts": "2026-08-20T12:00:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcQoglRIFst/"
+   },
+   {
+    "id": "18111037064031228",
+    "ts": "2026-08-19T16:47:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcOpIzxJpZJ/"
+   },
+   {
+    "id": "18069612998472294",
+    "ts": "2026-08-19T15:30:36+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcOgkGtRLuL/"
+   },
+   {
+    "id": "18115349965945605",
+    "ts": "2026-08-19T12:29:22+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcOMKR9lt_D/"
+   },
+   {
+    "id": "18131089252641981",
+    "ts": "2026-08-17T17:02:04+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcJhx3HFCQN/"
+   },
+   {
+    "id": "18365810899213770",
+    "ts": "2026-08-15T13:00:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcD8mN7tapc/"
+   },
+   {
+    "id": "18178082260422240",
+    "ts": "2026-08-12T18:51:01+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Db81_i5JiLY/"
+   },
+   {
+    "id": "18192486496388615",
+    "ts": "2026-08-09T13:00:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Db0fualBTwP/"
+   },
+   {
+    "id": "17963685882167734",
+    "ts": "2026-08-09T11:30:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Db0QUnFDBQF/"
+   },
+   {
+    "id": "18112908976967850",
+    "ts": "2026-08-07T19:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dbv8Dt4mqno/"
+   },
+   {
+    "id": "18120921505882314",
+    "ts": "2026-08-05T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbqBck9GW3F/"
+   },
+   {
+    "id": "18135530125610225",
+    "ts": "2026-08-04T16:34:16+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DboAQ77kZTW/"
+   },
+   {
+    "id": "17884575702456422",
+    "ts": "2026-08-03T19:36:01+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DblwRNEFO0j/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometasaogabriel": {
+  "nome": "Honda Cometa São Gabriel da Cachoeira",
+  "seguidores": 1463,
+  "total_posts": 959,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 1463
+   }
+  ],
+  "posts": [
+   {
+    "id": "17932893963429300",
+    "ts": "2026-12-21T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhNXF1cJM1W/"
+   },
+   {
+    "id": "17884788621632056",
+    "ts": "2026-12-21T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhNWUcnDSUS/"
+   },
+   {
+    "id": "17876464110647858",
+    "ts": "2026-12-19T12:00:32+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhINxiAjPuZ/"
+   },
+   {
+    "id": "18120618575179298",
+    "ts": "2026-12-18T16:13:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhGJkm4RBqV/"
+   },
+   {
+    "id": "18135402367877606",
+    "ts": "2026-12-18T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhFn69yCR9X/"
+   },
+   {
+    "id": "18120205343598999",
+    "ts": "2026-12-16T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhAeUSGF4C0/"
+   },
+   {
+    "id": "18044670686893649",
+    "ts": "2026-12-08T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4DP5nMbG/"
+   },
+   {
+    "id": "18141708649654393",
+    "ts": "2026-12-04T14:56:25+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgh-DB2Edyk/"
+   },
+   {
+    "id": "18425423269086308",
+    "ts": "2026-12-04T03:51:56+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dggx1ftBtch/"
+   },
+   {
+    "id": "17996739200999432",
+    "ts": "2026-11-30T19:19:46+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgYISniybdG/"
+   },
+   {
+    "id": "18033974852877327",
+    "ts": "2026-11-27T19:40:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgQcStGh1lz/"
+   },
+   {
+    "id": "18120047051022329",
+    "ts": "2026-11-27T12:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjfYXDSY_/"
+   },
+   {
+    "id": "18114784640625857",
+    "ts": "2026-11-26T12:45:25+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHDKeF41Z/"
+   },
+   {
+    "id": "18473937340188402",
+    "ts": "2026-11-25T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZqwyF741/"
+   },
+   {
+    "id": "17958421032310701",
+    "ts": "2026-11-24T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH05qfl6BV/"
+   },
+   {
+    "id": "18154149730558479",
+    "ts": "2026-11-13T18:57:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfsUIdHhP7N/"
+   },
+   {
+    "id": "18196886530403539",
+    "ts": "2026-11-13T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfrgNHCF-Nj/"
+   },
+   {
+    "id": "18204541957383371",
+    "ts": "2026-11-11T12:25:33+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfmeMr0xWb0/"
+   },
+   {
+    "id": "18119990635845509",
+    "ts": "2026-11-11T12:00:54+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfmWm1ZjUe4/"
+   },
+   {
+    "id": "17908500759598721",
+    "ts": "2026-11-10T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxxjiFyxS/"
+   },
+   {
+    "id": "17976090006144189",
+    "ts": "2026-11-09T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfhM7TJF2ae/"
+   },
+   {
+    "id": "18138698543506192",
+    "ts": "2026-11-06T16:26:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfaAuR0RqlX/"
+   },
+   {
+    "id": "17909974653332409",
+    "ts": "2026-11-06T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZenRtlwrb/"
+   },
+   {
+    "id": "18129410605855846",
+    "ts": "2026-11-05T14:29:21+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfXP5AvRS02/"
+   },
+   {
+    "id": "18105369365457075",
+    "ts": "2026-11-04T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfUU9e1jeBt/"
+   },
+   {
+    "id": "18080843651394096",
+    "ts": "2026-10-31T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKB_A7l-r1/"
+   },
+   {
+    "id": "18017390474973534",
+    "ts": "2026-10-30T22:00:30+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhz6bl6dY/"
+   },
+   {
+    "id": "18031930103681371",
+    "ts": "2026-10-24T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4AMZHF_BS/"
+   },
+   {
+    "id": "18315440110304473",
+    "ts": "2026-10-22T13:06:29+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DezBCgWR8Ee/"
+   },
+   {
+    "id": "17875701864587566",
+    "ts": "2026-10-21T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DewR2Nil3yP/"
+   },
+   {
+    "id": "17921435412449050",
+    "ts": "2026-10-20T12:00:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettUOWDRTi/"
+   },
+   {
+    "id": "18101727917338624",
+    "ts": "2026-10-20T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettHOfloEL/"
+   },
+   {
+    "id": "17983345457902901",
+    "ts": "2026-10-15T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Deg1O4elx_u/"
+   },
+   {
+    "id": "17990748686863014",
+    "ts": "2026-10-12T11:30:33+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDYNaF9FA/"
+   },
+   {
+    "id": "18098940722434088",
+    "ts": "2026-10-09T12:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeRYYG0F5JR/"
+   },
+   {
+    "id": "18635059099052492",
+    "ts": "2026-10-09T12:00:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeRYUtSF-1K/"
+   },
+   {
+    "id": "18130012135775605",
+    "ts": "2026-09-28T12:00:56+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dd1D6G_FxMc/"
+   },
+   {
+    "id": "17987696124060300",
+    "ts": "2026-09-27T12:00:33+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddye2Hyl9IV/"
+   },
+   {
+    "id": "17913516999464158",
+    "ts": "2026-09-26T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddv6FVRlw_x/"
+   },
+   {
+    "id": "18146227405483088",
+    "ts": "2026-09-25T21:00:37+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DduWkeUDC7h/"
+   },
+   {
+    "id": "18010034237768486",
+    "ts": "2026-09-25T16:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdtwrXqjEAr/"
+   },
+   {
+    "id": "18105958286522725",
+    "ts": "2026-09-24T19:00:33+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdrhBf-DAKK/"
+   },
+   {
+    "id": "17933925300401102",
+    "ts": "2026-09-24T12:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwdKHDMPR/"
+   },
+   {
+    "id": "18094052051560428",
+    "ts": "2026-09-16T00:20:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdU-HvwRddT/"
+   },
+   {
+    "id": "17899379391376940",
+    "ts": "2026-09-14T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdRAekroHNb/"
+   },
+   {
+    "id": "18022652996863522",
+    "ts": "2026-09-08T18:54:26+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdCV5dMhQ4t/"
+   },
+   {
+    "id": "18033167501837272",
+    "ts": "2026-09-03T12:36:06+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dc002ZsRr3W/"
+   },
+   {
+    "id": "18090478625291526",
+    "ts": "2026-08-29T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcnzqeolvaZ/"
+   },
+   {
+    "id": "18097041935076427",
+    "ts": "2026-08-27T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DciqNWUlgwf/"
+   },
+   {
+    "id": "17981682345076796",
+    "ts": "2026-08-26T19:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dcg6fXnAVPf/"
+   },
+   {
+    "id": "18083738867665702",
+    "ts": "2026-08-25T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcdglZlFqWy/"
+   },
+   {
+    "id": "17883227097619364",
+    "ts": "2026-08-21T19:10:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcUCDbIEeG_/"
+   },
+   {
+    "id": "18331785169273325",
+    "ts": "2026-08-20T12:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcQoijcoD8U/"
+   },
+   {
+    "id": "18169805380451170",
+    "ts": "2026-08-09T11:30:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Db0QWXbjtbt/"
+   },
+   {
+    "id": "18118556228481994",
+    "ts": "2026-08-07T19:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dbv8EXSmuYi/"
+   },
+   {
+    "id": "18096407015121163",
+    "ts": "2026-08-05T15:46:21+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dbqfh58RsnQ/"
+   },
+   {
+    "id": "18104606282162688",
+    "ts": "2026-08-05T12:00:41+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbqBwJJGUDf/"
+   },
+   {
+    "id": "18095697980618744",
+    "ts": "2026-07-31T12:38:04+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DbdR7PrRPWM/"
+   },
+   {
+    "id": "18002218946776911",
+    "ts": "2026-07-27T13:25:17+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbTEL93DrtH/"
+   },
+   {
+    "id": "18108287107823473",
+    "ts": "2026-07-17T21:33:32+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Da6MNC8kTtS/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometatabatingaoficial": {
+  "posts": [],
+  "erro": "HTTP 400: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar o usuário com o nome de usuário hondacometatabatingaoficial.\",\"error_user_title\":\"Não foi possível encontrar o usuário\",\"fbtrac"
+ },
+ "hondacometatefeoficial": {
+  "nome": "Honda Cometa Tefé",
+  "seguidores": 2765,
+  "total_posts": 1290,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 2765
+   }
+  ],
+  "posts": [
+   {
+    "id": "17984899844918217",
+    "ts": "2026-12-23T14:55:01+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhS4jZUhZtK/"
+   },
+   {
+    "id": "18151005598593928",
+    "ts": "2026-12-23T13:54:59+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhSx3JsBD95/"
+   },
+   {
+    "id": "17980298532187169",
+    "ts": "2026-12-23T13:33:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhSvPLZBZiZ/"
+   },
+   {
+    "id": "18124979365991102",
+    "ts": "2026-12-22T22:14:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhRF-i2BKQk/"
+   },
+   {
+    "id": "18151396831577226",
+    "ts": "2026-12-22T00:02:56+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhOt8dGhloE/"
+   },
+   {
+    "id": "17916155901482855",
+    "ts": "2026-12-21T23:51:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhOsg-fBtwM/"
+   },
+   {
+    "id": "18121394822161536",
+    "ts": "2026-12-18T23:38:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhG8hFDhUOn/"
+   },
+   {
+    "id": "18104418764410026",
+    "ts": "2026-12-18T23:10:12+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhG5bqLBjbn/"
+   },
+   {
+    "id": "18146982181619566",
+    "ts": "2026-12-18T19:26:56+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhGfxRHBSxm/"
+   },
+   {
+    "id": "17962172541290289",
+    "ts": "2026-12-17T14:16:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhDXeV2B2zo/"
+   },
+   {
+    "id": "18224534515359283",
+    "ts": "2026-12-16T14:57:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhA3cPbhrLz/"
+   },
+   {
+    "id": "18115329530304746",
+    "ts": "2026-12-16T11:52:57+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhAexwQB5dA/"
+   },
+   {
+    "id": "18235414414326477",
+    "ts": "2026-12-15T21:11:53+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-9JHZBdGj/"
+   },
+   {
+    "id": "18118915643170892",
+    "ts": "2026-12-15T19:41:34+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-yuYsBLrp/"
+   },
+   {
+    "id": "17922395550539507",
+    "ts": "2026-12-14T18:57:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg8Isxdh2iW/"
+   },
+   {
+    "id": "18083963279406863",
+    "ts": "2026-12-14T11:15:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg7UawghREN/"
+   },
+   {
+    "id": "18174162250417073",
+    "ts": "2026-12-14T10:50:25+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg7RP1ABMUv/"
+   },
+   {
+    "id": "17973848526194427",
+    "ts": "2026-12-10T22:21:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgyNT6VhQiC/"
+   },
+   {
+    "id": "18370711885247945",
+    "ts": "2026-12-10T01:12:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgv8aAah9fP/"
+   },
+   {
+    "id": "18110825135633538",
+    "ts": "2026-12-10T01:04:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgv7d9MhwMN/"
+   },
+   {
+    "id": "18132162926512285",
+    "ts": "2026-12-10T00:32:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgv3k20BFOF/"
+   },
+   {
+    "id": "17928546621449033",
+    "ts": "2026-12-10T00:11:52+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgv1XDfBXny/"
+   },
+   {
+    "id": "17981590152138771",
+    "ts": "2026-12-08T20:20:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dgs1CeehZbL/"
+   },
+   {
+    "id": "18144783409747568",
+    "ts": "2026-12-08T17:53:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgslRPeB16_/"
+   },
+   {
+    "id": "18083373767474013",
+    "ts": "2026-12-08T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4EgTnG2Z/"
+   },
+   {
+    "id": "18195604891406736",
+    "ts": "2026-12-02T14:25:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgcwsJoBfQ9/"
+   },
+   {
+    "id": "17897927244436618",
+    "ts": "2026-12-01T13:41:32+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgaG9CqhlYe/"
+   },
+   {
+    "id": "17973061404199063",
+    "ts": "2026-11-30T21:35:19+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgYX4PUh_4h/"
+   },
+   {
+    "id": "17891232777491710",
+    "ts": "2026-11-30T13:27:30+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXd09JBN6w/"
+   },
+   {
+    "id": "17977978452466374",
+    "ts": "2026-11-30T12:17:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXYiRbhlCr/"
+   },
+   {
+    "id": "18172498744415896",
+    "ts": "2026-11-30T12:09:12+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgXXf7pBjJq/"
+   },
+   {
+    "id": "18656155093035662",
+    "ts": "2026-11-27T19:35:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgQcUB5B-bq/"
+   },
+   {
+    "id": "17925014925231078",
+    "ts": "2026-11-27T12:00:51+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjgcYjWsB/"
+   },
+   {
+    "id": "18086205551386212",
+    "ts": "2026-11-26T21:52:56+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgOHNBlBMUO/"
+   },
+   {
+    "id": "18361216105247931",
+    "ts": "2026-11-26T19:22:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgN1Mlshx-_/"
+   },
+   {
+    "id": "18170811910421565",
+    "ts": "2026-11-26T17:48:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgNq77jBJn3/"
+   },
+   {
+    "id": "18082973063756234",
+    "ts": "2026-11-26T12:45:31+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHEGsF0iK/"
+   },
+   {
+    "id": "18087050156336652",
+    "ts": "2026-11-25T19:50:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgLUQ2cBizo/"
+   },
+   {
+    "id": "18016326815992485",
+    "ts": "2026-11-25T17:18:02+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgLC-syhOaW/"
+   },
+   {
+    "id": "17868742797695584",
+    "ts": "2026-11-25T12:00:44+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZsDNF_x9/"
+   },
+   {
+    "id": "18120653324047751",
+    "ts": "2026-11-24T17:26:34+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgIfK96huQE/"
+   },
+   {
+    "id": "17979841131146032",
+    "ts": "2026-11-24T15:54:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgIUgFHh6yp/"
+   },
+   {
+    "id": "18401986864164392",
+    "ts": "2026-11-24T15:30:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgIRpEmhNWN/"
+   },
+   {
+    "id": "18131197174804457",
+    "ts": "2026-11-24T14:01:21+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgIHprAB2cT/"
+   },
+   {
+    "id": "18387369601226940",
+    "ts": "2026-11-24T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH06oNl5um/"
+   },
+   {
+    "id": "18196554703422293",
+    "ts": "2026-11-23T22:43:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgGednBBST1/"
+   },
+   {
+    "id": "17995326893861108",
+    "ts": "2026-11-23T10:02:22+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgFHptOm9Yu/"
+   },
+   {
+    "id": "18111575372360472",
+    "ts": "2026-11-23T09:52:41+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgFGaI_Bvtq/"
+   },
+   {
+    "id": "18130539056513378",
+    "ts": "2026-11-19T21:09:39+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df8AV5Bu8h9/"
+   },
+   {
+    "id": "18195954898392892",
+    "ts": "2026-11-19T01:57:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df58qm0vOId/"
+   },
+   {
+    "id": "18393449380231556",
+    "ts": "2026-11-18T16:10:38+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df45h-YBdOh/"
+   },
+   {
+    "id": "18001681836028887",
+    "ts": "2026-11-18T15:13:40+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df4y-Kqv8l0/"
+   },
+   {
+    "id": "18127358836809978",
+    "ts": "2026-11-18T15:04:31+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df4yARvJZji/"
+   },
+   {
+    "id": "18115412069336947",
+    "ts": "2026-11-18T14:31:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df4uQvxPFbI/"
+   },
+   {
+    "id": "17961898380016747",
+    "ts": "2026-11-17T22:08:33+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df29qJhy5mW/"
+   },
+   {
+    "id": "18127869140491336",
+    "ts": "2026-11-17T16:46:02+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df2Y4qetvAB/"
+   },
+   {
+    "id": "17871528753660030",
+    "ts": "2026-11-13T20:14:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfsde1lR8G6/"
+   },
+   {
+    "id": "18020473640971779",
+    "ts": "2026-11-12T23:15:52+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfqNedruYtr/"
+   },
+   {
+    "id": "18109529741314698",
+    "ts": "2026-11-12T21:09:01+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfp-kiYSZW_/"
+   },
+   {
+    "id": "18232626340329851",
+    "ts": "2026-11-12T19:07:41+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfpxIyQN9kt/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometajipaoficial": {
+  "nome": "Honda Cometa Ji-Paraná",
+  "seguidores": 6379,
+  "total_posts": 1515,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 6379
+   }
+  ],
+  "posts": [
+   {
+    "id": "18040621553903181",
+    "ts": "2026-12-22T17:26:55+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhQlk_RFnpc/"
+   },
+   {
+    "id": "18509952880097346",
+    "ts": "2026-12-22T17:09:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DhQjZZEowjk/"
+   },
+   {
+    "id": "17952419577380469",
+    "ts": "2026-12-21T13:01:05+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DhNiGdJIJ9k/"
+   },
+   {
+    "id": "18064478147799955",
+    "ts": "2026-12-15T20:13:28+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg-26bnyg8c/"
+   },
+   {
+    "id": "18120887822098343",
+    "ts": "2026-12-12T16:28:53+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dg2u3Dgo0f8/"
+   },
+   {
+    "id": "18163170451591647",
+    "ts": "2026-12-08T21:57:39+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgtBYKVIdwH/"
+   },
+   {
+    "id": "18127138369933274",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4AVKnNSy/"
+   },
+   {
+    "id": "17877820008649882",
+    "ts": "2026-12-07T21:55:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgqcQiZyB1e/"
+   },
+   {
+    "id": "17970452778242287",
+    "ts": "2026-12-04T22:03:15+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgiu5O6EjFq/"
+   },
+   {
+    "id": "18660279202013257",
+    "ts": "2026-12-03T21:43:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DggHuuVoKhW/"
+   },
+   {
+    "id": "18418827331090668",
+    "ts": "2026-12-02T22:01:29+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgdkwkcIJ9I/"
+   },
+   {
+    "id": "18086385815563111",
+    "ts": "2026-12-01T21:10:16+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dga57uySHA_/"
+   },
+   {
+    "id": "18186596821439793",
+    "ts": "2026-11-28T15:24:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgSkR-qIQnk/"
+   },
+   {
+    "id": "17914483773580125",
+    "ts": "2026-11-27T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjcelDa0H/"
+   },
+   {
+    "id": "18119033597021889",
+    "ts": "2026-11-26T12:45:28+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHAWVlw-3/"
+   },
+   {
+    "id": "17966551749239334",
+    "ts": "2026-11-25T21:58:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgLi_Ewohic/"
+   },
+   {
+    "id": "18157271539488385",
+    "ts": "2026-11-24T21:58:18+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgI9Km-o0_Z/"
+   },
+   {
+    "id": "18604879381071425",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH03JCFyuD/"
+   },
+   {
+    "id": "18132862411695561",
+    "ts": "2026-11-23T21:55:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DgGZQ4xIOUA/"
+   },
+   {
+    "id": "17897165574436168",
+    "ts": "2026-11-22T12:00:35+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgCrNOcF0K7/"
+   },
+   {
+    "id": "18129625291895627",
+    "ts": "2026-11-19T21:23:25+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df8ACQWIL4J/"
+   },
+   {
+    "id": "18134997970770351",
+    "ts": "2026-11-18T21:47:36+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Df5gLtzIMPr/"
+   },
+   {
+    "id": "18030583640860791",
+    "ts": "2026-11-13T21:55:59+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfspPBJo-jG/"
+   },
+   {
+    "id": "18143567170620540",
+    "ts": "2026-11-12T21:36:43+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfqCMInoSOg/"
+   },
+   {
+    "id": "18380564935300759",
+    "ts": "2026-11-11T21:43:46+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfneQUvIdb9/"
+   },
+   {
+    "id": "17917638873540422",
+    "ts": "2026-11-10T21:30:51+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dfk36nAqR_H/"
+   },
+   {
+    "id": "18014859767976995",
+    "ts": "2026-11-10T12:00:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfjxurHF_lK/"
+   },
+   {
+    "id": "18211146079371301",
+    "ts": "2026-11-06T19:03:57+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfaT0GxowpJ/"
+   },
+   {
+    "id": "17984534270907653",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZek_rlza_/"
+   },
+   {
+    "id": "17997683778102828",
+    "ts": "2026-11-05T21:48:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfYCFS9oBat/"
+   },
+   {
+    "id": "18347517094260556",
+    "ts": "2026-11-03T21:56:22+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfS5JKUo_oi/"
+   },
+   {
+    "id": "17930269323183184",
+    "ts": "2026-10-31T15:25:58+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfKeIjoISem/"
+   },
+   {
+    "id": "18017974616995432",
+    "ts": "2026-10-31T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKCAH9ly3_/"
+   },
+   {
+    "id": "18129101968894107",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhz9ljcEA/"
+   },
+   {
+    "id": "17967107444979348",
+    "ts": "2026-10-30T21:43:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIk2Dplu1p/"
+   },
+   {
+    "id": "18456601213127336",
+    "ts": "2026-10-29T21:55:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfGBV28BIFc/"
+   },
+   {
+    "id": "18645318673016103",
+    "ts": "2026-10-27T22:02:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfA4dx7oc1k/"
+   },
+   {
+    "id": "18133385225311227",
+    "ts": "2026-10-24T15:20:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/De4cKDdBs_V/"
+   },
+   {
+    "id": "18157063894518967",
+    "ts": "2026-10-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4ANDOF5p9/"
+   },
+   {
+    "id": "18221353144354710",
+    "ts": "2026-10-22T21:55:35+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dez_6m-BTAK/"
+   },
+   {
+    "id": "18210310051367475",
+    "ts": "2026-10-21T22:00:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DexbkDkFg62/"
+   },
+   {
+    "id": "18136949650650779",
+    "ts": "2026-10-19T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DerIjM3DP4d/"
+   },
+   {
+    "id": "18356614483173279",
+    "ts": "2026-10-17T15:33:41+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Demb_BOIyNP/"
+   },
+   {
+    "id": "18115369580087435",
+    "ts": "2026-10-17T12:49:29+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DemJUTtIXog/"
+   },
+   {
+    "id": "18085816451705024",
+    "ts": "2026-10-16T21:27:45+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dekfu7oI8Fr/"
+   },
+   {
+    "id": "18109059353219160",
+    "ts": "2026-10-14T21:46:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DefYAjxINkc/"
+   },
+   {
+    "id": "18012403217977504",
+    "ts": "2026-10-13T21:07:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DecvBp0oxXD/"
+   },
+   {
+    "id": "18174734050454453",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDVOKl9pk/"
+   },
+   {
+    "id": "17929032126424478",
+    "ts": "2026-10-10T14:50:06+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeUVZkTOmMj/"
+   },
+   {
+    "id": "17950793595317598",
+    "ts": "2026-10-09T21:55:59+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeShXq2OsRs/"
+   },
+   {
+    "id": "18117022261786019",
+    "ts": "2026-10-08T21:34:03+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeP6PeqFll7/"
+   },
+   {
+    "id": "18102687026289364",
+    "ts": "2026-10-07T21:53:57+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeNXe7QoDfC/"
+   },
+   {
+    "id": "17927780673182530",
+    "ts": "2026-10-06T22:04:54+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DeKzz6PI-54/"
+   },
+   {
+    "id": "18096602372416836",
+    "ts": "2026-09-29T20:38:48+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dd4omyUoOes/"
+   },
+   {
+    "id": "17889559644454056",
+    "ts": "2026-09-27T14:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Ddyscv3jNO8/"
+   },
+   {
+    "id": "18109011173145480",
+    "ts": "2026-09-26T15:35:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdwXSwvoNTV/"
+   },
+   {
+    "id": "18117012715981501",
+    "ts": "2026-09-26T14:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdwHv_9DCM6/"
+   },
+   {
+    "id": "18113854424043379",
+    "ts": "2026-09-25T20:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DduMDVbDCGV/"
+   },
+   {
+    "id": "18110837579521236",
+    "ts": "2026-09-25T18:30:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DduDjg9jAhN/"
+   },
+   {
+    "id": "18053998109801357",
+    "ts": "2026-09-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwWr6DHLP/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ },
+ "hondacometaouropretooficial": {
+  "nome": "Honda Cometa Ouro Preto",
+  "seguidores": 4032,
+  "total_posts": 1337,
+  "seguidores_hist": [
+   {
+    "data": "2026-12-24",
+    "seguidores": 4032
+   }
+  ],
+  "posts": [
+   {
+    "id": "18153610870560918",
+    "ts": "2026-12-08T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dgr4BrWHB1f/"
+   },
+   {
+    "id": "18141472186629146",
+    "ts": "2026-11-27T12:00:46+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgPjdlZjfMF/"
+   },
+   {
+    "id": "18131606641641201",
+    "ts": "2026-11-26T12:45:29+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgNHBoTF5mW/"
+   },
+   {
+    "id": "18002045954822867",
+    "ts": "2026-11-25T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgKZpoEl8Ew/"
+   },
+   {
+    "id": "17967554415229690",
+    "ts": "2026-11-24T12:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DgH04LAF7uq/"
+   },
+   {
+    "id": "18417558424092971",
+    "ts": "2026-11-17T13:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Df16J4cl8Rl/"
+   },
+   {
+    "id": "18072305753772216",
+    "ts": "2026-11-13T16:08:25+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfsBefQpFsn/"
+   },
+   {
+    "id": "17913316113484906",
+    "ts": "2026-11-10T17:35:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DfkczvyJdN3/"
+   },
+   {
+    "id": "18115930616615660",
+    "ts": "2026-11-10T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dfjxv24F1X9/"
+   },
+   {
+    "id": "18138172507737591",
+    "ts": "2026-11-06T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfZemCgl_y5/"
+   },
+   {
+    "id": "17929497744185122",
+    "ts": "2026-10-31T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfKB4Ldlxjy/"
+   },
+   {
+    "id": "18093091598230595",
+    "ts": "2026-10-30T22:00:34+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DfIhwKmjIqB/"
+   },
+   {
+    "id": "17991558195115642",
+    "ts": "2026-10-24T12:00:39+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/De4ANqfl7Et/"
+   },
+   {
+    "id": "18097935713421439",
+    "ts": "2026-10-20T12:00:49+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettUt3DY1p/"
+   },
+   {
+    "id": "17962145559230899",
+    "ts": "2026-10-20T12:00:42+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DettFJeFot-/"
+   },
+   {
+    "id": "17958141318257247",
+    "ts": "2026-10-16T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DejZ7_Yl_Vy/"
+   },
+   {
+    "id": "17910211995488537",
+    "ts": "2026-10-16T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DejZ8g4F9bA/"
+   },
+   {
+    "id": "17968956617966006",
+    "ts": "2026-10-14T16:00:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Deew27MyjI2/"
+   },
+   {
+    "id": "18096688337411813",
+    "ts": "2026-10-12T11:30:36+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DeZDWrjF3u7/"
+   },
+   {
+    "id": "17902354050597882",
+    "ts": "2026-09-27T18:52:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdzSpgrJGsn/"
+   },
+   {
+    "id": "18126369130862827",
+    "ts": "2026-09-26T20:03:26+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Ddw2QLVyUC2/"
+   },
+   {
+    "id": "18070463696722201",
+    "ts": "2026-09-26T14:25:39+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdwOutsp4vE/"
+   },
+   {
+    "id": "17874393822582753",
+    "ts": "2026-09-24T12:00:38+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdqwXWQjKMl/"
+   },
+   {
+    "id": "18129528292758710",
+    "ts": "2026-09-15T12:00:43+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdTlUyyINz7/"
+   },
+   {
+    "id": "17979013275093704",
+    "ts": "2026-09-14T16:00:07+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdRg_vOxbWL/"
+   },
+   {
+    "id": "17874918537565040",
+    "ts": "2026-09-09T12:00:45+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DdEIg9MIETF/"
+   },
+   {
+    "id": "18128735797718643",
+    "ts": "2026-09-08T15:49:36+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DdCCiZgJF_n/"
+   },
+   {
+    "id": "17987086887029351",
+    "ts": "2026-08-27T16:54:15+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcjQPKOJhss/"
+   },
+   {
+    "id": "18108287392867855",
+    "ts": "2026-08-26T19:00:44+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dcg405smt8k/"
+   },
+   {
+    "id": "18111320144056082",
+    "ts": "2026-08-26T12:31:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcgNsUIJ1Uo/"
+   },
+   {
+    "id": "18161366836475329",
+    "ts": "2026-08-24T15:53:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcbbArUJRyI/"
+   },
+   {
+    "id": "18069203540721930",
+    "ts": "2026-08-21T19:10:31+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcUCDIHACBF/"
+   },
+   {
+    "id": "17982171074882560",
+    "ts": "2026-08-18T16:00:06+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DcL_gdYRt5c/"
+   },
+   {
+    "id": "18040902971684050",
+    "ts": "2026-08-18T00:36:20+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DcKVxCkFnL7/"
+   },
+   {
+    "id": "18122362478483677",
+    "ts": "2026-08-09T12:00:55+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Db0UNNtDBYC/"
+   },
+   {
+    "id": "18417868141195225",
+    "ts": "2026-08-07T18:45:37+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/Dbv7aL7E_lf/"
+   },
+   {
+    "id": "18079447793679951",
+    "ts": "2026-08-05T22:00:40+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbrFRX_mlUy/"
+   },
+   {
+    "id": "17992217459825215",
+    "ts": "2026-08-05T12:00:47+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbqBhkZGVCk/"
+   },
+   {
+    "id": "18072950420708296",
+    "ts": "2026-08-04T22:17:08+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Dbol03vJea9/"
+   },
+   {
+    "id": "17905311927460706",
+    "ts": "2026-07-27T13:21:18+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DbTDyV5DonJ/"
+   },
+   {
+    "id": "18106169014933655",
+    "ts": "2026-07-20T21:23:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DbB5DWwphYW/"
+   },
+   {
+    "id": "18001168247972713",
+    "ts": "2026-07-16T21:50:17+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/Da3ozp9JJyZ/"
+   },
+   {
+    "id": "18089810078093266",
+    "ts": "2026-07-07T12:00:51+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DafVvqykjee/"
+   },
+   {
+    "id": "18155315263486463",
+    "ts": "2026-06-25T12:00:52+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DaAcVSPlvdO/"
+   },
+   {
+    "id": "18106607260964109",
+    "ts": "2026-06-24T15:00:16+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DZ-Q4s1RfGE/"
+   },
+   {
+    "id": "18125855962645865",
+    "ts": "2026-06-23T22:00:13+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DZ8cJ_5hpLy/"
+   },
+   {
+    "id": "18133946668585588",
+    "ts": "2026-06-18T16:00:11+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DZu7EilRgBm/"
+   },
+   {
+    "id": "18080969591213328",
+    "ts": "2026-06-17T22:10:42+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DZtAWzVpoOT/"
+   },
+   {
+    "id": "18114197359700670",
+    "ts": "2026-06-17T12:00:52+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZr2NUTGuxh/"
+   },
+   {
+    "id": "18098141456149200",
+    "ts": "2026-06-16T13:29:20+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZpgJITjQjg/"
+   },
+   {
+    "id": "18098493848332346",
+    "ts": "2026-06-12T12:00:52+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZe-HI7E0MB/"
+   },
+   {
+    "id": "18090676310524981",
+    "ts": "2026-06-11T22:10:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DZdj15_xlO_/"
+   },
+   {
+    "id": "17892948558492062",
+    "ts": "2026-06-09T12:01:09+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DZXPgi9E43y/"
+   },
+   {
+    "id": "18097619555519040",
+    "ts": "2026-05-30T16:00:09+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DY9_8ynRXbp/"
+   },
+   {
+    "id": "17884045833417207",
+    "ts": "2026-05-30T12:00:50+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DY9fqs8H7Lx/"
+   },
+   {
+    "id": "18094824821599710",
+    "ts": "2026-05-30T10:30:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DY9aMIyRVHf/"
+   },
+   {
+    "id": "18124704292714615",
+    "ts": "2026-05-28T16:00:12+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DY42VAvxqbS/"
+   },
+   {
+    "id": "18120985591735290",
+    "ts": "2026-05-27T22:00:10+0000",
+    "tipo": "REELS",
+    "link": "https://www.instagram.com/reel/DY26w9ZS44e/"
+   },
+   {
+    "id": "17931319515090306",
+    "ts": "2026-05-26T12:00:51+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DYzMPtTmkKh/"
+   },
+   {
+    "id": "18178481377400858",
+    "ts": "2026-05-23T12:00:48+0000",
+    "tipo": "FEED",
+    "link": "https://www.instagram.com/p/DYrd16XFoqr/"
+   }
+  ],
+  "coletado_em": "2026-12-24T18:09:06.543814+00:00"
+ }
+}

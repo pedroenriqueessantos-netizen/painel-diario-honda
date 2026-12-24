@@ -26,6 +26,11 @@
     "data": "2026-12-23",
     "nota": 4.4,
     "total": 300
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.4,
+    "total": 300
    }
   ]
  },
@@ -46,6 +51,11 @@
     "data": "2026-12-23",
     "nota": 4.3,
     "total": 244
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.3,
+    "total": 244
    }
   ]
  },
@@ -60,6 +70,11 @@
     "data": "2026-12-23",
     "nota": 4.6,
     "total": 137
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.6,
+    "total": 137
    }
   ]
  },
@@ -72,6 +87,11 @@
   "historico": [
    {
     "data": "2026-12-23",
+    "nota": 4.5,
+    "total": 144
+   },
+   {
+    "data": "2026-12-24",
     "nota": 4.5,
     "total": 144
    }
@@ -109,6 +129,11 @@
     "data": "2026-12-23",
     "nota": 4.4,
     "total": 1484
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.4,
+    "total": 1484
    }
   ]
  },
@@ -121,6 +146,11 @@
   "historico": [
    {
     "data": "2026-12-23",
+    "nota": 4.6,
+    "total": 119
+   },
+   {
+    "data": "2026-12-24",
     "nota": 4.6,
     "total": 119
    }
@@ -143,11 +173,21 @@
     "data": "2026-12-23",
     "nota": 4.3,
     "total": 299
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.3,
+    "total": 299
    }
   ]
  },
  "honda-belem": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT21WUlJUVkhiMGxaYWxobFZuSlBVekJ5V2psR00wRRAB",
+    "ts": "2026-12-23T22:00:36.485Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25OZmJXSk1ZbEY2WlhaRVUwMDFSSGd3UmxaWFdXYxAB",
     "ts": "2026-12-15T12:49:52.330Z",
@@ -173,11 +213,21 @@
     "data": "2026-12-23",
     "nota": 4.3,
     "total": 1174
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.3,
+    "total": 1175
    }
   ]
  },
  "honda-manaus": {
   "avaliacoes": [
+   {
+    "id": "Ci9DQUlRQUNvZENodHljRjlvT2tzME16WllWMjVxUTJoTFgxb3pWM0JvT1ZCcFdVRRAB",
+    "ts": "2026-12-23T19:30:08.112Z",
+    "estrelas": 5
+   },
    {
     "id": "Ci9DQUlRQUNvZENodHljRjlvT25oMFIzbDJlV1p6UlVWQmFXcFBUM1Z4UjBGTVVuYxAB",
     "ts": "2026-12-18T12:50:16.300Z",
@@ -198,6 +248,11 @@
     "data": "2026-12-23",
     "nota": 4.4,
     "total": 1148
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.4,
+    "total": 1149
    }
   ]
  },
@@ -210,6 +265,11 @@
   "historico": [
    {
     "data": "2026-12-23",
+    "nota": 5,
+    "total": 82
+   },
+   {
+    "data": "2026-12-24",
     "nota": 5,
     "total": 82
    }
@@ -226,6 +286,11 @@
     "data": "2026-12-23",
     "nota": 4.4,
     "total": 115
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.4,
+    "total": 115
    }
   ]
  },
@@ -238,6 +303,11 @@
   "historico": [
    {
     "data": "2026-12-23",
+    "nota": 4.4,
+    "total": 20
+   },
+   {
+    "data": "2026-12-24",
     "nota": 4.4,
     "total": 20
    }
@@ -280,6 +350,11 @@
     "data": "2026-12-23",
     "nota": 4.3,
     "total": 207
+   },
+   {
+    "data": "2026-12-24",
+    "nota": 4.3,
+    "total": 207
    }
   ]
  },
@@ -292,6 +367,11 @@
   "historico": [
    {
     "data": "2026-12-23",
+    "nota": 4.3,
+    "total": 152
+   },
+   {
+    "data": "2026-12-24",
     "nota": 4.3,
     "total": 152
    }
