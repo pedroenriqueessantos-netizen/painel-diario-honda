@@ -173,9 +173,11 @@ def coletar_instagram(agora):
     if META_TOKEN and not IG_USER_ID:
         descobrir_conta_ig()
     if not (META_TOKEN and IG_USER_ID):
-        if APIFY_TOKEN:
+        if APIFY_TOKEN and not META_TOKEN:
             return coletar_instagram_apify(agora, base)
-        print("[aviso] META_TOKEN/IG_USER_ID ausentes: Instagram não coletado", file=sys.stderr)
+        print("[aviso] Sem META_TOKEN ou sem conta de consulta: Instagram não coletado", file=sys.stderr)
+        if META_TOKEN:
+            diagnosticar_meta()
         return base, False
 
     ok = False
