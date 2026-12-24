@@ -22,7 +22,8 @@ for i, u in enumerate(CONFIG["unidades"]):
         for k in range(sum(random.random() < ritmo / 4 for _ in range(4))):
             ts = datetime(*(hoje - timedelta(days=d)).timetuple()[:3], 9 + 3 * k, random.randint(0, 59), tzinfo=FUSO)
             posts.append({"id": f"{i}-{d}-{k}", "ts": ts.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000"),
-                          "tipo": random.choice(["FEED", "REELS"]), "link": ""})
+                          "tipo": random.choice(["FEED", "REELS"]), "link": "", "curtidas": random.randint(5, 160),
+                          "comentarios": random.randint(0, 20), "legenda": "Legenda de exemplo"})
     posts.sort(key=lambda p: p["ts"], reverse=True)
     seg, passo = random.randint(20, 160) * 100, random.randint(-1, 9)
     ig[u["instagram"]] = {"nome": u["nome"], "seguidores": seg,

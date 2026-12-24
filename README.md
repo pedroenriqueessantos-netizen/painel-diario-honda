@@ -29,5 +29,11 @@ O repositório nasce privado, e a coleta funciona assim mesmo. Para ter um link 
 ## Mudar as lojas
 Edite `config.json`. Para acompanhar só o Google de uma unidade, deixe `instagram` vazio.
 
+## Meta de posts por semana
+Em `config.json`, troque `meta_posts_semana` de `null` para um número, como `5`. O painel passa a mostrar quem bateu a meta. Com `null`, ela não aparece.
+
+## O que gasta coleta
+Mudar só o `index.html` atualiza o site sem coletar de novo. Mudar `config.json` ou `scripts/` refaz o Instagram, e o Google só se ainda não foi lido no dia.
+
 ## Ver com dados de exemplo
 `python3 scripts/gerar_amostra.py` e depois `python3 -m http.server`.
