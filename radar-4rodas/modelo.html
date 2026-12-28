@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Radar de Concorrência Cometa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --font-anthropic-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-anthropic-serif: "Source Serif 4", Georgia, serif;
+  --cds-gap-xs: 6px; --cds-gap-sm: 10px; --cds-gap-md: 16px; --cds-gap-xl: 32px;
+  --cds-pad-sm: 10px; --cds-pad-md: 16px; --cds-pad-lg: 20px; --cds-radius: 10px;
+  --cds-font-size-title: 1.9rem; --cds-font-size-heading: 1.15rem; --cds-font-size-body: .95rem; --cds-font-size-caption: .8rem;
+  --cds-font-weight-medium: 600; --cds-dur-slow: .3s;
+  --color-bg: #faf9f6; --color-panel: #ffffff; --color-fg: #1f1e1c; --color-fg-muted: #6b6862;
+  --color-border-line: #e4e1da; --color-bad: #b4372c; --color-ok: #2f7d4f;
+  --cds-chart-muted: #b9b4aa; --accent: #2557c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #191917; --color-panel: #222220; --color-fg: #ecebe7; --color-fg-muted: #a19e97;
+    --color-border-line: #36352f; --color-bad: #e2766b; --color-ok: #6cc08f; --cds-chart-muted: #6b675f; --accent: #6f9bff;
+  }
+}
+:root[data-theme="dark"] {
+  --color-bg: #191917; --color-panel: #222220; --color-fg: #ecebe7; --color-fg-muted: #a19e97;
+  --color-border-line: #36352f; --color-bad: #e2766b; --color-ok: #6cc08f; --cds-chart-muted: #6b675f; --accent: #6f9bff;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); }
+body { font-family: var(--font-anthropic-sans); }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px; }
+.dash-skeleton { color: transparent; }
+footer { margin-top: 32px; color: var(--color-fg-muted); font-size: .78rem; }
+</style>
+<style>.pnav{display:flex;flex-wrap:wrap;gap:4px 22px;border-bottom:1px solid var(--color-border-line);margin-bottom:18px}.pnav a{color:var(--color-fg-muted);text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}.pnav a[aria-current]{color:var(--color-fg);border-color:currentColor}.pnav a:hover{color:var(--color-fg)}</style>
+</head>
+<body>
+<main>
+<nav class="pnav" aria-label="Painéis"><a href="../">Honda</a><a href="../4rodas/">4 rodas</a><a href="../radar-4rodas/" aria-current="page">Radar 4 rodas</a></nav>
+<style>
+:root{color-scheme:light dark;--rb:#f4f4f2;--card:#fff;--ink:#1b1b1d;--mut:#62626a;--line:#dededa;--nos:#2f6fde;--on:#fff;--eles:#a9a9a4;--terra:#d9e3f3;--soft:#e8e8e4;--ambar:#8a5a00;--sobe:#2f6fde}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--rb:#111112;--card:#1b1b1d;--ink:#f6f6f5;--mut:#a9a9b0;--line:#34343a;--nos:#6ea0f5;--on:#0d1a30;--eles:#6d6d75;--terra:#24304a;--soft:#29292d;--ambar:#f0b84a}}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--rb:#111112;--card:#1b1b1d;--ink:#f6f6f5;--mut:#a9a9b0;--line:#34343a;--nos:#6ea0f5;--on:#0d1a30;--eles:#6d6d75;--terra:#24304a;--soft:#29292d;--ambar:#f0b84a}
+body{background:var(--rb);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}main{max-width:1240px}
+.rc *{min-width:0}.rc [hidden]{display:none!important}.rc :is(h1,h2,h3,p,ul){margin:0;padding:0}.rc a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--mut)}
+.rc button{font:600 15px Inter,"Segoe UI",Arial,sans-serif;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;text-align:left;padding:0}
+.rc :is(button,a,g,input,select):focus-visible{outline:3px solid var(--nos);outline-offset:2px}
+.rc h1{font-size:20px;line-height:1.25;font-weight:700}.rc .muted{color:var(--mut);font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px 52px;align-items:center;margin-top:20px}
+#mapa{display:block;width:100%;height:auto;overflow:visible}#mapa path{fill:var(--terra);stroke:var(--rb);stroke-width:2.5}
+.b{cursor:pointer}.b .o{fill:var(--rb);stroke:var(--eles);stroke-width:3}.b.g .o{fill:var(--nos);stroke:var(--nos)}.b .h{fill:transparent}.b .an{fill:none}.b.s .an{stroke:var(--ink);stroke-width:3}
+.b text{fill:var(--ink);font-size:19px;font-weight:600}.b .q{font-size:18px;font-weight:700;text-anchor:middle;dominant-baseline:central}.b.g .q{fill:var(--on)}.b .v{font-size:16px;font-weight:400;fill:var(--mut)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center;font-size:14px;color:var(--mut);margin-top:6px}.leg i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2.5px solid var(--eles);margin-right:7px;vertical-align:-1px}.leg i.g{background:var(--nos);border-color:var(--nos)}.leg i.p{border-color:var(--nos) var(--nos) var(--eles) var(--eles)}
+#tit{font-size:clamp(28px,3.3vw,41px);line-height:1.08;font-weight:700;letter-spacing:-.03em;text-wrap:balance}#lead{color:var(--mut);margin-top:12px;font-size:16px;max-width:50ch}
+.rc #volta{color:var(--nos)}#pl{margin-top:20px;border-top:1px solid var(--line)}
+.rc .ln{display:grid;width:100%;grid-template-columns:minmax(0,1fr) auto;gap:7px 14px;align-items:baseline;padding:13px 10px;border-bottom:1px solid var(--line)}.ln:hover{background:var(--card)}.ln[aria-pressed=true]{background:var(--card);box-shadow:inset 0 0 0 2px var(--nos);border-radius:10px}
+.ln em{font-style:normal;font-size:19px;letter-spacing:-.02em}.ln em.g{color:var(--nos)}.ln .t{grid-column:1/-1;height:8px;border-radius:5px;background:var(--soft);position:relative}.ln .t i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--nos);min-width:3px}.ln small{grid-column:1/-1;font-size:14px;font-weight:400;color:var(--mut)}
+.dots{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}.dots span{font-size:13px;font-weight:500;border-radius:99px;padding:3px 10px;background:var(--soft);color:var(--mut)}.dots span.g{background:var(--nos);color:var(--on)}
+#nav{display:flex;justify-content:space-between;gap:12px;margin-top:8px}.rc #nav button{color:var(--mut)}
+.tabs{display:flex;gap:4px 26px;border-bottom:1px solid var(--line);margin:34px 0 24px;overflow-x:auto}.rc .tabs button{flex:none;padding:0 0 4px;color:var(--mut);font-size:17px;min-height:48px;border-bottom:3px solid transparent}.rc .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--nos)}
+.filt{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:16px}.seg{display:inline-flex;flex-wrap:wrap;background:var(--soft);border-radius:12px;padding:3px}.rc .seg button{padding:0 15px;border-radius:9px;color:var(--mut)}.rc .seg button[aria-pressed=true]{background:var(--card);color:var(--ink)}
+.rc :is(select,input){font:500 16px Inter,Arial,sans-serif;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);max-width:100%}
+.br{display:grid;grid-template-columns:30px clamp(150px,25%,280px) minmax(0,1fr) 62px;gap:14px;align-items:center;padding:6px 10px;min-height:46px;border-radius:10px}.br.me{background:var(--card)}.br>span:first-child{color:var(--mut);font-size:14px;text-align:right}.br b{font-weight:600;line-height:1.25}.br small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:400;color:var(--mut)}.br i{display:block;height:20px;border-radius:0 6px 6px 0;background:var(--eles);min-width:3px}.br.me i{background:var(--nos)}.br em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.nota{color:var(--mut);font-size:14px;margin-top:16px!important;max-width:85ch}
+.g3{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}.c{background:var(--card);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:9px}.c h3{font-size:18px;line-height:1.25}.c.me{box-shadow:inset 0 0 0 2px var(--nos)}.c li{list-style:none;padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}.c li.of{font-weight:650}.c li small{color:var(--mut);font-weight:400;font-size:13px}
+#analise{display:grid;gap:30px}#analise h2{font-size:22px;margin-bottom:14px}#analise .bad h2{color:var(--ambar)}#analise .ok h2{color:var(--nos)}#analise ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px}#analise li{list-style:none;background:var(--card);border-radius:18px;padding:22px;font-size:15px;color:var(--mut)}#analise li b{display:block;color:var(--ink);font-size:18px;line-height:1.25;margin-bottom:8px;font-weight:700}
+#analise li .x{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}#analise li.ab .x{display:block}.rc #analise li button{color:var(--nos);font-size:14px}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) auto 74px;gap:6px 18px;align-items:center;padding:12px 10px;border-bottom:1px solid var(--line)}.mv.me{background:var(--card);border-radius:10px}.mv b{font-weight:600}.mv small{display:block;color:var(--mut);font-size:14px}.mv span{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}.mv em{font-style:normal;font-weight:700;font-size:20px;text-align:right}.mv em.up{color:var(--nos)}.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 44px}.duas h3{font-size:18px;padding-bottom:8px}
+.evs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.evs.um{grid-template-columns:minmax(0,1fr)}.ev{background:var(--card);border-radius:18px;padding:18px 20px}.ev h3{font-size:17px}.ev svg{display:block;width:100%;height:auto;margin-top:8px;overflow:visible}.ev text{font-size:12px;fill:var(--mut)}.ev .fim{font-size:14px;font-weight:700;fill:var(--ink)}.lg{display:flex;gap:18px;font-size:14px;color:var(--mut)}.lg i{display:inline-block;width:18px;height:3px;border-radius:2px;background:var(--eles);margin-right:7px;vertical-align:4px}.lg i.g{background:var(--nos)}
+.tw{overflow-x:auto}.tw table{width:100%;border-collapse:collapse;font-size:15px}.tw th{text-align:left;border-bottom:1px solid var(--line)}.rc .tw th button{color:var(--mut);font-size:14px;white-space:nowrap}.tw td{padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}.tw .n{text-align:right;font-variant-numeric:tabular-nums}.rc .tw .n button{text-align:right}.tw tr.me td{font-weight:650}.tw tr.me td:first-child{box-shadow:inset 3px 0 var(--nos);padding-left:12px}.sl{color:var(--mut);font-weight:400}
+.uf{fill:var(--mut)!important;font-size:15px!important;font-weight:600;opacity:.75}.b .rg{fill:none;stroke:var(--eles);stroke-width:5;opacity:.45}.b .pg{fill:none;stroke:var(--nos);stroke-width:5;stroke-linecap:round}.b .o{stroke:none}.b.g .o{stroke:none}.b:hover .o{filter:brightness(1.12)}.b.s .rg{opacity:1;stroke:var(--ink)}
+#pl.m{border:0;margin-top:18px}.pc{display:grid;grid-template-columns:minmax(96px,1.15fr) repeat(3,minmax(0,1fr));gap:6px}.rc .pc button{min-height:46px;border-radius:12px;padding:6px 12px}
+.rc .pc .cab{font-size:14px;color:var(--mut);display:flex;flex-direction:column;justify-content:center;line-height:1.2}.rc .pc .cab b{font-size:21px;color:var(--ink);letter-spacing:-.02em}.pc .cab[aria-pressed=true]{background:var(--card);box-shadow:inset 0 -3px var(--nos)}.rc .pc .cab[aria-pressed=true]{color:var(--ink)}.pc .can{align-self:center;color:var(--mut);font-size:14px}
+.rc .pc .cid{font-size:16px;padding-left:0}.pc .cid:hover{text-decoration:underline;text-underline-offset:4px}
+.rc .pc .cel{background:var(--card);display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}.cel u{flex:1;height:6px;border-radius:4px;background:var(--soft);text-decoration:none;overflow:hidden}.cel u i{display:block;height:100%;background:var(--nos);border-radius:4px;min-width:3px}.rc .pc .cel.g{background:var(--nos);color:var(--on)}.cel.g u{background:color-mix(in srgb,var(--on) 25%,transparent)}.cel.g u i{background:var(--on)}.pc .off{opacity:.62}
+.st{grid-column:1/-1;position:relative;height:34px;margin:0 9px}.st:before{content:"";position:absolute;left:-9px;right:-9px;top:16px;height:2px;background:var(--line)}.st i{position:absolute;top:11px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--eles);box-shadow:0 0 0 2px var(--rb)}.ln[aria-pressed=true] .st i,.ln:hover .st i{box-shadow:0 0 0 2px var(--card)}.st i.g{width:22px;height:22px;top:6px;margin-left:-11px;background:var(--nos);z-index:1}
+.frase{font-size:clamp(20px,2.2vw,26px);line-height:1.25;font-weight:700;letter-spacing:-.02em;margin:0 0 20px!important;max-width:60ch}
+.bl{background:var(--card);border-radius:20px;padding:22px 24px}.bl h3{font-size:18px;margin-bottom:10px;padding:0}.db{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr) 62px;gap:14px;align-items:center;min-height:50px;border-top:1px solid var(--line);font-size:15px}.db b{font-weight:600;line-height:1.25;overflow-wrap:break-word}.db em{font-style:normal;font-weight:700;font-size:17px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.db em.z{color:var(--mut);font-weight:500;font-size:14px}
+.tk{position:relative;height:26px;margin:0 38px 0 30px}.tk:before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;background:var(--soft)}.tk .r{position:absolute;top:10px;height:6px;border-radius:3px;background:var(--eles);opacity:.55}.me .tk .r{background:var(--nos)}.tk .a,.tk .z{position:absolute;border-radius:50%}.tk .a{width:12px;height:12px;top:7px;margin-left:-6px;background:var(--card);box-shadow:inset 0 0 0 2.5px var(--eles)}.tk .z{width:16px;height:16px;top:5px;margin-left:-8px;background:var(--ink)}.me .tk .a{box-shadow:inset 0 0 0 2.5px var(--nos)}.me .tk .z{background:var(--nos)}.tk span{position:absolute;top:2px;font-size:13px;line-height:22px;color:var(--mut);font-variant-numeric:tabular-nums}.tk span.f{color:var(--ink);font-weight:700}.tk .e{transform:translateX(calc(-100% - 12px))}.tk .d{transform:translateX(12px)}
+.lb{display:flex;gap:6px 18px;font-size:14px;color:var(--mut);flex-wrap:wrap}.lb i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;box-shadow:inset 0 0 0 2.5px var(--eles)}.lb i.z{background:var(--ink);box-shadow:none}
+.ev{position:relative}.evh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.evh strong{font-size:30px;line-height:1;letter-spacing:-.03em;color:var(--nos)}.evs .ev p{font-size:14px;color:var(--mut);margin-top:2px}.ev svg{touch-action:pan-y;cursor:crosshair}.ev .cz{stroke:var(--mut);stroke-width:1;opacity:0}.ev.on .cz{opacity:.7}.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--rb);border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.4;white-space:nowrap;opacity:0;transform:translate(-50%,-100%);z-index:3}.ev.on .tip{opacity:1}.tip b{display:block}
+#analise ul{align-items:start}.duas{align-items:start}.pr{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.rc #analise .pr button{color:var(--ink);background:var(--soft);border-radius:99px;padding:0 14px;min-height:36px;font-size:14px}
+@media(prefers-reduced-motion:no-preference){.br i,.cel u i{animation:cresce .5s cubic-bezier(.2,.8,.2,1) backwards;transform-origin:left}@keyframes cresce{from{transform:scaleX(0)}}.b .pg{transition:stroke-dasharray .45s}.st i{transition:left .35s}}
+@media(max-width:900px){.hero,.duas{grid-template-columns:minmax(0,1fr)}.painel{order:-1}.mapa{max-width:600px;width:100%;margin:auto}.evs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.uf{display:none}.pc{gap:5px;grid-template-columns:minmax(88px,1fr) repeat(3,minmax(0,82px))}.rc .pc button{padding:6px 9px}.rc .pc .cab{font-size:13px;padding:6px 7px}.rc .pc .cid{font-size:15px;padding-left:0}.rc .pc .cel{font-size:17px;gap:7px}.bl{padding:18px 16px}.db{grid-template-columns:108px minmax(0,1fr) 46px;gap:6px;font-size:14px}.db em{font-size:15px}.tk{margin:0 32px 0 26px}.br{grid-template-columns:22px 124px minmax(0,1fr) 46px;gap:8px;padding:6px 4px;font-size:15px}.b text{font-size:25px}.b .v{font-size:21px}.b .q{font-size:23px}.evs{grid-template-columns:minmax(0,1fr)}.tabs{gap:0 20px}.rc .tabs button{font-size:16px}.rc .seg button{padding:0 11px;font-size:14px}.mv{gap:4px 10px;grid-template-columns:minmax(0,1fr) auto 52px}.tw table{font-size:14px}.h-sm{display:none}}
+</style>
+<div class="rc">
+<header><h1>Radar de Concorrência Cometa · 4 rodas</h1><p class="muted">Dados de __DATA_REF__. Cáceres (Volkswagen) · Tangará da Serra, Sinop, Rondonópolis, Ji-Paraná e Vilhena (Hyundai). Checagem toda segunda-feira.</p></header>
+<section class="hero">
+<div class="mapa"><svg id="mapa" viewBox="0 0 720 490" role="group" aria-label="Mapa das praças. Toque em uma para abrir."></svg><p class="leg"><span><i class="g"></i>Cometa entre as 3 primeiras</span><span><i class="p"></i>anel: quanto temos perto do líder</span></p></div>
+<div class="painel"><button id="volta">← Todas as praças</button><h2 id="tit"></h2><p id="lead"></p><div id="pl"></div><div id="nav"></div></div>
+</section>
+<div class="tabs" id="tabs" role="tablist"></div>
+<section id="corpo"></section>
+<!-- Texto da semana: editar só os <li> abaixo, como já era feito. -->
+<section id="analise">
+<div class="card bad"><h2>Ameaças</h2>
+      <ul>
+        <li><b>Sinop e Rondonópolis viraram o ano no volume dos regionais</b>: Rodobens Toyota ("Valor de R$ 194.090 por R$ 123.990*"), Mônaco Veículos ("Vire o ano com a Mônaco Veículos") e a Ford Fancar, cuja página oficial apareceu nesta checagem com um lote só de Ranger, cresceram forte. A Hyundai Cometa Rondonópolis voltou a anunciar, mas com lote pequeno e títulos genéricos.</li>
+        <li><b>Saga Hyundai segue vendendo preço no mesmo produto</b>: "Creta Comfort por R$ 134.990", "HB20 Limited: Parcela de R$ 988" e "Carro Novo Sem Juros? É Aqui!", com alcance em Tangará, Sinop e Rondonópolis. No Google, o site sagahyundai.com.br aparece anunciado pela conta central do grupo (KASA MOTORS LTDA), que não separa as lojas de MT.</li>
+        <li><b>Tangará ficou mais disputada</b>: Saga Nissan quase dobrou os anúncios com ofertas PCD ("Kait Active 2027 — Oferta PCD"), Toyota Canopus subiu e a Oeste Chevrolet segue com o maior volume da praça ("MEGA VIRADA CHEVROLET!").</li>
+        <li><b>Rondônia ganhou concorrentes de volta</b>: Nissey Motors Toyota voltou a anunciar em Ji-Paraná e Vilhena ("QUERO ESSA SW4", "QUERO ESSA HILUX") e a Autovema Peugeot voltou com taxa ("208 GT Hybrid com Super Taxa de 0,99% em 48x"). A Hyundai Cometa Ji-Paraná continua com poucos anúncios.</li>
+        <li><b>Prazo curto puxando decisão</b>: Saga Gramarca anuncia "ÚLTIMA CHANCE: Feirão Chevrolet até 10/01" com alcance em Cáceres, e a Zaher Chevrolet voltou em Rondonópolis com preço no título ("Onix 1.0 por R$ 87.790").</li>
+      </ul>
+    </div>
+    <div class="card ok"><h2>Oportunidades</h2>
+      <ul>
+        <li><b>O orgânico da Cometa reagiu na semana do Natal</b>: Rondonópolis publicou no nível dos perfis mais ativos da praça, Sinop voltou a postar e todos os perfis Cometa tiveram post novo em 25 ou 26/12. Vale manter a cadência na virada, quando vários concorrentes reduziram.</li>
+        <li><b>Saga Hyundai sumiu do orgânico</b>: os perfis da Saga Hyundai em Cuiabá e Várzea Grande não abriram nesta checagem e os anúncios da página caíram um pouco. É espaço para a Hyundai Cometa ocupar com Creta e HB20 2027 assinados pela loja local.</li>
+        <li><b>Títulos com oferta e cidade</b>: os títulos das lojas Cometa seguem genéricos ("Converse conosco", "Consórcio Disal", nome da loja), enquanto os concorrentes usam preço, taxa ou prazo. Replicar nas lojas Hyundai o formato PCD/CNPJ que a Cometa VW Cáceres já usa, com a cidade no título.</li>
+        <li><b>Leilão mais leve em algumas praças</b>: Disbrava Ford (Cáceres e Sinop), Honda Auto Campo (Rondonópolis), Vemaq BYD (Ji-Paraná) e Carevel VW (Vilhena) reduziram anúncios ativos; a primeira semana de janeiro é boa para subir verba nessas praças.</li>
+      </ul>
+    </div>
+</section>
+</div>
+<script>
+window.__DATA =__DADOS__;
+(function(){
+  const nf = new Intl.NumberFormat('pt-BR'), nf1 = new Intl.NumberFormat('pt-BR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+  window.d3 = {
+    format: (s) => s.includes('.1f') ? (v) => nf1.format(v) : (v) => nf.format(v),
+    max: (arr, fn) => arr.length ? Math.max(...arr.map(fn || (x => x))) : undefined
+  };
+  const D = window.__DATA, calcs = {}, cache = {}, cbs = [];
+  const P0 = {praca: null, marca: null, concorrente: null};
+  let P = {...P0};
+  try { const u = new URLSearchParams(location.hash.slice(1)); ['praca','marca','concorrente'].forEach(k => { if (u.get(k)) P[k] = u.get(k); }); } catch (e) {}
+  const accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#2557c7';
+  const fire = () => {
+    try { const u = new URLSearchParams(); Object.entries(P).forEach(([k, v]) => v && u.set(k, v)); history.replaceState(null, '', u.toString() ? '#' + u : location.pathname); } catch (e) {}
+    cbs.forEach(f => f());
+  };
+  window.dash = {
+    colors: [accent],
+    calc(id, o) { calcs[id] = o; },
+    data(id) {
+      if (D[id]) return {status: 'ok', data: D[id]};
+      if (calcs[id]) { if (!cache[id]) cache[id] = calcs[id].fn(...calcs[id].inputs.map(i => D[i] || [])); return {status: 'ok', data: cache[id]}; }
+      return {status: 'error', data: []};
+    },
+    params() { return {...P}; },
+    setParams(x) { Object.assign(P, x); fire(); },
+    resetParams() { P = {...P0}; fire(); },
+    onData(f) { cbs.push(f); f(); }
+  };
+})();
+</script>
+<script>{
+const $=i=>document.getElementById(i),GEO='<path d="M283 261L287 254L286 252L294 244L295 232L301 227L304 227L307 221L302 217L302 212L299 208L299 203L293 200L293 190L301 182L299 175L299 171L289 170L285 168L284 170L279 167L279 165L234 165L235 157L237 157L236 153L237 141L234 137L233 133L234 132L232 131L236 118L234 115L235 113L233 112L236 111L237 109L234 104L235 104L233 102L234 99L231 98L230 94L235 93L234 86L237 79L235 75L232 74L364 74L367 71L363 70L365 66L363 62L368 55L367 48L369 47L365 35L369 32L372 26L372 19L375 14L378 16L382 22L383 27L385 28L388 40L395 50L394 58L398 73L404 74L406 78L414 80L420 87L420 90L422 92L430 93L432 100L436 98L702 118L699 126L696 130L694 139L692 141L690 149L687 151L688 155L686 159L687 168L684 171L684 176L681 184L681 188L685 190L684 193L682 196L683 201L685 202L683 207L683 215L685 216L686 225L683 230L684 232L683 232L683 234L685 234L686 241L688 240L687 241L690 241L691 243L690 247L687 248L688 250L686 251L687 261L684 264L684 267L680 270L678 277L676 279L677 293L676 295L674 294L671 302L670 307L672 311L669 322L667 324L667 328L660 332L658 332L656 330L648 334L643 338L641 351L640 354L638 353L639 358L634 365L631 365L629 368L619 368L615 375L607 378L605 382L606 383L601 385L601 389L604 392L603 394L601 397L598 397L599 399L598 398L596 403L590 406L590 408L587 408L585 417L583 418L579 426L579 430L578 432L577 442L581 445L585 457L570 454L568 457L562 454L559 456L555 455L552 452L548 452L548 449L552 443L558 441L559 424L558 423L554 426L553 428L548 433L545 434L543 439L539 439L532 441L526 434L522 433L515 435L515 437L511 440L500 441L493 436L483 434L478 428L476 428L469 425L466 425L462 421L459 421L445 427L443 426L437 428L433 427L431 430L429 430L429 433L427 436L423 438L424 439L420 444L417 446L406 448L403 451L397 447L396 443L394 443L394 442L392 436L391 437L386 432L381 435L379 434L374 430L370 428L364 421L365 418L363 417L363 413L361 411L361 402L363 397L367 393L366 390L368 388L367 383L365 383L363 386L291 383L288 351L275 336L288 335L287 315L285 315L278 297L278 294L282 289L279 287L279 284L278 284L279 281L272 278L271 279L268 276L272 272L282 267L283 261Z"/><path d="M31 119L26 120L16 116L18 114L29 109L33 103L33 100L37 101L39 100L51 100L58 107L61 106L63 101L66 100L71 102L73 102L73 96L75 97L81 93L82 95L83 100L87 101L94 93L94 85L98 82L107 83L119 80L120 83L126 81L127 71L131 71L133 66L135 67L136 65L133 62L135 60L133 59L135 55L138 53L142 55L144 52L143 50L146 46L148 40L180 41L187 45L187 49L192 53L193 57L196 55L200 57L201 67L204 68L204 65L207 66L207 68L210 75L214 74L216 78L221 77L222 72L225 72L227 70L230 71L231 74L235 75L237 79L234 86L235 93L230 94L231 98L234 99L233 102L235 104L234 104L237 109L236 111L233 112L235 113L234 115L236 118L232 131L234 132L233 133L234 137L237 141L236 153L237 157L235 157L234 165L279 165L279 167L284 170L285 168L289 170L298 170L301 182L293 190L293 200L299 203L299 208L302 212L302 217L307 221L304 227L301 227L295 232L295 243L293 247L290 247L286 252L287 254L283 261L282 267L272 272L269 277L262 274L260 271L256 271L257 269L256 268L253 269L252 270L249 269L249 270L244 268L240 271L235 271L233 268L222 271L220 266L216 265L210 259L210 255L208 253L207 255L206 253L204 255L199 254L196 251L194 252L190 250L188 247L185 249L183 249L178 242L173 242L171 237L171 235L167 232L164 234L164 235L162 235L156 232L156 230L153 230L148 226L141 225L137 225L137 228L134 229L127 227L126 228L125 226L123 226L120 228L120 226L116 225L112 222L111 216L110 217L103 214L103 210L101 213L101 211L98 212L99 209L98 207L90 207L90 203L88 201L88 195L84 195L83 197L80 195L82 192L82 187L78 186L77 180L79 179L77 178L76 176L78 174L76 171L79 169L79 167L81 165L80 160L76 157L77 153L74 150L73 144L79 133L77 122L79 118L76 113L73 110L68 118L65 117L63 115L62 116L63 114L60 115L59 113L58 115L58 114L55 116L55 114L53 114L51 116L43 115L41 117L37 117L32 120L31 119Z"/>';
+const nf=n=>Number(n).toLocaleString('pt-BR'),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),dm=s=>s?s.slice(8,10)+'/'+s.slice(5,7):'';
+const CID=['Cáceres','Tangará da Serra','Sinop','Rondonópolis','Ji-Paraná','Vilhena'],LOJA=c=>c=='Cáceres'?'Cometa Volkswagen':'Hyundai Cometa';
+const XY={'Cáceres':[392,384,'l'],'Tangará da Serra':[404,306,'r'],'Sinop':[484,201,'r'],'Rondonópolis':[520,392,'r'],'Ji-Paraná':[217,161,'r'],'Vilhena':[292,238,'r']};
+const M={ig:['Posts em 7 dias','total_7d','instagram','posts e Reels'],ads:['Anúncios ativos na Meta','anuncios_ativos','meta','anúncios'],seg:['Seguidores','seguidores','instagram','seguidores']};
+let D={},r='',k='ig',aba=0,marca='',ev='instagram',tb='ig',busca='',ord={ig:['total_7d',-1],ads:['anuncios_ativos',-1]};
+const nos=x=>x.lado=='Grupo Cometa',ok=v=>v!==null&&v!==undefined&&v!=='';
+const nome=x=>nos(x)?LOJA(x.cidade):x.concorrente||x.nome||x.pagina,item=x=>x.perfil||x.pagina;
+const semPag=x=>/^Sem p/.test(x.alcance||'');
+const linhas=(c,m)=>D[M[m][2]].filter(x=>x.cidade==c).map(x=>({x,v:ok(x[M[m][1]])&&!semPag(x)?Number(x[M[m][1]]):null}));
+// posição da Cometa na praça: empates dividem o mesmo lugar; perfil sem leitura não conta como zero
+const pos=(c,m)=>{const L=linhas(c,m).filter(y=>y.v!==null),a=L.find(y=>nos(y.x)),o=L.filter(y=>!nos(y.x)).sort((p,q)=>q.v-p.v);return{v:a?.v??null,p:a?1+o.filter(y=>y.v>a.v).length:null,n:L.length,l:o[0],e:!!a&&o.some(y=>y.v===a.v)}};
+const pod=m=>CID.filter(c=>{const p=pos(c,m).p;return p&&p<=3}).length,ord1=n=>n?n+'º':'–';
+function varia(){const H=D.historico||[],W=[...new Set(H.map(x=>x.semana))].sort(),at=W.at(-1),K=x=>[x.fonte,x.cidade,x.item].join('|'),B=new Map();novas=new Set(D.meta.filter(y=>/antes sem p[aá]gina identificada/i.test(y.obs||'')).map(y=>y.cidade+'|'+y.pagina));if(W.length<2)return[];
+ H.filter(x=>x.semana<at&&ok(x.valor)).sort((a,b)=>a.semana<b.semana?-1:1).forEach(x=>B.set(K(x),x));
+ return H.filter(x=>x.semana==at&&x.fonte!='google'&&ok(x.valor)&&B.has(K(x))).map(x=>({...x,a:B.get(K(x)).valor,de:B.get(K(x)).semana,d:x.valor-B.get(K(x)).valor,nova:x.fonte=='meta'&&novas.has(x.cidade+'|'+x.item)}))}
+const biblio=x=>x.page_id?'https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id='+encodeURIComponent(x.page_id):'';
+const url=x=>x.perfil?'https://www.instagram.com/'+encodeURIComponent(x.perfil.replace('@',''))+'/':biblio(x),lk=(x,t)=>url(x)?`<a href="${E(url(x))}" target="_blank" rel="noopener">${E(t)}</a>`:E(t);
+const reg=x=>/^Regional/.test(x.alcance||'');
+const UN={ig:'posts',ads:'anúncios',seg:'seguidores'};
+const frac=(c,m)=>{const p=pos(c,m),t=Math.max(p.v||0,p.l?.v||0);return t?(p.v||0)/t:0};
+function mapa(){const C=2*Math.PI*30;$('mapa').innerHTML=GEO+'<text class="uf" x="110" y="205">RO</text><text class="uf" x="610" y="170">MT</text>'+CID.map(c=>{const[a,b,l]=XY[c],p=pos(c,k),e=l=='l',tx=a+(e?-42:42);return`<g class="b${p.p&&p.p<=3?' g':''}${r==c?' s':''}" data-r="${c}" tabindex="0" role="button" aria-label="${c}: ${ord1(p.p)} de ${p.n}"><rect class="h" x="${e?a-160:a-34}" y="${b-34}" width="195" height="68"/><circle class="o" cx="${a}" cy="${b}" r="${r==c?28:26}"/><circle class="rg" cx="${a}" cy="${b}" r="30"/><circle class="pg" cx="${a}" cy="${b}" r="30" transform="rotate(-90 ${a} ${b})" stroke-dasharray="${frac(c,k)*C} ${C}"/><text class="q" x="${a}" y="${b+1}">${ord1(p.p)}</text><text x="${tx}" y="${b-1}" text-anchor="${e?'end':'start'}">${c.replace(' da Serra','')}</text><text class="v" x="${tx}" y="${b+20}" text-anchor="${e?'end':'start'}">${ok(p.v)?(k=='seg'?nf(p.v):nf(p.v)+' '+(p.v==1?UN[k].slice(0,-1):UN[k]).replace('anúncio','anúncio')):'sem leitura'}</text></g>`}).join('')}
+function painel(){const o=!r;$('volta').hidden=$('nav').hidden=o;
+ const V=varia(),meu=f=>V.find(x=>x.cidade==r&&nos(x)&&x.fonte==f),fr=(x,t)=>x?`${t}: ${nf(x.a)} em ${dm(x.de)}, agora ${nf(x.valor)}. `:'';
+ $('tit').textContent=o?`Nos posts, estamos no pódio em ${pod('ig')} de 6 praças. Em anúncios, em ${pod('ads')||'nenhuma'}.`:(p=>`${LOJA(r)} ${r}: ${ord1(p.p)} em posts, ${ord1(pos(r,'ads').p)} em anúncios.`)(pos(r,'ig'));
+ $('lead').textContent=o?'Posição da Cometa em cada praça. Toque no título da coluna para mudar o mapa ou na cidade para abrir.':fr(meu('instagram'),'Posts')+fr(meu('meta'),'Anúncios');
+ $('pl').className=o?'m':'';
+ $('pl').innerHTML=o?`<div class="pc"><span class="can">No pódio</span>${Object.keys(M).map(m=>`<button class="cab" data-k="${m}" aria-pressed="${m==k}"><b>${pod(m)} de 6</b>${{ig:'Posts',ads:'Anúncios',seg:'Seguidores'}[m]}</button>`).join('')}${CID.map(c=>`<button class="cid" data-c="${c}">${c.replace(' da Serra','')}</button>`+Object.keys(M).map(m=>{const p=pos(c,m);return`<button class="cel${p.p&&p.p<=3?' g':''}" data-c="${c}" data-m="${m}" aria-label="${c}, ${UN[m]}: ${ord1(p.p)} de ${p.n}">${ord1(p.p)}<u><i style="width:${frac(c,m)*100}%"></i></u></button>`}).join('')).join('')}</div>`
+ :Object.entries(M).map(([m,z])=>{const p=pos(r,m),L=linhas(r,m).filter(y=>y.v!==null),mx=Math.max(1,...L.map(y=>y.v));return`<button class="ln" data-k="${m}" aria-pressed="${m==k}"><span>${z[0]}</span><em class="${p.p<=3?'g':''}">${ord1(p.p)} de ${p.n}${p.e?', empatada':''}</em><span class="st">${L.map(y=>`<i class="${nos(y.x)?'g':''}" style="left:${y.v/mx*100}%"></i>`).join('')}</span><small>Cometa ${ok(p.v)?nf(p.v):'sem leitura'}${p.l?` · maior concorrente: ${E(nome(p.l.x))}, ${nf(p.l.v)}`:''}</small></button>`}).join('');
+ if(!o){const i=CID.indexOf(r);$('nav').innerHTML=`<button data-r="${CID[(i+5)%6]}">← ${CID[(i+5)%6]}</button><button data-r="${CID[(i+1)%6]}">${CID[(i+1)%6]} →</button>`}}
+const falta=()=>{const p=pos(r,k),L=linhas(r,k).filter(y=>y.v!==null&&!nos(y.x)).map(y=>y.v).sort((a,b)=>b-a);if(p.v===null)return'Sem leitura da Cometa nesta checagem.';const u=UN[k];
+ if(p.p==1)return p.e?`Dividimos a liderança com ${nf(p.v)} ${u}.`:`Lideramos com ${nf(p.v)} ${u}.`;const f=n=>nf(n)+' '+(n==1?u.slice(0,-1):u);
+ return p.p<=3?`${f(L[0]-p.v)} a mais ${k=='ig'?'na semana ':''}e alcançamos o líder.`:`Com mais ${f(L[2]-p.v)}${k=='ig'?' na semana':''}, chegamos ao pódio.`};
+const rank=()=>{const T=linhas(r,k),B=[...new Set(T.filter(y=>!nos(y.x)).map(y=>y.x.marca))].sort(),L=T.filter(y=>nos(y.x)||!marca||y.x.marca==marca),S=L.filter(y=>y.v!==null).sort((a,b)=>b.v-a.v||nos(b.x)-nos(a.x)),mx=S[0]?.v||1,F=L.filter(y=>y.v===null);
+ return`<p class="frase">${falta()}</p><div class="filt"><div class="seg">${Object.entries(M).map(([m,z])=>`<button data-k="${m}" aria-pressed="${m==k}">${{ig:'Posts',ads:'Anúncios',seg:'Seguidores'}[m]}</button>`).join('')}</div><select id="marca" aria-label="Marca"><option value="">Todas as marcas</option>${B.map(b=>`<option${b==marca?' selected':''}>${E(b)}</option>`).join('')}</select></div>`+S.map(y=>`<div class="br${nos(y.x)?' me':''}"><span>${1+S.filter(q=>q.v>y.v).length}º</span><b>${lk(y.x,nome(y.x)+(reg(y.x)?' °':''))}<small>${E(item(y.x))}</small></b><span>${y.v?`<i style="width:${y.v/mx*100}%"></i>`:''}</span><em>${nf(y.v)}</em></div>`).join('')+`<p class="nota">° Página ou perfil regional, que atende várias cidades.${F.length?' Sem leitura ou sem página de anúncios: '+F.map(y=>E(k=='ads'?nome(y.x):item(y.x))).join(', ')+'.':''}</p>`};
+const segEv=()=>`<div class="seg">${[['instagram','Posts em 7 dias'],['meta','Anúncios']].map(x=>`<button data-ev="${x[0]}" aria-pressed="${ev==x[0]}">${x[1]}</button>`).join('')}</div>`;
+const mudou=()=>{const vis=new Set(),V=varia().filter(x=>(!r||x.cidade==r)&&(nos(x)||(x.fonte=='meta'?Math.abs(x.d)>=5:Math.abs(x.d)>=3))).filter(x=>{const q=x.fonte+x.item;return vis.has(q)?0:vis.add(q)}).sort((a,b)=>nos(b)-nos(a)||Math.abs(b.d)-Math.abs(a.d));
+ const f=ev,A=V.filter(x=>x.fonte==f),N=A.filter(nos),O=A.filter(x=>!nos(x)).slice(0,r?20:10),de=[...new Set(A.map(x=>dm(x.de)))],up=N.filter(x=>x.d>0).length,dn=N.filter(x=>x.d<0).length;
+ const row=(x,mx)=>{const P=v=>v/mx*100,lo=Math.min(x.a,x.valor),hi=Math.max(x.a,x.valor),z=x.valor,ig=x.a==z||x.nova;return`<div class="db${nos(x)?' me':''}"><b>${E(nos(x)?(r?LOJA(r):x.cidade):x.concorrente)}</b><div class="tk">${ig?`<i class="z" style="left:${P(z)}%"></i><span class="d f" style="left:${P(z)}%">${nf(z)}</span>`:`<i class="r" style="left:${P(lo)}%;width:${P(hi-lo)}%"></i><i class="a" style="left:${P(x.a)}%"></i><i class="z" style="left:${P(z)}%"></i><span class="e${lo==z?' f':''}" style="left:${P(lo)}%">${nf(lo)}</span><span class="d${hi==z?' f':''}" style="left:${P(hi)}%">${nf(hi)}</span>`}</div><em class="${x.nova||!x.d?'z':''}">${x.nova?'nova':x.d>0?'▲ '+nf(x.d):x.d<0?'▼ '+nf(-x.d):'igual'}</em></div>`};
+ const bl=(t,L)=>{const mx=Math.max(1,...L.flatMap(x=>[x.a,x.valor]));return`<div class="bl"><h3>${t}</h3>${L.map(x=>row(x,mx)).join('')||'<p class="nota">Nada mudou o bastante.</p>'}</div>`};
+ const q=f=='meta'?'anúncios':'posts',fz=r?(x=>x?(x.d?`${LOJA(r)} foi de ${nf(x.a)} para ${nf(x.valor)} ${q}.`:`${LOJA(r)} manteve ${nf(x.valor)} ${q}.`):'Sem comparação nesta checagem.')(N[0]):`${up} das ${N.length} lojas Cometa ${up==1?'aumentou':'aumentaram'} os ${q}${dn?` e ${dn} ${dn==1?'diminuiu':'diminuíram'}`:''}.`;
+ return`<p class="frase">${fz}</p><div class="filt">${segEv()}<p class="lb"><span><i></i>${de.length==1?de[0]:'antes'}</span><span><i class="z"></i>agora</span></p></div><div class="duas">${bl(r?'Nossa loja':'Nossas lojas',N)}${bl('Concorrentes que mais mudaram',O)}</div><p class="nota">Cada quadro tem a sua escala. “Nova” é página que só foi encontrada nesta checagem, então não dá para comparar. Concorrente só aparece quando mudou 5 anúncios ou 3 posts.</p>`};
+const GEN=/^\W*(converse conosco|fale conosco|entre em contato|fale com|cons[oó]rcio disal|chame|agende)/i,FORTE=/R\$|\d%|taxa|juros|PCD|CNPJ|desconto|b[oô]nus|até \d/i;
+const dizem=()=>`<div class="g3">${D.meta.filter(x=>x.cidade==r&&Number(x.anuncios_ativos)>0).sort((a,b)=>nos(b)-nos(a)||b.anuncios_ativos-a.anuncios_ativos).map(x=>{const T=[...(x.obs||'').matchAll(/"([^"]+)" \((\d\d\/\d\d)\)/g)].map(m=>[m[1].split(' | ')[0],m[2]]).filter((t,i,L)=>L.findIndex(q=>q[0].toLowerCase()==t[0].toLowerCase())==i).sort((a,b)=>FORTE.test(b[0])-FORTE.test(a[0])||GEN.test(a[0])-GEN.test(b[0]));
+ return`<div class="c${nos(x)?' me':''}"><h3>${lk(x,nome(x)+(reg(x)?' °':''))}</h3><p class="muted">${E(x.marca)} · ${nf(x.anuncios_ativos)} anúncios ativos</p><ul>${T.map(t=>`<li class="${FORTE.test(t[0])?'of':''}">${E(t[0])} <small>${t[1]}</small></li>`).join('')||'<li class="sl">Sem título anotado nesta checagem.</li>'}</ul></div>`}).join('')}</div><p class="nota">Títulos anotados na checagem, com a data de início. Em negrito, os que têm preço, taxa, prazo ou público definido.</p>`;
+const med=a=>{a=a.sort((x,y)=>x-y);const m=a.length>>1;return a.length?a.length%2?a[m]:(a[m-1]+a[m])/2:null};
+function graf(c,W,H){const Q=(D.historico||[]).filter(x=>x.cidade==c&&x.fonte==ev),S=[...new Set((D.historico||[]).map(x=>x.semana))].sort(),T=S.map(s=>+new Date(s+'T12:00')),sp=new Set(ev=='meta'?D.meta.filter(x=>x.cidade==c&&semPag(x)).map(x=>x.pagina):[]);if(S.length<2)return'';
+ const A=S.map(s=>{const v=Q.find(x=>x.semana==s&&nos(x))?.valor;return ok(v)?v:null}),B=S.map(s=>med(Q.filter(x=>x.semana==s&&!nos(x)&&ok(x.valor)&&!sp.has(x.item)).map(x=>x.valor))),mx=Math.max(1,...A,...B),X=i=>28+(T[i]-T[0])/(T.at(-1)-T[0])*(W-44),Y=v=>12+(1-v/mx)*(H-42);
+  const tr=L=>L.map((v,i)=>v===null?'':(L.slice(0,i).some(q=>q!==null)?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(''),iA=A.map((v,i)=>v===null?-1:i).filter(i=>i>=0),u=ev=='meta'?'anúncios':'posts';
+ const pt=(L,cor,q)=>L.map((v,i)=>v===null?'':`<circle cx="${X(i)}" cy="${Y(v)}" r="${i==L.length-1?q+1.5:q}" fill="${cor}" stroke="var(--card)" stroke-width="2"></circle>`).join('');
+ const g='gr'+CID.indexOf(c),a=A.at(-1),b=B.at(-1),df=a===null||b===null?null:a-b;
+ GR[c]={S,A,B,X:S.map((_,i)=>X(i)),W,H,top:Y(mx)};
+ return`<div class="evh"><h3>${c}</h3><strong>${a===null?'–':nf(a)}</strong></div><p>${df===null?'Sem leitura':df>0?nf(df)+' acima do concorrente do meio':df<0?nf(-df)+' abaixo do concorrente do meio':'Igual ao concorrente do meio'}</p><svg data-g="${c}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${c}, ${u} da Cometa por checagem: ${S.map((s,i)=>dm(s)+' '+(A[i]??'sem leitura')).join(', ')}"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--nos)" stop-opacity=".34"></stop><stop offset="1" stop-color="var(--nos)" stop-opacity="0"></stop></linearGradient></defs><line x1="28" x2="${X(S.length-1)}" y1="${Y(mx/2)}" y2="${Y(mx/2)}" stroke="var(--line)" stroke-dasharray="2 5"></line><line x1="28" x2="${X(S.length-1)}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"></line><text x="20" y="${Y(mx)+4}" text-anchor="end">${nf(mx)}</text><text x="20" y="${Y(0)+4}" text-anchor="end">0</text>${iA.length>1?`<path fill="url(#${g})" d="${tr(A)}L${X(iA.at(-1))} ${Y(0)}L${X(iA[0])} ${Y(0)}Z"></path>`:''}<path fill="none" stroke="var(--eles)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="${tr(B)}"></path><path fill="none" stroke="var(--nos)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" d="${tr(A)}"></path><line class="cz" y1="${Y(mx)}" y2="${Y(0)}"></line>${pt(B,'var(--eles)',3.5)}${pt(A,'var(--nos)',5)}${S.map((s,i)=>i&&i<S.length-1&&(W<500||X(i)-X(i-1)<48)?'':`<text x="${X(i)}" y="${H-6}" text-anchor="${i==S.length-1?'end':i?'middle':'start'}">${dm(s)}</text>`).join('')}</svg><div class="tip"></div>`}
+const GR={};
+const evol=()=>{const Q=CID.map(c=>{const h=(D.historico||[]).filter(x=>x.cidade==c&&x.fonte==ev),w=h.map(x=>x.semana).sort().at(-1),a=h.find(x=>x.semana==w&&nos(x))?.valor,sp=new Set(D.meta.filter(semPag).map(x=>x.cidade+x.pagina)),b=med(h.filter(x=>x.semana==w&&!nos(x)&&ok(x.valor)&&!sp.has(c+x.item)).map(x=>x.valor));return ok(a)&&b!==null&&a>b}).filter(Boolean).length;
+ const grs=(r?[r]:CID).map(c=>`<div class="ev">${r?graf(c,innerWidth<700?360:1100,innerWidth<700?220:320):graf(c,360,200)}</div>`).join('');
+ return(r?'':`<p class="frase">${Q?`Em ${Q} de 6 praças, passamos do concorrente do meio em ${ev=='meta'?'anúncios':'posts'}.`:`Em nenhuma praça passamos do concorrente do meio em ${ev=='meta'?'anúncios':'posts'}.`}</p>`)+`<div class="filt">${segEv()}<p class="lg"><span><i class="g"></i>Cometa</span><span><i></i>concorrente do meio</span></p></div><div class="evs${r?' um':''}">${grs}</div><p class="nota">Passe o mouse ou toque no gráfico para ver cada checagem. “Concorrente do meio” é a mediana da praça: metade anuncia ou publica mais, metade menos.${ev=='meta'?' Nas três primeiras checagens, alguns concorrentes ainda não eram acompanhados.':''}</p>`};
+const goog=()=>{const L=[...D.google].sort((a,b)=>b.anuncios-a.anuncios),mx=L[0]?.anuncios||1;return L.map((x,i)=>`<div class="br${nos(x)?' me':''}"><span>${i+1}º</span><b>${E(x.anunciante)}<small>${E(x.pracas)}</small></b><span><i style="width:${x.anuncios/mx*100}%"></i></span><em>${nf(x.anuncios)}</em></div>`).join('')+'<p class="nota">Número aproximado de anúncios por razão social, no Brasil todo, da Central de Transparência do Google.</p>'};
+const COL={ig:[['cidade','Praça'],['concorrente','Loja'],['perfil','Perfil'],['seguidores','Seguidores',1],['posts_7d','Feed',1],['reels_7d','Reels',1],['total_7d','Total 7 dias',1],['ultimo_post','Último post',1]],ads:[['cidade','Praça'],['concorrente','Loja'],['pagina','Página'],['marca','Marca'],['anuncios_ativos','Ativos',1]]};
+const corpoT=()=>{const[c,d]=ord[tb],q=busca.toLowerCase();return(tb=='ig'?D.instagram:D.meta).filter(x=>!q||[x.cidade,nome(x),item(x),x.marca].join(' ').toLowerCase().includes(q)).sort((a,b)=>{const u=a[c],v=b[c];if(!ok(u)||!ok(v))return ok(v)-ok(u);return(typeof u=='number'?u-v:String(u).localeCompare(v,'pt'))*d}).map(x=>`<tr class="${nos(x)?'me':''}">${COL[tb].map(([f,,n])=>`<td class="${n?'n':''}">${f=='concorrente'?E(nome(x)):f=='perfil'||f=='pagina'?lk(x,x[f]):!ok(x[f])?'<span class="sl">sem leitura</span>':f=='ultimo_post'?dm(x[f]):n?nf(x[f]):E(x[f])}</td>`).join('')}</tr>`).join('')};
+const tabela=()=>`<div class="filt"><div class="seg">${[['ig','Instagram'],['ads','Anúncios']].map(x=>`<button data-tb="${x[0]}" aria-pressed="${tb==x[0]}">${x[1]}</button>`).join('')}</div><input type="search" id="busca" placeholder="Buscar loja, marca ou cidade" aria-label="Buscar" value="${E(busca)}"></div><div class="tw"><table><thead><tr>${COL[tb].map(([f,t,n])=>`<th class="${n?'n':''}"><button data-o="${f}">${t}${ord[tb][0]==f?ord[tb][1]<0?' ↓':' ↑':''}</button></th>`).join('')}</tr></thead><tbody id="tb">${corpoT()}</tbody></table></div>`;
+const TG=[['Ameaças e oportunidades',null],['O que mudou',mudou],['Evolução',evol],['Google',goog],['Tabela completa',tabela]],TR=[['Ranking da praça',rank],['O que eles anunciam',dizem],['O que mudou',mudou],['Evolução',evol]];
+function corpo(){const T=r?TR:TG;$('tabs').innerHTML=T.map((x,i)=>`<button role="tab" aria-selected="${i==aba}" data-a="${i}">${x[0]}</button>`).join('');const f=T[aba][1];$('analise').hidden=!!f;$('corpo').hidden=!f;$('corpo').innerHTML=f?f():''}
+const tudo=()=>{mapa();painel();corpo()};
+function ir(c){r=c;aba=0;marca='';dash.setParams({praca:c||null})}
+// cartões de análise: título em destaque e texto recolhido
+document.querySelectorAll('#analise li').forEach(li=>{const b=li.querySelector('b'),s=document.createElement('div');s.className='x';[...li.childNodes].filter(n=>n!==b).forEach(n=>s.append(n));if(s.firstChild?.nodeType==3)s.firstChild.data=s.firstChild.data.replace(/^\s*:\s*(.)/,(m,a)=>a.toUpperCase());li.append(s);const cs=CID.filter(c=>li.textContent.includes(c.replace(' da Serra','')));const pr=document.createElement('div');pr.className='pr';pr.innerHTML=cs.map(c=>`<button data-c="${c}">${c.replace(' da Serra','')} →</button>`).join('');pr.onclick=e=>{const c=e.target.closest('[data-c]');if(c){ir(c.dataset.c);scrollTo({top:0});foco('#volta')}};if(s.textContent.length>130){const t=document.createElement('button');t.textContent='Ler tudo';t.onclick=()=>{t.textContent=li.classList.toggle('ab')?'Recolher':'Ler tudo'};li.append(t)}if(cs.length)li.append(pr)});
+const some=()=>document.querySelectorAll('.ev.on').forEach(x=>x.classList.remove('on'));
+$('corpo').addEventListener('pointermove',e=>{const v=e.target.closest('svg[data-g]');if(!v)return some();const g=GR[v.dataset.g],q=v.getBoundingClientRect(),x=(e.clientX-q.left)/q.width*g.W;let i=0;g.X.forEach((z,n)=>{if(Math.abs(z-x)<Math.abs(g.X[i]-x))i=n});const c=v.closest('.ev'),t=c.querySelector('.tip'),l=v.querySelector('.cz');some();c.classList.add('on');l.setAttribute('x1',g.X[i]);l.setAttribute('x2',g.X[i]);const z=w=>w===null?'sem leitura':nf(w);t.innerHTML=`<b>${dm(g.S[i])}</b>Cometa: ${z(g.A[i])}<br>Do meio: ${z(g.B[i])}`;const m=t.offsetWidth/2+6,cx=v.offsetLeft||q.left-c.getBoundingClientRect().left;t.style.left=Math.max(m,Math.min(c.clientWidth-m,cx+g.X[i]/g.W*q.width))+'px';t.style.top=(q.top-c.getBoundingClientRect().top+4)+'px'});
+$('corpo').addEventListener('pointerdown',e=>{if(e.target.closest('svg[data-g]'))e.target.dispatchEvent(new PointerEvent('pointermove',{bubbles:true,clientX:e.clientX,clientY:e.clientY}))});$('corpo').addEventListener('pointerleave',some);
+const foco=q=>document.querySelector(q)?.focus();
+$('mapa').onclick=e=>{const b=e.target.closest('.b');if(b)ir(b.dataset.r)};$('mapa').onkeydown=e=>{const b=e.target.closest('.b');if(b&&(e.key=='Enter'||e.key==' ')){e.preventDefault();ir(b.dataset.r);foco('#volta')}};
+$('volta').onclick=()=>ir('');$('nav').onclick=e=>{const b=e.target.closest('button');if(b)ir(b.dataset.r)};
+$('pl').onclick=e=>{const c=e.target.closest('[data-c]');if(c){if(c.dataset.m)k=c.dataset.m;ir(c.dataset.c);foco('#volta');return}const b=e.target.closest('[data-k]');if(b){k=b.dataset.k;tudo();foco(`#pl [data-k=${k}]`)}};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){aba=+b.dataset.a;corpo();foco(`[data-a="${aba}"]`)}};
+$('corpo').onclick=e=>{const d=e.target.closest('button')?.dataset;if(!d)return;if(d.k){k=d.k;tudo();foco(`#corpo [data-k=${k}]`)}else if(d.ev){ev=d.ev;corpo();foco(`[data-ev=${ev}]`)}else if(d.tb){tb=d.tb;corpo();foco(`[data-tb=${tb}]`)}else if(d.o){const o=ord[tb];ord[tb]=[d.o,o[0]==d.o?-o[1]:COL[tb].find(c=>c[0]==d.o)[2]?-1:1];corpo();foco(`[data-o=${d.o}]`)}};
+$('corpo').onchange=e=>{if(e.target.id=='marca'){marca=e.target.value;corpo();foco('#marca')}};$('corpo').oninput=e=>{if(e.target.id=='busca'){busca=e.target.value;$('tb').innerHTML=corpoT()}};
+dash.onData(()=>{for(const f of['meta','instagram','google','historico']){const d=dash.data(f);if(d.status!='ok'&&f!='historico')return;D[f]=d.data||[]}const p=dash.params().praca||'';r=CID.includes(p)?p:'';tudo()});
+}</script>
+<footer>Dados coletados em __DATA_REF__: Biblioteca de Anúncios da Meta, Central de Transparência de Anúncios do Google e perfis públicos do Instagram. Atualizado toda segunda-feira. Dados e coleta: Radar Cometa, de João Paulo Lima. Grupo Cometa · uso interno.</footer>
+</main>
+</body>
+</html>
