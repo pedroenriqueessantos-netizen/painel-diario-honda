@@ -155,6 +155,19 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
 .stack td:nth-child(n+3)::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}
 }
 @media(max-width:380px){.row b small{display:none}.days p{font-size:11px}}
+
+/* frequência: dias com post na semana */
+.fq{margin-top:26px}.fq.card{margin-top:0}.fqt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 24px}.fqt h2{margin:0}.fqt p{margin:4px 0 0;color:var(--mut);font-size:15px;max-width:60ch}
+.fqb{background:var(--ink);color:var(--card);border:0;border-radius:12px;padding:0 18px;min-height:44px;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.fqg{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:20px 44px;margin-top:20px;align-items:start}
+.fql{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 150px;gap:0 20px;align-items:center;min-height:46px}
+.fql>button{text-align:left;font-size:15px;font-weight:600;line-height:1.25;background:none;border:0;color:inherit;padding:0;min-height:44px;cursor:pointer}.fql>button:hover{text-decoration:underline;text-underline-offset:4px}
+.fqd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;justify-items:center;position:relative}.fqd:not(.c):before{content:"";position:absolute;left:7.14%;right:7.14%;height:2px;background:var(--line)}
+.fqd span{font-size:13px;color:var(--mut)}.fqd i{width:18px;height:18px;border-radius:50%;background:var(--mark);position:relative}.fqd i.z{width:8px;height:8px;background:var(--line)}
+.fqr{font-size:14px;color:var(--mut);line-height:1.3}.fqr b{color:var(--ink);font-size:17px;margin-right:4px}.fqr.bom b{color:var(--ok)}
+.fqh h3{margin:0 0 6px;font-size:15px;font-weight:600}.fqh div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;color:var(--mut);font-size:14px}.fqh b{font-size:18px;color:var(--ink)}
+@media(max-width:820px){.fqg{grid-template-columns:minmax(0,1fr)}.fqh{max-width:none}}
+@media(max-width:560px){.fql{grid-template-columns:minmax(0,1fr) auto;padding:4px 0}.fql .fqd{grid-column:1/-1;order:3;margin-bottom:8px}.fql.c>span{display:none}.fqr{text-align:right}.fqb{width:100%;text-align:center}}
 </style>
 </head>
 <body>
@@ -167,6 +180,7 @@ footer{color:var(--mut);font-size:14px;max-width:85ch}
     <div class="kpis" id="kpis" hidden></div>
     <div class="graf" id="graf" hidden><div class="head"><div><h3 id="gtit"></h3><p class="sub" id="rsub"></p><div class="key" id="gkey"></div></div></div><div class="cols" id="ritmo"></div><div class="diap"><button id="dant" aria-label="Dia anterior">←</button><div id="diat" aria-live="polite"></div><button id="dprox" aria-label="Próximo dia">→</button></div></div></section>
   <main id="main" hidden>
+    <section class="card ig fq" id="s-freq"></section>
     <section class="card ig" id="s-paradas"><div><h2>Lojas para acionar</h2><p class="sub">Há 3 dias ou mais sem post. Clique na loja para ver a ficha.</p></div><div class="stop" id="paradas"></div></section>
     <section class="card ig" id="s-tops"><div class="head"><div><h2>Melhores posts da semana</h2><p class="sub">Os que tiveram mais curtidas e comentários nos últimos 7 dias. Clique na capa para abrir no Instagram.</p></div></div><ol class="tops" id="tops"></ol></section>
       <section class="card ig" id="s-rank"><div class="head"><div><h2>Quem mais postou</h2><p class="sub" id="ranksub"></p></div>
@@ -196,6 +210,16 @@ const dia=t=>new Intl.DateTimeFormat('en-CA',{timeZone:fuso,year:'numeric',month
 const add=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 const br=(d,o)=>new Date(d+'T12:00:00Z').toLocaleDateString('pt-BR',{timeZone:'UTC',...o});
 const ler=n=>fetch('data/'+n+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+
+/* "quase diária" = ALVO dias ou mais com post em 7 dias. Mude aqui se a equipe definir outro número. */
+const FREQ=(()=>{const ALVO=5,so=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)},dm=d=>d.slice(8,10)+'/'+d.slice(5,7),S=['dom','seg','ter','qua','qui','sex','sáb'],e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),pd=n=>n+(n==1?' dia':' dias');let txt='';
+const sem=(fim,k)=>Array.from({length:7},(_,i)=>so(fim,i-6-7*k)),n=(l,D)=>D.filter(d=>l.dias[d]).length;
+function html(L,fim,nome,attr,cls){if(!L.length){txt='';return''}const D=sem(fim,0),A=sem(fim,1),R=L.map(l=>({l,n:n(l,D),a:n(l,A)})).sort((x,y)=>y.n-x.n||y.a-x.a),ok=R.filter(r=>r.n>=ALVO),T=[3,2,1,0].map(k=>{const W=sem(fim,k);return{r:dm(W[0])+' a '+dm(W[6]),n:L.filter(l=>n(l,W)>=ALVO).length,k}}),f=R.filter(r=>r.n<ALVO);
+const tit=L.length==1?`${L[0].nome} postou em ${pd(R[0].n)}`:`${ok.length?ok.length:'Nenhuma'} de ${L.length} lojas ${ok.length>1?'postaram':'postou'} quase todo dia`;
+txt=`${nome} | frequência de posts, ${dm(D[0])} a ${dm(fim)}\nCombinado sugerido: post em ${ALVO} dias da semana.\n`+(ok.length?`\nNo ritmo 👏\n${ok.map(r=>`• ${r.l.nome}: ${pd(r.n)}`).join('\n')}\n`:'')+(f.length?`\nPodemos chegar lá\n${f.map(r=>`• ${r.l.nome}: ${pd(r.n)}, mais ${ALVO-r.n} para o ritmo`).join('\n')}\n\nPrecisa de ajuda com ideia, foto ou arte? Chama o marketing!`:'\nTodo mundo no ritmo. Parabéns!');
+return`<div class="fqt"><div><h2>${e(tit)}</h2><p>Conta quem postou em ${ALVO} dias ou mais, de ${dm(D[0])} a ${dm(fim)}. Feed e reels.</p></div><button class="fqb" data-freq="1">Copiar lembrete</button></div><div class="fqg"><div><div class="fql c"><span></span><div class="fqd c">${D.map(d=>`<span>${S[new Date(d+'T12:00:00Z').getUTCDay()]}</span>`).join('')}</div><span></span></div>${R.map(r=>`<div class="fql"><button class="${cls||''}" ${attr}="${e(r.l.id)}">${e(r.l.nome)}</button><div class="fqd" role="img" aria-label="${pd(r.n)} com post">${D.map(d=>{const q=r.l.dias[d]||0;return`<i class="${q?'':'z'}" title="${dm(d)}: ${q?q+(q==1?' post':' posts'):'sem post'}"></i>`}).join('')}</div><span class="fqr${r.n>=ALVO?' bom':''}"><b>${pd(r.n)}</b>${r.n>=ALVO?'no ritmo':`${ALVO-r.n==1?'falta':'faltam'} ${ALVO-r.n}`}</span></div>`).join('')}</div>${L.length>1?`<div class="fqh"><h3>Lojas no ritmo, por semana</h3>${T.map(t=>`<div><span>${t.k?t.r:'Últimos 7 dias'}</span><b>${t.n}</b></div>`).join('')}</div>`:''}</div>`}
+document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-freq]');if(!b)return;let k=true;try{await navigator.clipboard.writeText(txt)}catch{const a=document.createElement('textarea');a.value=txt;document.body.append(a);a.select();try{k=document.execCommand('copy')}catch{k=false}a.remove()}b.textContent=k?'Copiado ✓':'Não consegui copiar';setTimeout(()=>b.textContent='Copiar lembrete',2000)});
+return html})();
 const vis=()=>lojas.filter(l=>!uf||l.uf===uf);
 const semIg=()=>lojas.every(l=>!l.tem);
 const comIg=()=>vis().filter(l=>l.ok);
@@ -349,7 +373,7 @@ function filtros(){
   const us=[...new Set(lojas.map(l=>l.uf))];
   $('ufs').innerHTML=['',...us].map(u=>`<button id="uf-${esc(u||'todas')}" data-u="${esc(u)}" aria-pressed="${u===uf}">${esc(u||'Todas')}</button>`).join('');
 }
-function tudo(){document.querySelectorAll('.ig').forEach(s=>s.hidden=semIg());topo();ritmo();grade();listas();melhores();seguidores()}
+function tudo(){document.querySelectorAll('.ig').forEach(s=>s.hidden=semIg());topo();ritmo();$('s-freq').innerHTML=semIg()?'':FREQ(comIg().map(l=>({id:l.id,nome:l.nome,dias:l.c})),ontem,'Honda Cometa','data-id','nm');grade();listas();melhores();seguidores()}
 $('copiar').addEventListener('click',async e=>{
     const b=e.currentTarget;
     const p=semIg()?[]:paradas(),q=todasBaixas(),t=(meta.amostra?'[EXEMPLO] ':'')+`Painel Honda${uf?' '+uf:''} | semana até ${br(semIg()?hoje:ontem,{day:'2-digit',month:'2-digit'})}\n${$('titulo').textContent}\n${$('lead').textContent}`+(p.length?'\n\nLojas para acionar:\n'+p.map(l=>`• ${l.nome}: ${l.parada==null?'nenhum post no histórico':pl(l.parada,'dia','dias')+' sem post'}`).join('\n'):'')+(q.length?'\n\nAvaliações baixas para conferir (30 dias):\n'+q.map(({a,l})=>`• ${l.nome}: ${pl(a.estrelas,'estrela','estrelas')}, ${br(a.d,{day:'2-digit',month:'2-digit'})}`).join('\n'):'');
