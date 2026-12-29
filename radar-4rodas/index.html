@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Radar de Concorrência Cometa</title>
 <style>:root{color-scheme:light dark}body{font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif;margin:0;padding:24px;background:light-dark(#faf9f6,#191917);color:light-dark(#1f1e1c,#ecebe7)}</style></head>
-<body><p id="m">Carregando o radar…</p><p><a href="../" style="color:inherit">Voltar ao painel</a></p>
+<body><p id="m">Carregando o radar…</p>
 <script>
 (async()=>{const B='https://raw.githubusercontent.com/eu-joaopaulolima/radar-cometa/main/dados/',j=async(n,op)=>{const r=await fetch(B+n+'.json',{cache:'no-store'});if(r.ok)return r.json();if(op)return null;throw new Error(n)};
 try{const[t,meta,instagram,google,historico]=await Promise.all([fetch('modelo.html',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('modelo');return r.text()}),j('meta_anuncios_ativos'),j('instagram_organico'),j('google_anuncios'),j('historico',1)]);
