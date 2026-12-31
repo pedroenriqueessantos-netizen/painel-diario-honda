@@ -45,6 +45,11 @@
       "instagram": "pantanalfreeshop",
       "pergunta": "O que chama o cliente para a loja?",
       "temas": {
+        "Sorteios": [
+          "sorteio",
+          "concorra",
+          "concorrer"
+        ],
         "Bebidas": [
           "whisky",
           "vinho",
