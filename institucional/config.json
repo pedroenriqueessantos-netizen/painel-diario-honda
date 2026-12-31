@@ -8,10 +8,35 @@
       "instagram": "grupocometaoficial",
       "pergunta": "A marca está presente e as pessoas participam?",
       "temas": {
-        "Cometa Leitura": ["cometa leitura", "leitura", "livro"],
-        "Inaugurações": ["inaugura*"],
-        "Nossa gente": ["colaborador*", "equipe", "confraterniza*", "tempo de empresa", "tempo de casa", "bastidores", "aniversari*"],
-        "Campanhas e datas": ["natal", "ano novo", "campanha"]
+        "Cometa Leitura": [
+          "cometa leitura",
+          "leitura",
+          "livro"
+        ],
+        "Inaugurações": [
+          "inaugura*"
+        ],
+        "Vagas": [
+          "vagas abertas",
+          "gupy"
+        ],
+        "Datas e campanhas": [
+          "natal",
+          "ano novo",
+          "reveillon",
+          "campanha",
+          "retrospectiva",
+          "obrigado, 2026"
+        ],
+        "Nossa gente": [
+          "colaborador*",
+          "equipe",
+          "confraterniza*",
+          "tempo de empresa",
+          "tempo de casa",
+          "bastidores",
+          "aniversari*"
+        ]
       }
     },
     {
@@ -20,10 +45,54 @@
       "instagram": "pantanalfreeshop",
       "pergunta": "O que chama o cliente para a loja?",
       "temas": {
-        "Bebidas": ["whisky", "vinho", "gin", "vodka", "bebida", "licor", "espumante"],
-        "Perfumes e beleza": ["perfum*", "maquiagem", "beleza", "cosmetic*", "hidratante", "fragranc*"],
-        "Eletrônicos": ["iphone", "celular", "eletronic*", "fone", "caixa de som", "jbl", "smartwatch"],
-        "Ofertas": ["oferta", "promoc*", "desconto", "% off", "imperdivel"]
+        "Bebidas": [
+          "whisky",
+          "vinho",
+          "gin",
+          "vodka",
+          "bebida",
+          "licor",
+          "espumante",
+          "destilado"
+        ],
+        "Perfumes e beleza": [
+          "perfum*",
+          "maquiagem",
+          "beleza",
+          "cosmetic*",
+          "hidratante",
+          "fragranc*",
+          "skincare"
+        ],
+        "Eletrônicos": [
+          "iphone",
+          "celular",
+          "eletronic*",
+          "fone",
+          "caixa de som",
+          "jbl",
+          "smartwatch"
+        ],
+        "Moda": [
+          "tenis",
+          "roupa",
+          "bolsa",
+          "mochila",
+          "oculos",
+          "relogio"
+        ],
+        "Doces e brinquedos": [
+          "chocolate",
+          "brinquedo",
+          "doce"
+        ],
+        "Ofertas": [
+          "oferta",
+          "promoc*",
+          "desconto",
+          "% off",
+          "imperdivel"
+        ]
       }
     },
     {
@@ -32,10 +101,28 @@
       "instagram": "institutocometa",
       "pergunta": "A causa está chegando às pessoas?",
       "temas": {
-        "Natal Solidário": ["natal solidario", "cupom", "sorteio", "cupons"],
-        "Doações": ["doac*", "cesta", "arrecada*"],
-        "Projetos e cursos": ["projeto", "curso", "oficina", "aula", "alunos"],
-        "Voluntariado e parceiros": ["voluntari*", "parceir*"]
+        "Natal Solidário": [
+          "natal solidario",
+          "cupom",
+          "sorteio",
+          "cupons"
+        ],
+        "Doações": [
+          "doac*",
+          "cesta",
+          "arrecada*"
+        ],
+        "Projetos e cursos": [
+          "projeto",
+          "curso",
+          "oficina",
+          "aula",
+          "alunos"
+        ],
+        "Voluntariado e parceiros": [
+          "voluntari*",
+          "parceir*"
+        ]
       }
     },
     {
@@ -44,10 +131,39 @@
       "instagram": "nelorecometa",
       "pergunta": "O conteúdo aproxima o produtor?",
       "temas": {
-        "Leilão e vendas": ["leilao", "oferta", "pre-reserva", "lance"],
-        "Genética": ["genetic*", "touro", "reprodutor", "matriz"],
-        "Fazenda e manejo": ["manejo", "fazenda", "pasto", "bezerro", "pantanal"],
-        "Pessoas": ["equipe", "vaqueiro", "visita", "familia"]
+        "Leilão e vendas": [
+          "leilao",
+          "leiloes",
+          "pre-reserva",
+          "lance",
+          "a venda",
+          "para venda",
+          "touros nelore cometa disponiveis"
+        ],
+        "Datas": [
+          "natal",
+          "ano novo",
+          "2026 foi",
+          "retrospectiva"
+        ],
+        "Fazenda e manejo": [
+          "manejo",
+          "pasto",
+          "bezerro",
+          "iatf"
+        ],
+        "Genética": [
+          "genetic*",
+          "touro",
+          "reprodutor",
+          "matriz"
+        ],
+        "Pessoas": [
+          "equipe",
+          "vaqueiro",
+          "visita",
+          "familia"
+        ]
       }
     }
   ]
