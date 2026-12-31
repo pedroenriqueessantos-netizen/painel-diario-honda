@@ -15,7 +15,7 @@
     "ts": "2026-12-31T13:36:45+0000",
     "tipo": "REELS",
     "link": "https://www.instagram.com/reel/DhnVWJxhTpw/",
-    "curtidas": 126,
+    "curtidas": 127,
     "comentarios": 13,
     "legenda": "Obrigado, 2026. ❤️ Foi um ano de desafios, aprendizados e muitas conquistas. Por cada cliente que confiou em…",
     "tema": "Datas e campanhas"
@@ -616,7 +616,7 @@
     "tema": "Datas e campanhas"
    }
   ],
-  "coletado_em": "2026-12-31T15:12:07.552498+00:00"
+  "coletado_em": "2026-12-31T15:13:40.919915+00:00"
  },
  "pantanalfreeshop": {
   "nome": "Pantanal Free Shop",
@@ -798,7 +798,7 @@
     "curtidas": 16,
     "comentarios": 4,
     "legenda": "​✨ RESULTADO DO SORTEIO DE NATAL — PANTANAL FREE SHOP ✨ ​O sorteio foi realizado ao vivo agora há pouco e a g…",
-    "tema": "Perfumes e beleza"
+    "tema": "Sorteios"
    },
    {
     "id": "18107583125422339",
@@ -838,7 +838,7 @@
     "curtidas": 507,
     "comentarios": 0,
     "legenda": "O Natal está chegando e preparamos um kit recheado de presentes especiais para você! Confira os prêmios: • 01…",
-    "tema": "Perfumes e beleza",
+    "tema": "Sorteios",
     "capa": "capas/Dg77XAgsVbv.jpg"
    },
    {
@@ -1233,7 +1233,7 @@
     "tema": "Bebidas"
    }
   ],
-  "coletado_em": "2026-12-31T15:12:07.552498+00:00"
+  "coletado_em": "2026-12-31T15:13:40.919915+00:00"
  },
  "institutocometa": {
   "nome": "Instituto Cometa",
@@ -1852,7 +1852,7 @@
     "tema": "Outros"
    }
   ],
-  "coletado_em": "2026-12-31T15:12:07.552498+00:00"
+  "coletado_em": "2026-12-31T15:13:40.919915+00:00"
  },
  "nelorecometa": {
   "nome": "Nelore Cometa",
@@ -2470,6 +2470,6 @@
     "tema": "Leilão e vendas"
    }
   ],
-  "coletado_em": "2026-12-31T15:12:07.552498+00:00"
+  "coletado_em": "2026-12-31T15:13:40.919915+00:00"
  }
 }
