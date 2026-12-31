@@ -13,7 +13,7 @@ on:
   workflow_dispatch: {}      # botão "Run workflow" para rodar na hora
   push:
     branches: [main]
-    paths: ["config.json", "index.html", "concorrencia/**", "4rodas/**", "radar-4rodas/**", "scripts/**", ".github/workflows/**"]
+    paths: ["config.json", "index.html", "concorrencia/**", "4rodas/**", "radar-4rodas/**", "institucional/**", "scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -98,10 +98,67 @@ jobs:
             git push
           fi
 
+  # Painel Institucional (Grupo, Free Shop, Instituto e Nelore): só Instagram, pela chave da Meta. Nunca usa o Apify.
+  # Roda depois da coleta da Honda, mesmo se ela falhar, para os dois não gravarem ao mesmo tempo.
+  institucional:
+    needs: coletar
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    outputs:
+      coletou: ${{ steps.coleta.outcome == 'success' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Ver se precisa coletar
+        id: ver
+        env:
+          TEM_META: ${{ secrets.META_TOKEN != '' && '1' || '' }}
+          ANTES: ${{ github.event.before }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          SEGUNDA=$(TZ=America/Cuiaba date -d "-$(( $(TZ=America/Cuiaba date +%u) - 1 )) days" +%Y-%m-%d)
+          ULTIMA=$(cat institucional/data/coleta_agendada.txt 2>/dev/null || true)
+          if [ -z "$TEM_META" ]; then
+            echo "::notice::Falta META_TOKEN; Painel Institucional não coletado."
+          elif [ "$EVENTO" = "schedule" ] && [[ -n "$ULTIMA" && ! "$ULTIMA" < "$SEGUNDA" ]]; then
+            echo "Coleta da semana já feita em $ULTIMA."
+          elif [ "$EVENTO" = "push" ] && ! git diff --name-only "$ANTES" "$GITHUB_SHA" | grep -qE '^institucional/(config\.json|coletor/)'; then
+            echo "Nada do coletor institucional mudou."
+          else
+            echo "coletar=1" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.ver.outputs.coletar == '1'
+        with:
+          python-version: "3.12"
+      - name: Coletar Instagram das quatro marcas
+        id: coleta
+        if: steps.ver.outputs.coletar == '1'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          pip install -q pillow || true
+          python institucional/coletor/coletar_marcas.py
+      - name: Guardar o histórico
+        if: steps.coleta.outcome == 'success'
+        run: |
+          git config user.name "painel-honda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ github.event_name }}" != "push" ]; then TZ=America/Cuiaba date +%Y-%m-%d > institucional/data/coleta_agendada.txt; fi
+          git add institucional/data
+          if ! git diff --cached --quiet; then
+            git commit -m "Coleta institucional $(TZ=America/Cuiaba date +%Y-%m-%d)"
+            git pull --rebase -q
+            git push
+          fi
+
   # Só publica o site quando a variável PUBLICAR_SITE do repositório for "sim".
   publicar:
-    needs: coletar
-    if: (needs.coletar.outputs.coletou == 'true' || needs.coletar.outputs.so_visual == '1') && vars.PUBLICAR_SITE == 'sim'
+    needs: [coletar, institucional]
+    if: ${{ !cancelled() && (needs.coletar.outputs.coletou == 'true' || needs.coletar.outputs.so_visual == '1' || needs.institucional.outputs.coletou == 'true') && vars.PUBLICAR_SITE == 'sim' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -117,6 +174,7 @@ jobs:
           cp -r data _site/
           if [ -d concorrencia ]; then cp -r concorrencia _site/; fi
           for p in 4rodas radar-4rodas; do if [ -d "$p" ]; then cp -r "$p" _site/; fi; done
+          if [ -f institucional/index.html ]; then mkdir -p _site/institucional && cp -r institucional/index.html institucional/data _site/institucional/; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

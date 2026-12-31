@@ -1,0 +1,54 @@
+{
+  "fuso": "America/Cuiaba",
+  "graph_api_versao": "v22.0",
+  "unidades": [
+    {
+      "id": "grupo",
+      "nome": "Grupo Cometa",
+      "instagram": "grupocometaoficial",
+      "pergunta": "A marca está presente e as pessoas participam?",
+      "temas": {
+        "Cometa Leitura": ["cometa leitura", "leitura", "livro"],
+        "Inaugurações": ["inaugura*"],
+        "Nossa gente": ["colaborador*", "equipe", "confraterniza*", "tempo de empresa", "tempo de casa", "bastidores", "aniversari*"],
+        "Campanhas e datas": ["natal", "ano novo", "campanha"]
+      }
+    },
+    {
+      "id": "free-shop",
+      "nome": "Pantanal Free Shop",
+      "instagram": "pantanalfreeshop",
+      "pergunta": "O que chama o cliente para a loja?",
+      "temas": {
+        "Bebidas": ["whisky", "vinho", "gin", "vodka", "bebida", "licor", "espumante"],
+        "Perfumes e beleza": ["perfum*", "maquiagem", "beleza", "cosmetic*", "hidratante", "fragranc*"],
+        "Eletrônicos": ["iphone", "celular", "eletronic*", "fone", "caixa de som", "jbl", "smartwatch"],
+        "Ofertas": ["oferta", "promoc*", "desconto", "% off", "imperdivel"]
+      }
+    },
+    {
+      "id": "instituto",
+      "nome": "Instituto Cometa",
+      "instagram": "institutocometa",
+      "pergunta": "A causa está chegando às pessoas?",
+      "temas": {
+        "Natal Solidário": ["natal solidario", "cupom", "sorteio", "cupons"],
+        "Doações": ["doac*", "cesta", "arrecada*"],
+        "Projetos e cursos": ["projeto", "curso", "oficina", "aula", "alunos"],
+        "Voluntariado e parceiros": ["voluntari*", "parceir*"]
+      }
+    },
+    {
+      "id": "nelore",
+      "nome": "Nelore Cometa",
+      "instagram": "nelorecometa",
+      "pergunta": "O conteúdo aproxima o produtor?",
+      "temas": {
+        "Leilão e vendas": ["leilao", "oferta", "pre-reserva", "lance"],
+        "Genética": ["genetic*", "touro", "reprodutor", "matriz"],
+        "Fazenda e manejo": ["manejo", "fazenda", "pasto", "bezerro", "pantanal"],
+        "Pessoas": ["equipe", "vaqueiro", "visita", "familia"]
+      }
+    }
+  ]
+}
