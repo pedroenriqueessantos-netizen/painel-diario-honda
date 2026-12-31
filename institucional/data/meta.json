@@ -1,0 +1,31 @@
+{
+ "atualizado_em": "2026-12-31T15:10:32.154566+00:00",
+ "fuso": "America/Cuiaba",
+ "amostra": false,
+ "marcas": [
+  {
+   "id": "grupo",
+   "nome": "Grupo Cometa",
+   "instagram": "grupocometaoficial",
+   "pergunta": "A marca está presente e as pessoas participam?"
+  },
+  {
+   "id": "free-shop",
+   "nome": "Pantanal Free Shop",
+   "instagram": "pantanalfreeshop",
+   "pergunta": "O que chama o cliente para a loja?"
+  },
+  {
+   "id": "instituto",
+   "nome": "Instituto Cometa",
+   "instagram": "institutocometa",
+   "pergunta": "A causa está chegando às pessoas?"
+  },
+  {
+   "id": "nelore",
+   "nome": "Nelore Cometa",
+   "instagram": "nelorecometa",
+   "pergunta": "O conteúdo aproxima o produtor?"
+  }
+ ]
+}
